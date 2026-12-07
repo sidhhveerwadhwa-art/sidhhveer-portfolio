@@ -5,7 +5,7 @@ import { useEffect, useRef, useState, type ReactNode } from "react";
 
 type Chip = {
   label: string;
-  slug: string;
+  slug?: string;
   bg: string;
   fg: string;
   iconUrl?: string;
@@ -24,6 +24,9 @@ const CHIPS: Chip[] = [
   { label: "Google Analytics", slug: "googleanalytics", bg: "#E37400", fg: "#ffffff" },
   { label: "Notion", slug: "notion", bg: "#111111", fg: "#ffffff" },
   { label: "Google Sheets", slug: "googlesheets", bg: "#0F9D58", fg: "#ffffff" },
+  { label: "Google AI", slug: "googlegemini", bg: "#1a73e8", fg: "#ffffff" },
+  { label: "Claude", slug: "claude", bg: "#D97757", fg: "#ffffff" },
+  { label: "Antigravity", bg: "#202124", fg: "#ffffff" },
 ];
 
 const CHIP_RADIUS = 14;
@@ -210,7 +213,7 @@ export function Stack(): ReactNode {
     <div className="flex flex-col gap-3">
       <div className="flex items-center gap-3">
         <h3 className="text-foreground text-[15px] font-semibold tracking-tight">
-          Stack
+          Tools
         </h3>
       </div>
 
@@ -263,6 +266,9 @@ export function Stack(): ReactNode {
 }
 
 function ChipPill({ chip }: { chip: Chip }): ReactNode {
+  const [imgError, setImgError] = useState(false);
+  const hasIcon = Boolean(chip.iconUrl ?? chip.slug) && !imgError;
+
   return (
     <div
       className="dark:ring-1 dark:ring-white/15 inline-flex items-center gap-2 p-1 pr-2 text-[15px] font-medium tracking-tight sm:text-[16px]"
@@ -277,14 +283,24 @@ function ChipPill({ chip }: { chip: Chip }): ReactNode {
         style={{ borderRadius: `${ICON_RADIUS}px` }}
         aria-hidden="true"
       >
-        <img
-          src={chip.iconUrl ?? `https://cdn.simpleicons.org/${chip.slug}`}
-          alt=""
-          width={18}
-          height={18}
-          className="h-5 w-5"
-          draggable={false}
-        />
+        {hasIcon ? (
+          <img
+            src={chip.iconUrl ?? `https://cdn.simpleicons.org/${chip.slug}`}
+            alt=""
+            width={18}
+            height={18}
+            className="h-5 w-5"
+            draggable={false}
+            onError={() => setImgError(true)}
+          />
+        ) : (
+          <span
+            className="text-[14px] font-bold"
+            style={{ color: chip.bg }}
+          >
+            {chip.label.charAt(0)}
+          </span>
+        )}
       </span>
       <span>{chip.label}</span>
     </div>
