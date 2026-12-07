@@ -9,6 +9,7 @@ const ENTRIES: ExperienceEntry[] = [
     period: "Jun 2025 – Jun 2026",
     brand: "#FFD600",
     href: "/jbc",
+    logoSrc: "/logos/jbc.webp",
   },
   {
     company: "Jai Hind Digital Nexus",
@@ -16,6 +17,7 @@ const ENTRIES: ExperienceEntry[] = [
     period: "Dec 2024 – Jun 2025",
     brand: "#1f1f1f",
     href: "/digital-nexus",
+    logoSrc: "/logos/digital-nexus.webp",
   },
 ];
 

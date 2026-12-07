@@ -12,6 +12,7 @@ import type { ComponentType, ReactNode } from "react";
 import Image from "next/image";
 import Link from "next/link";
 
+import { ContactButton } from "@/components/contact/contact-button";
 import { FadeIn } from "@/components/ui/motion-primitives";
 
 /**
@@ -168,7 +169,7 @@ export function Projects({
         </div>
 
         {viewMoreVisible ? (
-          <div className="mt-12 flex justify-center sm:mt-16">
+          <div className="mt-12 flex flex-wrap items-center justify-center gap-3 sm:mt-16">
             <Link
               href="/projects"
               className="border-foreground/8 focus-ring group bg-background text-foreground hover:bg-foreground/5 inline-flex cursor-pointer items-center gap-2 rounded-xl border px-5 py-2.5 text-sm font-medium transition-colors"
@@ -179,6 +180,7 @@ export function Projects({
                 aria-hidden="true"
               />
             </Link>
+            <ContactButton />
           </div>
         ) : null}
       </div>

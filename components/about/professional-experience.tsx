@@ -9,6 +9,7 @@ const ENTRIES: ExperienceEntry[] = [
     period: "Apr 2026 – Jun 2026",
     brand: "#1F36C7",
     href: "/hul",
+    logoSrc: "/logos/hul.webp",
   },
 ];
 

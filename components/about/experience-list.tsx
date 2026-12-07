@@ -12,6 +12,7 @@ export type ExperienceEntry = {
   slug?: string;
   brand?: string;
   href?: string;
+  logoSrc?: string;
 };
 
 const ROW_HEIGHT = 64;
@@ -153,14 +154,23 @@ function CompanyLogo({ entry }: { entry: ExperienceEntry }): ReactNode {
   const initials = entry.company.charAt(0);
   return (
     <span
-      className="ring-foreground/8 inline-flex h-12 w-12 shrink-0 items-center justify-center bg-white ring-1 dark:ring-white/10"
+      className="ring-foreground/8 inline-flex h-12 w-12 shrink-0 items-center justify-center overflow-hidden bg-white ring-1 dark:ring-white/10"
       aria-hidden="true"
       style={{
         borderRadius: 14,
-        ...(entry.slug ? {} : { backgroundColor: entry.brand }),
+        ...(entry.logoSrc || entry.slug ? {} : { backgroundColor: entry.brand }),
       }}
     >
-      {entry.slug ? (
+      {entry.logoSrc ? (
+        <img
+          src={entry.logoSrc}
+          alt=""
+          width={48}
+          height={48}
+          className="h-full w-full object-cover"
+          draggable={false}
+        />
+      ) : entry.slug ? (
         <img
           src={`https://cdn.simpleicons.org/${entry.slug}`}
           alt=""

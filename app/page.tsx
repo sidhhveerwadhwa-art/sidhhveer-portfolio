@@ -53,7 +53,7 @@ export default function HomePage(): ReactNode {
         </FadeIn>
       </section>
 
-      <Projects withHeadline viewMoreVisible />
+      <Projects viewMoreVisible />
       <ContactCard />
       <div className="h-12 sm:h-16" />
     </main>
