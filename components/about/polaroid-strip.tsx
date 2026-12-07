@@ -15,8 +15,7 @@ const PHOTOS: Polaroid[] = [
   { id: "b", rotate: 6, logoSrc: "/logos/jbc.webp", label: "Jai Hind Business Conclave" },
   { id: "c", rotate: -4, logoSrc: "/logos/digital-nexus.webp", label: "Jai Hind Digital Nexus" },
   { id: "d", rotate: 7, logoSrc: "/logos/hul.webp", label: "Hindustan Unilever Limited" },
-  { id: "e", rotate: -6, logoSrc: "/logos/st-johns-universal.webp", label: "St. John's Universal School" },
-  { id: "f", rotate: 5, logoSrc: "/logos/canva.webp", label: "Canva" },
+  { id: "e", rotate: 5, logoSrc: "/logos/canva.webp", label: "Canva" },
 ];
 
 const EASE = [0.22, 1, 0.36, 1] as const;
