@@ -21,22 +21,6 @@ export default function HomePage(): ReactNode {
     <main id="main-content" className="flex flex-1 flex-col gap-20 sm:gap-28">
       <Hero />
 
-      <section className="mx-auto w-full max-w-275 px-6 sm:px-10">
-        <FadeIn className="rounded-4xl border border-foreground/5 bg-foreground/2 p-8 sm:p-12 dark:bg-foreground/5">
-          <div className="grid gap-8 text-[18px] leading-[1.7] tracking-tight text-foreground/75 sm:text-[19px] md:grid-cols-3">
-            <p>
-              A <strong className="font-semibold text-foreground">marketing student</strong> at Jai Hind College, Mumbai, studying Digital Strategy. I care about <strong className="font-semibold text-foreground">brand thinking</strong> and <strong className="font-semibold text-foreground">clear, honest campaigns</strong>, and I like the work where strategy meets the craft.
-            </p>
-            <p>
-              I started out in content and brand work, then moved into running marketing for student organisations and a marketing internship at Hindustan Unilever on the Minimalist brand. Each one taught me something different about how a brand meets its customer.
-            </p>
-            <p>
-              Heading into <strong className="font-semibold text-foreground">FMCG and brand management</strong> in India, with an MBA planned around 2030. I&rsquo;m always open to <strong className="font-semibold text-foreground">brand, marketing and strategy conversations</strong>.
-            </p>
-          </div>
-        </FadeIn>
-      </section>
-
       <section
         id="professional-experience"
         className="mx-auto w-full max-w-160 scroll-mt-28 px-6 sm:px-10"
