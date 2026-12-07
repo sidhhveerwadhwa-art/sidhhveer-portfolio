@@ -175,6 +175,8 @@ html[data-theme-anim="1"]::view-transition-new(root) {
 }
 
 .project-card {
+  position: relative;
+  overflow: hidden;
   transform: translateY(0);
   box-shadow: 0 1px 2px rgb(0 0 0 / 0.04);
   transition:
@@ -182,6 +184,27 @@ html[data-theme-anim="1"]::view-transition-new(root) {
     box-shadow 400ms cubic-bezier(0.22, 1, 0.36, 1),
     border-color 400ms cubic-bezier(0.22, 1, 0.36, 1);
   will-change: transform;
+}
+
+.project-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(
+    115deg,
+    transparent 30%,
+    rgb(255 255 255 / 0.08) 50%,
+    transparent 70%
+  );
+  transform: translateX(-130%);
+  transition: transform 900ms cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: none;
+  will-change: transform;
+}
+
+.project-card:hover::after {
+  transform: translateX(130%);
 }
 
 .project-card:hover {

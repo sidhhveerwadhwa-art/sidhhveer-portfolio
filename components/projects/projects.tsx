@@ -201,7 +201,7 @@ function ProjectCard({
 }): ReactNode {
   const Icon = project.icon;
   const card = (
-    <article className="project-card border-foreground/8 bg-background flex cursor-pointer flex-col gap-4 rounded-3xl border p-3 sm:p-3.5">
+    <article className="project-card border-foreground/5 bg-foreground/2 dark:bg-foreground/5 flex cursor-pointer flex-col gap-4 rounded-3xl border p-3 sm:p-3.5">
       <header className="flex items-center gap-2.5 px-1 pt-2">
         <span className="border-foreground/10 bg-background inline-flex h-8 w-8 shrink-0 items-center justify-center overflow-hidden rounded-lg border">
           {project.logoSlug ? (
