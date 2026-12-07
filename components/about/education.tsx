@@ -36,7 +36,7 @@ export function Education(): ReactNode {
           {ENTRIES.map((entry) => (
             <li
               key={`${entry.school}-${entry.period}`}
-              className="bg-background border-foreground/5 flex items-center gap-4 rounded-3xl border p-2"
+              className="bg-background border-foreground/5 hover:border-foreground/12 hover:bg-foreground/3 flex items-center gap-4 rounded-3xl border p-2 transition-colors duration-200"
               style={{ minHeight: ROW_HEIGHT }}
             >
               <SchoolLogo entry={entry} />

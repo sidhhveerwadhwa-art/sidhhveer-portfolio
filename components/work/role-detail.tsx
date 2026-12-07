@@ -118,7 +118,7 @@ export function RoleDetail({
               {highlights.map((h) => (
                 <div
                   key={h.title}
-                  className="border-foreground/5 bg-foreground/2 dark:bg-foreground/5 rounded-3xl border p-6"
+                  className="border-foreground/5 bg-foreground/2 hover:border-foreground/12 hover:bg-foreground/4 dark:bg-foreground/5 dark:hover:bg-foreground/8 rounded-3xl border p-6 transition-colors duration-200"
                 >
                   <h3 className="text-foreground text-[16px] font-semibold tracking-tight">
                     {h.title}

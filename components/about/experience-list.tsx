@@ -59,7 +59,7 @@ export function ExperienceList({
           <ul className="flex flex-col gap-2">
             {entries.map((entry) => {
               const rowClassName =
-                "bg-background border-foreground/5 flex items-center gap-4 rounded-3xl border p-2";
+                "bg-background border-foreground/5 flex items-center gap-4 rounded-3xl border p-2 transition-colors duration-200";
               const content = (
                 <>
                   <CompanyLogo entry={entry} />
@@ -83,7 +83,7 @@ export function ExperienceList({
                   {entry.href ? (
                     <Link
                       href={entry.href}
-                      className={`focus-ring hover:bg-foreground/3 ${rowClassName}`}
+                      className={`focus-ring hover:border-foreground/12 hover:bg-foreground/3 ${rowClassName}`}
                       style={{ minHeight: ROW_HEIGHT }}
                     >
                       {content}

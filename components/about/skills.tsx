@@ -20,7 +20,7 @@ export function Skills(): ReactNode {
           {SKILLS.map((skill) => (
             <span
               key={skill}
-              className="rounded-full border border-foreground/8 bg-background px-4 py-2 text-[14px] tracking-tight text-foreground/85 sm:text-[15px]"
+              className="hover:border-foreground/20 hover:bg-foreground/3 hover:text-foreground inline-block rounded-full border border-foreground/8 bg-background px-4 py-2 text-[14px] tracking-tight text-foreground/85 transition-all duration-200 hover:-translate-y-0.5 sm:text-[15px]"
             >
               {skill}
             </span>
