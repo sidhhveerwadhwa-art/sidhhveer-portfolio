@@ -6,7 +6,7 @@ import { createMetadata } from "@/lib/metadata";
 
 export const metadata: Metadata = createMetadata({
   title: "Jai Hind Business Conclave",
-  description: "VP Marketing at the Jai Hind Business Conclave.",
+  description: "Marketing Vice President at the Jai Hind Business Conclave.",
   path: "/jbc",
 });
 
@@ -15,11 +15,40 @@ export default function JbcPage(): ReactNode {
     <RoleDetail
       eyebrow="College Events"
       org="Jai Hind Business Conclave"
-      role="VP Marketing"
-      period="2024 – Jun 2026"
+      role="Marketing Vice President"
+      period="Jun 2025 – Jun 2026"
       accent="#FFD600"
-      summary="VP Marketing at the Jai Hind Business Conclave, leading content and partnerships. Send over the specifics — what you ran, the campaigns, the numbers — and I'll fill this in and swap the placeholder visuals for your own."
-      highlights={[]}
+      summary="Led marketing, sponsorship acquisition and brand partnership initiatives across multiple college events, including the flagship conclave at Taj President, Mumbai. Earlier, served on the PR Organising Committee (2024), managing college outreach and institutional participation."
+      highlights={[
+        {
+          title: "Character Day — July 2025",
+          description: "Raised approximately ₹15,000 through sponsorships.",
+        },
+        {
+          title: "Case Study Competition — September 2025",
+          description: "Secured approximately ₹30,000 in sponsorship funding.",
+        },
+        {
+          title: "Jingle Ball Carnival — December 2025",
+          description:
+            "Generated approximately ₹30,000 through sponsorships and partnerships.",
+        },
+        {
+          title: "JBC Flagship Conclave — 5 June 2026",
+          description:
+            "Collaborated with the core team to secure approximately ₹7 lakh in sponsorship funding for the flagship event at Taj President, Mumbai.",
+        },
+        {
+          title: "Billboard negotiations",
+          description:
+            "Independently negotiated billboard placement deals across Bandra and Worli to enhance event visibility.",
+        },
+        {
+          title: "PR Organising Committee — 2024",
+          description:
+            "Managed college outreach and coordinated institutional participation for the conclave.",
+        },
+      ]}
     />
   );
 }

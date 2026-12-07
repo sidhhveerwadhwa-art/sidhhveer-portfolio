@@ -6,7 +6,7 @@ import { createMetadata } from "@/lib/metadata";
 
 export const metadata: Metadata = createMetadata({
   title: "Jai Hind Digital Nexus",
-  description: "Head of Marketing at Jai Hind Digital Nexus.",
+  description: "Inaugural Head of Marketing at Jai Hind Digital Nexus.",
   path: "/digital-nexus",
 });
 
@@ -15,11 +15,32 @@ export default function DigitalNexusPage(): ReactNode {
     <RoleDetail
       eyebrow="College Events"
       org="Jai Hind Digital Nexus"
-      role="Head of Marketing"
-      period="Add dates"
+      role="Inaugural Head of Marketing"
+      period="Dec 2024 – Jun 2025"
       accent="#1f1f1f"
-      summary="Head of Marketing at Jai Hind Digital Nexus, running brand partnerships. Send over the specifics — what you ran, the campaigns, the numbers — and I'll fill this in and swap the placeholder visuals for your own."
-      highlights={[]}
+      summary="Served as the inaugural Head of Marketing for the first edition of Jai Hind Digital Nexus, a flagship event celebrating the Bachelor of Digital Strategy programme — leading marketing initiatives, sponsorship acquisition and brand partnerships for a multi-format event featuring digital-focused competitions, industry panels and sessions with business leaders."
+      highlights={[
+        {
+          title: "Brand partnerships",
+          description:
+            "Successfully onboarded prominent brands, including Lakmé and Imagicaa, as event partners.",
+        },
+        {
+          title: "Sponsorship funding",
+          description:
+            "Generated ₹50,000+ in sponsorship funding through brand partnerships and fundraising initiatives.",
+        },
+        {
+          title: "Event execution",
+          description:
+            "Contributed to the execution and promotion of a multi-format event featuring digital-focused competitions, industry panel discussions and sessions with business and industry leaders.",
+        },
+        {
+          title: "Positioning",
+          description:
+            "Supported the event's positioning as a platform connecting students with emerging trends in digital business, marketing and technology.",
+        },
+      ]}
     />
   );
 }

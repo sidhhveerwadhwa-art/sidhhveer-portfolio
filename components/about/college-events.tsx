@@ -5,15 +5,15 @@ import { ExperienceList, type ExperienceEntry } from "./experience-list";
 const ENTRIES: ExperienceEntry[] = [
   {
     company: "Jai Hind Business Conclave",
-    role: "VP Marketing",
-    period: "2024 – Jun 2026",
+    role: "Marketing Vice President",
+    period: "Jun 2025 – Jun 2026",
     brand: "#FFD600",
     href: "/jbc",
   },
   {
     company: "Jai Hind Digital Nexus",
-    role: "Head of Marketing",
-    period: "Add dates",
+    role: "Inaugural Head of Marketing",
+    period: "Dec 2024 – Jun 2025",
     brand: "#1f1f1f",
     href: "/digital-nexus",
   },
