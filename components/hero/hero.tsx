@@ -22,7 +22,7 @@ export function Hero(): ReactNode {
 
             <h1 className="text-[3.25rem] font-medium leading-[1.05] tracking-tight text-foreground md:text-[3rem] lg:text-[4.35rem]">
               <span className="block whitespace-nowrap">
-                Brand strategist &
+                Aspiring brand strategist &
               </span>
               <span className="block whitespace-nowrap">digital marketer</span>
             </h1>
