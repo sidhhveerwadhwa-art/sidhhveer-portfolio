@@ -19,6 +19,14 @@ export default function JbcPage(): ReactNode {
       period="Jun 2025 – Jun 2026"
       accent="#FFD600"
       summary="Led marketing, sponsorship acquisition and brand partnership initiatives across multiple college events, including the flagship conclave at Taj President, Mumbai. Earlier, served on the PR Organising Committee (2024), managing college outreach and institutional participation."
+      imageBefore={{
+        src: "/jbc/jbc-1.webp",
+        alt: "JBC flagship conclave billboard outside Taj President, Mumbai",
+      }}
+      imageAfter={{
+        src: "/jbc/jbc-2.webp",
+        alt: "JBC core team at the flagship conclave",
+      }}
       highlights={[
         {
           title: "Character Day — July 2025",
