@@ -2,15 +2,28 @@
 
 import { AnimatePresence, motion } from "motion/react";
 import { Check, Copy, Mail } from "lucide-react";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import type { ReactNode } from "react";
 
 const EMAIL = "sidhhveerwadhwa@gmail.com";
 const EASE = [0.22, 1, 0.36, 1] as const;
+const GMAIL_COMPOSE_HREF = "https://mail.google.com/mail/?view=cm&fs=1&to=" + EMAIL;
+
+function isDesktopDevice() {
+  if (typeof window === "undefined") return false;
+  const isMobileOs = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+  return window.matchMedia("(min-width: 768px)").matches && !isMobileOs;
+}
 
 export function ContactButton(): ReactNode {
   const [open, setOpen] = useState(false);
   const [copied, setCopied] = useState(false);
+  const [href, setHref] = useState(`mailto:${EMAIL}`);
+  const isGmailCompose = href === GMAIL_COMPOSE_HREF;
+
+  useEffect(() => {
+    if (isDesktopDevice()) setHref(GMAIL_COMPOSE_HREF);
+  }, []);
 
   const handleCopy = async (): Promise<void> => {
     try {
@@ -35,9 +48,10 @@ export function ContactButton(): ReactNode {
 
   return (
     <motion.a
-      href={`mailto:${EMAIL}`}
+      href={href}
       layout
       onClick={handleCopy}
+      {...(isGmailCompose ? { target: "_blank", rel: "noopener noreferrer" } : {})}
       onHoverStart={() => setOpen(true)}
       onHoverEnd={() => setOpen(false)}
       onFocus={() => setOpen(true)}

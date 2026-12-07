@@ -1,6 +1,8 @@
+"use client";
+
 import { FileDown, Linkedin, Mail, Phone } from "lucide-react";
 import Link from "next/link";
-import type { ReactNode } from "react";
+import { useEffect, useState, type ReactNode } from "react";
 
 import { ContactCardCtas } from "./contact-card-ctas";
 import { FadeIn } from "@/components/ui/motion-primitives";
@@ -12,12 +14,24 @@ const CARD_FADE_MASK =
 export const RESUME_HREF = "/resume/Sidhhveer_Wadhwa_Resume.pdf";
 export const RESUME_FILENAME = "Sidhhveer Wadhwa Resume.pdf";
 
-const CONTACT_LINKS = [
-  {
-    label: "sidhhveerwadhwa@gmail.com",
-    href: "mailto:sidhhveerwadhwa@gmail.com",
-    icon: Mail,
-  },
+const EMAIL = "sidhhveerwadhwa@gmail.com";
+const GMAIL_COMPOSE_HREF = "https://mail.google.com/mail/?view=cm&fs=1&to=" + EMAIL;
+
+function isDesktopDevice() {
+  if (typeof window === "undefined") return false;
+  const isMobileOs = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+  return window.matchMedia("(min-width: 768px)").matches && !isMobileOs;
+}
+
+type ContactLink = {
+  label: string;
+  href: string;
+  icon: typeof Mail;
+  download?: string;
+  external?: boolean;
+};
+
+const STATIC_LINKS: ContactLink[] = [
   {
     label: "+91 99200 65646",
     href: "tel:+919920065646",
@@ -37,6 +51,18 @@ const CONTACT_LINKS = [
 ];
 
 export function ContactCard(): ReactNode {
+  const [emailHref, setEmailHref] = useState(`mailto:${EMAIL}`);
+  const isGmailCompose = emailHref === GMAIL_COMPOSE_HREF;
+
+  useEffect(() => {
+    if (isDesktopDevice()) setEmailHref(GMAIL_COMPOSE_HREF);
+  }, []);
+
+  const CONTACT_LINKS: ContactLink[] = [
+    { label: EMAIL, href: emailHref, icon: Mail, external: isGmailCompose },
+    ...STATIC_LINKS,
+  ];
+
   return (
     <section className="mx-auto my-12 w-full max-w-275 px-6 sm:my-20 sm:px-10">
       <FadeIn>
@@ -66,8 +92,8 @@ export function ContactCard(): ReactNode {
               </div>
 
               <div className="border-foreground/8 flex flex-col justify-center gap-3 rounded-[1.1rem] border bg-background p-6 sm:p-8">
-                {CONTACT_LINKS.map(({ label, href, icon: Icon, download }) => {
-                  const isExternal = href.startsWith("http");
+                {CONTACT_LINKS.map(({ label, href, icon: Icon, download, external }) => {
+                  const isExternal = external || href.startsWith("http");
                   return (
                     <Link
                       key={label}
