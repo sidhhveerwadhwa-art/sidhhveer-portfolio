@@ -4,7 +4,7 @@ import { ChevronDown } from "lucide-react";
 import { AnimatePresence, motion } from "motion/react";
 import { useState, type ReactNode } from "react";
 
-type Entry = {
+export type ExperienceEntry = {
   company: string;
   role: string;
   period: string;
@@ -12,66 +12,49 @@ type Entry = {
   brand?: string;
 };
 
-const ENTRIES: Entry[] = [
-  {
-    company: "Jai Hind Business Conclave",
-    role: "VP Marketing",
-    period: "2024 – Jun 2026",
-    brand: "#FFD600",
-  },
-  {
-    company: "Jai Hind Digital Nexus",
-    role: "Head of Marketing",
-    period: "Add dates",
-    brand: "#1f1f1f",
-  },
-  {
-    company: "Salon Soirée",
-    role: "Marketing Manager",
-    period: "Add dates",
-    brand: "#444444",
-  },
-  {
-    company: "Hindustan Unilever",
-    role: "Marketing Intern",
-    period: "Minimalist & Nexxus",
-    brand: "#1F36C7",
-  },
-];
-
-const COLLAPSED_COUNT = 2.5;
 const ROW_HEIGHT = 64;
 const ROW_GAP = 8;
 
-export function Experience(): ReactNode {
+export function ExperienceList({
+  title,
+  entries,
+  collapsedCount = 2.5,
+}: {
+  title: string;
+  entries: ExperienceEntry[];
+  collapsedCount?: number;
+}): ReactNode {
   const [open, setOpen] = useState(false);
+  const needsCollapse = entries.length > collapsedCount;
   const collapsedHeight =
-    Math.floor(COLLAPSED_COUNT) * ROW_HEIGHT +
-    Math.floor(COLLAPSED_COUNT) * ROW_GAP +
-    (COLLAPSED_COUNT % 1) * ROW_HEIGHT;
-  const hiddenCount = ENTRIES.length - Math.floor(COLLAPSED_COUNT);
+    Math.floor(collapsedCount) * ROW_HEIGHT +
+    Math.floor(collapsedCount) * ROW_GAP +
+    (collapsedCount % 1) * ROW_HEIGHT;
+  const hiddenCount = needsCollapse
+    ? entries.length - Math.floor(collapsedCount)
+    : 0;
 
   return (
     <div className="flex flex-col gap-3">
       <h3 className="text-foreground text-[15px] font-semibold tracking-tight">
-        Experience
+        {title}
       </h3>
       <div
         className={`border-foreground/5 bg-foreground/2 dark:bg-foreground/5 relative overflow-hidden rounded-4xl border px-2 pt-2 sm:px-4 sm:pt-4 ${
-          open ? "pb-2 sm:pb-4" : "pb-0"
+          open || !needsCollapse ? "pb-2 sm:pb-4" : "pb-0"
         }`}
       >
         <motion.div
           className="relative"
           initial={false}
           animate={{
-            height: open ? "auto" : collapsedHeight,
+            height: needsCollapse && !open ? collapsedHeight : "auto",
           }}
           transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
           style={{ overflow: "hidden" }}
         >
           <ul className="flex flex-col gap-2">
-            {ENTRIES.map((entry) => (
+            {entries.map((entry) => (
               <li
                 key={`${entry.company}-${entry.period}`}
                 className="bg-background border-foreground/5 flex items-center gap-4 rounded-3xl border p-2"
@@ -93,28 +76,30 @@ export function Experience(): ReactNode {
           </ul>
         </motion.div>
 
-        <AnimatePresence>
-          {!open && (
-            <motion.div
-              key="fade"
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              exit={{ opacity: 0 }}
-              transition={{ duration: 0.25 }}
-              aria-hidden="true"
-              className="pointer-events-none absolute inset-x-0 bottom-0"
-              style={{
-                height: ROW_HEIGHT,
-                backdropFilter: "blur(10px)",
-                WebkitBackdropFilter: "blur(10px)",
-                maskImage:
-                  "linear-gradient(to bottom, transparent 0%, black 80%)",
-                WebkitMaskImage:
-                  "linear-gradient(to bottom, transparent 0%, black 80%)",
-              }}
-            />
-          )}
-        </AnimatePresence>
+        {needsCollapse && (
+          <AnimatePresence>
+            {!open && (
+              <motion.div
+                key="fade"
+                initial={{ opacity: 0 }}
+                animate={{ opacity: 1 }}
+                exit={{ opacity: 0 }}
+                transition={{ duration: 0.25 }}
+                aria-hidden="true"
+                className="pointer-events-none absolute inset-x-0 bottom-0"
+                style={{
+                  height: ROW_HEIGHT,
+                  backdropFilter: "blur(10px)",
+                  WebkitBackdropFilter: "blur(10px)",
+                  maskImage:
+                    "linear-gradient(to bottom, transparent 0%, black 80%)",
+                  WebkitMaskImage:
+                    "linear-gradient(to bottom, transparent 0%, black 80%)",
+                }}
+              />
+            )}
+          </AnimatePresence>
+        )}
 
         {hiddenCount > 0 && (
           <button
@@ -142,7 +127,7 @@ export function Experience(): ReactNode {
   );
 }
 
-function CompanyLogo({ entry }: { entry: Entry }): ReactNode {
+function CompanyLogo({ entry }: { entry: ExperienceEntry }): ReactNode {
   const initials = entry.company.charAt(0);
   return (
     <span
