@@ -75,7 +75,7 @@ export function Hero(): ReactNode {
               </div>
 
               <div className="border-foreground/20 bg-background absolute -right-5 -bottom-5 rotate-6 rounded-full border px-3 py-1.5 font-mono text-[10px] font-medium tracking-[0.2em] text-foreground/70 uppercase shadow-sm">
-                Veer 2020 · Mumbai
+                Veer, 21 · Mumbai
               </div>
             </div>
           </ScaleUnblur>
