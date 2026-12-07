@@ -223,7 +223,7 @@ function ProjectCard({
       </header>
 
       <div
-        className="project-card__image ring-foreground/5 bg-foreground/5 relative w-full overflow-hidden rounded-2xl p-2.5 ring-1 sm:p-3"
+        className="project-card__image ring-foreground/5 bg-foreground/5 relative w-full overflow-hidden rounded-2xl p-7 ring-1 sm:p-10"
         style={{ aspectRatio: project.imageRatio }}
       >
         <div className="project-card__image-inner">
