@@ -13,6 +13,11 @@ const ENTRIES: Entry[] = [
     degree: "Bachelor of Digital Strategy",
     period: "2024 – 2027",
   },
+  {
+    school: "St. John's Universal School, Mumbai",
+    degree: "ICSE & ISC",
+    period: "2018 – 2022",
+  },
 ];
 
 const ROW_HEIGHT = 64;
