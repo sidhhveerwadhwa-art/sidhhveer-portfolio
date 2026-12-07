@@ -1,4 +1,5 @@
 import { ArrowLeft } from "lucide-react";
+import Image from "next/image";
 import Link from "next/link";
 import type { ReactNode } from "react";
 
@@ -11,6 +12,27 @@ export type RoleHighlight = {
   description: string;
 };
 
+export type RoleImage = {
+  src: string;
+  alt: string;
+};
+
+function RoleImageBlock({ image }: { image: RoleImage }): ReactNode {
+  return (
+    <FadeIn className="my-10">
+      <div className="border-foreground/8 bg-foreground/2 dark:bg-foreground/5 relative w-full overflow-hidden rounded-3xl border">
+        <Image
+          src={image.src}
+          alt={image.alt}
+          width={1600}
+          height={1200}
+          className="h-auto w-full object-contain"
+        />
+      </div>
+    </FadeIn>
+  );
+}
+
 export function RoleDetail({
   eyebrow,
   org,
@@ -19,6 +41,8 @@ export function RoleDetail({
   accent,
   summary,
   highlights,
+  imageBefore,
+  imageAfter,
 }: {
   eyebrow: string;
   org: string;
@@ -28,6 +52,10 @@ export function RoleDetail({
   accent: string;
   summary: string;
   highlights: RoleHighlight[];
+  /** optional image shown just before the "What I did" showcase */
+  imageBefore?: RoleImage;
+  /** optional image shown just after the "What I did" showcase */
+  imageAfter?: RoleImage;
 }): ReactNode {
   return (
     <main id="main-content" className="flex flex-1 flex-col">
@@ -77,6 +105,8 @@ export function RoleDetail({
           </p>
         </FadeIn>
 
+        {imageBefore ? <RoleImageBlock image={imageBefore} /> : null}
+
         {highlights.length > 0 ? (
           <FadeIn delay={0.15} className="mt-10 flex flex-col gap-4">
             <h2 className="text-foreground text-[15px] font-semibold tracking-tight">
@@ -99,6 +129,8 @@ export function RoleDetail({
             </div>
           </FadeIn>
         ) : null}
+
+        {imageAfter ? <RoleImageBlock image={imageAfter} /> : null}
       </section>
 
       <ContactCard />

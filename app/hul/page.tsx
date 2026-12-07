@@ -19,6 +19,14 @@ export default function HulPage(): ReactNode {
       period="Apr 2026 – Jun 2026"
       accent="#1F36C7"
       summary="A branding and marketing internship at Hindustan Unilever Limited in Mumbai, working across the Minimalist and Nexus brands — spanning competitive analysis, market research, consumer field work, and category expansion research."
+      imageBefore={{
+        src: "/hul/hul-1.webp",
+        alt: "Presenting consumer research at Hindustan Unilever Limited",
+      }}
+      imageAfter={{
+        src: "/hul/hul-2.webp",
+        alt: "HUL's product category wall at the Mumbai office",
+      }}
       highlights={[
         {
           title: "Competitive analysis",
