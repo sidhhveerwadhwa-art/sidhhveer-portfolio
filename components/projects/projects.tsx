@@ -144,43 +144,6 @@ const PROJECTS: Project[] = [
     image: "/projects/project-10.webp",
     imageAlt: "Tide habit tracker mockup",
   },
-  {
-    id: "paypal",
-    icon: LineChart,
-    iconLabel: "PayPal",
-    title:
-      'PayPal Diwali 2026: "Duniya Se Ghar Tak", an integrated media plan.',
-    description:
-      "An integrated media plan for a spec project with TONIC Worldwide.",
-    meta: "Media planning, 2026",
-    imageRatio: 1024 / 768,
-    image: "/projects/project-11.webp",
-    imageAlt: "PayPal Diwali media plan mockup",
-  },
-  {
-    id: "kitkat",
-    icon: Wand2,
-    iconLabel: "KitKat",
-    title: "KitKat spec campaign: concepts and key visuals.",
-    description:
-      "Campaign concepts and key visuals for a KitKat pitch, developed in Bloom.",
-    meta: "Spec campaign, 2026",
-    imageRatio: 1024 / 768,
-    image: "/projects/project-12.webp",
-    imageAlt: "KitKat campaign key visual mockup",
-  },
-  {
-    id: "reliance",
-    icon: Layers,
-    iconLabel: "Reliance",
-    title: "Redesigning the Reliance Digital app UI and UX.",
-    description:
-      "A college assignment: a UI/UX redesign of the Reliance Digital app, worked out in Figma.",
-    meta: "UI/UX redesign, College",
-    imageRatio: 1024 / 768,
-    image: "/projects/project-13.webp",
-    imageAlt: "Reliance Digital app redesign mockup",
-  },
 ];
 
 export type ProjectsProps = {
