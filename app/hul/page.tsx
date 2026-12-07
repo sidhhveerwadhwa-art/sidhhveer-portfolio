@@ -27,9 +27,9 @@ export default function HulPage(): ReactNode {
       }}
       imageAfter={{
         src: "/hul/hul-2.webp",
-        alt: "HUL's product category wall at the Mumbai office",
-        width: 900,
-        height: 1600,
+        alt: "At the HUL Mumbai office",
+        width: 1023,
+        height: 1280,
       }}
       highlights={[
         {

@@ -22,13 +22,13 @@ export type RoleImage = {
 function RoleImageBlock({ image }: { image: RoleImage }): ReactNode {
   return (
     <FadeIn className="my-10 flex justify-center">
-      <div className="border-foreground/8 bg-foreground/2 dark:bg-foreground/5 inline-flex max-h-100 overflow-hidden rounded-3xl border p-2">
+      <div className="border-foreground/8 bg-foreground/2 dark:bg-foreground/5 inline-flex max-h-130 overflow-hidden rounded-3xl border p-2">
         <Image
           src={image.src}
           alt={image.alt}
           width={image.width}
           height={image.height}
-          className="max-h-96 w-auto rounded-2xl object-contain"
+          className="max-h-125 w-auto rounded-2xl object-contain"
         />
       </div>
     </FadeIn>
