@@ -34,8 +34,8 @@ export function ContactButton(): ReactNode {
   };
 
   return (
-    <motion.button
-      type="button"
+    <motion.a
+      href={`mailto:${EMAIL}`}
       layout
       onClick={handleCopy}
       onHoverStart={() => setOpen(true)}
@@ -43,7 +43,7 @@ export function ContactButton(): ReactNode {
       onFocus={() => setOpen(true)}
       onBlur={() => setOpen(false)}
       aria-label={
-        copied ? "Email copied" : open ? `Copy ${EMAIL}` : "Show email"
+        copied ? "Opening your email app" : open ? `Email ${EMAIL}` : "Email me"
       }
       transition={{ layout: { duration: 0.55, ease: EASE } }}
       style={{ borderRadius: 12 }}
@@ -109,6 +109,6 @@ export function ContactButton(): ReactNode {
           )}
         </AnimatePresence>
       </motion.span>
-    </motion.button>
+    </motion.a>
   );
 }
