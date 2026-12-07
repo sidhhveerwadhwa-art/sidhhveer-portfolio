@@ -223,7 +223,7 @@ function ProjectCard({
       </header>
 
       <div
-        className="project-card__image ring-foreground/5 bg-foreground/5 relative w-full overflow-hidden rounded-2xl ring-1"
+        className="project-card__image ring-foreground/5 bg-foreground/5 relative w-full overflow-hidden rounded-2xl p-2.5 ring-1 sm:p-3"
         style={{ aspectRatio: project.imageRatio }}
       >
         <div className="project-card__image-inner">
@@ -232,7 +232,7 @@ function ProjectCard({
             alt={project.imageAlt}
             fill
             sizes="(min-width: 1024px) 540px, (min-width: 768px) 45vw, 100vw"
-            className="object-cover"
+            className="rounded-lg object-contain"
             priority={index < 2}
           />
         </div>
