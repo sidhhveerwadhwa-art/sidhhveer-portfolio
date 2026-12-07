@@ -26,7 +26,13 @@ const CHIPS: Chip[] = [
   { label: "Google Sheets", slug: "googlesheets", bg: "#0F9D58", fg: "#ffffff" },
   { label: "Google AI", slug: "googlegemini", bg: "#1a73e8", fg: "#ffffff" },
   { label: "Claude", slug: "claude", bg: "#D97757", fg: "#ffffff" },
-  { label: "Antigravity", bg: "#202124", fg: "#ffffff" },
+  {
+    label: "Antigravity",
+    bg: "#202124",
+    fg: "#ffffff",
+    iconUrl:
+      "https://raw.githubusercontent.com/lobehub/lobe-icons/refs/heads/master/packages/static-png/light/antigravity-color.png",
+  },
 ];
 
 const CHIP_RADIUS = 14;
