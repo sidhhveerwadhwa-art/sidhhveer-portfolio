@@ -26,19 +26,7 @@ export default function HomePage(): ReactNode {
         </FadeIn>
       </section>
 
-      <Projects
-        withHeadline
-        category="personal"
-        heading="Home projects"
-        subheading="Independent and freelance work, built outside of coursework."
-      />
-
-      <Projects
-        withHeadline
-        category="college"
-        heading="College projects"
-        subheading="Assignments, case studies and decks from my marketing coursework."
-      />
+      <Projects withHeadline viewMoreVisible />
 
       <section className="mx-auto w-full max-w-[40rem] px-6 sm:px-10">
         <FadeIn className="flex flex-col gap-10">

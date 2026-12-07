@@ -8,6 +8,7 @@ const ENTRIES: ExperienceEntry[] = [
     role: "Marketing Intern — Minimalist & Nexxus",
     period: "Add dates",
     brand: "#1F36C7",
+    href: "/projects#hul",
   },
 ];
 

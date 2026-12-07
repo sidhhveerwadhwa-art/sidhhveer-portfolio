@@ -15,12 +15,6 @@ const ENTRIES: ExperienceEntry[] = [
     period: "Add dates",
     brand: "#1f1f1f",
   },
-  {
-    company: "Salon Soirée",
-    role: "Marketing Manager",
-    period: "Add dates",
-    brand: "#444444",
-  },
 ];
 
 export function CollegeEvents(): ReactNode {

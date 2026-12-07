@@ -2,6 +2,7 @@
 
 import { ChevronDown } from "lucide-react";
 import { AnimatePresence, motion } from "motion/react";
+import Link from "next/link";
 import { useState, type ReactNode } from "react";
 
 export type ExperienceEntry = {
@@ -10,6 +11,7 @@ export type ExperienceEntry = {
   period: string;
   slug?: string;
   brand?: string;
+  href?: string;
 };
 
 const ROW_HEIGHT = 64;
@@ -54,25 +56,45 @@ export function ExperienceList({
           style={{ overflow: "hidden" }}
         >
           <ul className="flex flex-col gap-2">
-            {entries.map((entry) => (
-              <li
-                key={`${entry.company}-${entry.period}`}
-                className="bg-background border-foreground/5 flex items-center gap-4 rounded-3xl border p-2"
-                style={{ minHeight: ROW_HEIGHT }}
-              >
-                <CompanyLogo entry={entry} />
-                <div className="flex min-w-0 flex-col">
-                  <span className="text-foreground text-[17px] font-semibold tracking-tight sm:text-[18px]">
-                    {entry.company}
-                  </span>
-                  <span className="text-foreground/65 mt-0.5 text-[14px] tracking-tight sm:text-[15px]">
-                    {entry.role}
-                    <span className="text-foreground/30 mx-2">•</span>
-                    <span className="text-foreground/55">{entry.period}</span>
-                  </span>
-                </div>
-              </li>
-            ))}
+            {entries.map((entry) => {
+              const rowClassName =
+                "bg-background border-foreground/5 flex items-center gap-4 rounded-3xl border p-2";
+              const content = (
+                <>
+                  <CompanyLogo entry={entry} />
+                  <div className="flex min-w-0 flex-col">
+                    <span className="text-foreground text-[17px] font-semibold tracking-tight sm:text-[18px]">
+                      {entry.company}
+                    </span>
+                    <span className="text-foreground/65 mt-0.5 text-[14px] tracking-tight sm:text-[15px]">
+                      {entry.role}
+                      <span className="text-foreground/30 mx-2">•</span>
+                      <span className="text-foreground/55">{entry.period}</span>
+                    </span>
+                  </div>
+                </>
+              );
+              return (
+                <li
+                  key={`${entry.company}-${entry.period}`}
+                  style={{ minHeight: ROW_HEIGHT }}
+                >
+                  {entry.href ? (
+                    <Link
+                      href={entry.href}
+                      className={`focus-ring hover:bg-foreground/3 ${rowClassName}`}
+                      style={{ minHeight: ROW_HEIGHT }}
+                    >
+                      {content}
+                    </Link>
+                  ) : (
+                    <div className={rowClassName} style={{ minHeight: ROW_HEIGHT }}>
+                      {content}
+                    </div>
+                  )}
+                </li>
+              );
+            })}
           </ul>
         </motion.div>
 

@@ -7,8 +7,6 @@ const SKILLS = [
   "Campaign Planning",
   "Copywriting",
   "Google Ads",
-  "Deck Design",
-  "UI/UX Design",
 ];
 
 export function Skills(): ReactNode {

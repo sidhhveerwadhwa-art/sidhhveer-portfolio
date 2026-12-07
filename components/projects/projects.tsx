@@ -29,13 +29,25 @@ type Project = {
   image: string;
   imageAlt: string;
   href?: string;
-  category: "personal" | "college";
+  noExternalLink?: boolean;
 };
 
 const PROJECTS: Project[] = [
   {
+    id: "hul",
+    icon: Briefcase,
+    iconLabel: "HUL",
+    title: "Hindustan Unilever Limited \u2014 Marketing Intern",
+    description:
+      "Marketing internship across the Minimalist and Nexxus brands.",
+    meta: "Marketing Intern, HUL",
+    imageRatio: 1024 / 768,
+    image: "/projects/project-1.webp",
+    imageAlt: "Hindustan Unilever Limited internship preview",
+    noExternalLink: true,
+  },
+  {
     id: "salon",
-    category: "college",
     icon: Briefcase,
     iconLabel: "Salon Soirée",
     title: "Salon Soirée marketing documents",
@@ -49,7 +61,6 @@ const PROJECTS: Project[] = [
   },
   {
     id: "jarvis",
-    category: "college",
     icon: Bot,
     iconLabel: "Project Jarvis",
     title: "Project Jarvis presentation",
@@ -63,7 +74,6 @@ const PROJECTS: Project[] = [
   },
   {
     id: "lbm",
-    category: "college",
     icon: Sparkles,
     iconLabel: "Luxury Brand Management",
     title: "Luxury brand management presentation",
@@ -77,7 +87,6 @@ const PROJECTS: Project[] = [
   },
   {
     id: "paypal2",
-    category: "college",
     icon: LineChart,
     iconLabel: "PayPal",
     title: "PayPal presentation",
@@ -90,7 +99,6 @@ const PROJECTS: Project[] = [
   },
   {
     id: "coke",
-    category: "college",
     icon: Layers,
     iconLabel: "Coca-Cola Font Evolution",
     title: "Coca-Cola font evolution and brand identity",
@@ -104,7 +112,6 @@ const PROJECTS: Project[] = [
   },
   {
     id: "vastrado",
-    category: "personal",
     icon: Wand2,
     iconLabel: "Vastrado",
     title: "Vastrado Google Paid Ads",
@@ -117,7 +124,6 @@ const PROJECTS: Project[] = [
   },
   {
     id: "wattpad",
-    category: "personal",
     icon: Compass,
     iconLabel: "Wattpad",
     title: "Wattpad Rebranding",
@@ -130,7 +136,6 @@ const PROJECTS: Project[] = [
   },
   {
     id: "hakim",
-    category: "college",
     icon: Layers,
     iconLabel: "Hakim Aalim presentation",
     title: "Hakim Aalim presentation",
@@ -146,33 +151,25 @@ const PROJECTS: Project[] = [
 export type ProjectsProps = {
   withHeadline?: boolean;
   viewMoreVisible?: boolean;
-  category?: "personal" | "college";
-  heading?: string;
-  subheading?: string;
 };
 
 export function Projects({
   withHeadline = false,
   viewMoreVisible = false,
-  category,
-  heading = "My projects",
-  subheading = "From playful experiments to thoughtful systems, a look at the work I\u2019m proud to have shipped.",
 }: ProjectsProps): ReactNode {
-  const filtered = category
-    ? PROJECTS.filter((p) => p.category === category)
-    : PROJECTS;
-  const items = viewMoreVisible ? filtered.slice(0, 4) : filtered;
+  const items = viewMoreVisible ? PROJECTS.slice(0, 4) : PROJECTS;
 
   return (
-    <section className="relative w-full">
+    <section id="my-work" className="relative w-full">
       <div className="mx-auto w-full max-w-275 px-6 sm:px-10">
         {withHeadline ? (
           <FadeIn className="flex flex-col items-center gap-5 pt-12 pb-10 text-center sm:pt-20 sm:pb-14">
             <h2 className="text-foreground font-serif text-[2.5rem] leading-[1.05] font-medium tracking-tight md:text-[3rem] lg:text-[3.5rem]">
-              {heading}
+              My work
             </h2>
             <p className="text-foreground/65 max-w-[33ch] text-[18px] leading-[1.45] tracking-tight sm:text-[20px]">
-              {subheading}
+              From playful experiments to thoughtful systems, a look at the
+              work I&rsquo;m proud to have shipped.
             </p>
           </FadeIn>
         ) : null}
@@ -253,8 +250,9 @@ function ProjectCard({
   );
   return (
     <FadeIn
+      id={project.id}
       delay={Math.min(index * 0.06, 0.3)}
-      className="mb-6 break-inside-avoid md:mb-7"
+      className="mb-6 scroll-mt-28 break-inside-avoid md:mb-7"
     >
       {project.href ? (
         <a
