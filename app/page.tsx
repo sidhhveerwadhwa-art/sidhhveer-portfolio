@@ -5,7 +5,6 @@ import { Skills } from "@/components/about/skills";
 import { Stack } from "@/components/about/stack";
 import { ContactCard } from "@/components/contact/contact-card";
 import { Hero } from "@/components/hero/hero";
-import { Projects } from "@/components/projects/projects";
 import { FadeIn } from "@/components/ui/motion-primitives";
 import { createMetadata, siteConfig } from "@/lib/metadata";
 import type { Metadata } from "next";
@@ -51,7 +50,6 @@ export default function HomePage(): ReactNode {
         </FadeIn>
       </section>
 
-      <Projects viewMoreVisible />
       <ContactCard />
       <div className="h-12 sm:h-16" />
     </main>
