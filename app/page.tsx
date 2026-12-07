@@ -29,7 +29,7 @@ export default function HomePage(): ReactNode {
               A <strong className="font-semibold text-foreground">marketing student</strong> at Jai Hind College, Mumbai, studying Digital Strategy. I care about <strong className="font-semibold text-foreground">brand thinking</strong> and <strong className="font-semibold text-foreground">clear, honest campaigns</strong>, and I like the work where strategy meets the craft.
             </p>
             <p>
-              I started out in content and brand work, then moved into running marketing for student organisations and a marketing internship at Hindustan Unilever across the Minimalist and Nexus brands. Each one taught me something different about how a brand meets its customer.
+              I started out in content and brand work, then moved into running marketing for student organisations and a marketing internship at Hindustan Unilever on the Minimalist brand. Each one taught me something different about how a brand meets its customer.
             </p>
             <p>
               Heading into <strong className="font-semibold text-foreground">FMCG and brand management</strong> in India, with an MBA planned around 2030. I&rsquo;m always open to <strong className="font-semibold text-foreground">brand, marketing and strategy conversations</strong>.

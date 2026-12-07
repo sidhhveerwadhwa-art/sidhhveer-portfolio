@@ -5,7 +5,7 @@ import { ExperienceList, type ExperienceEntry } from "./experience-list";
 const ENTRIES: ExperienceEntry[] = [
   {
     company: "Hindustan Unilever Limited",
-    role: "Branding & Marketing Intern — Minimalist & Nexus",
+    role: "Branding & Marketing Intern — Minimalist",
     period: "Apr 2026 – Jun 2026",
     brand: "#1F36C7",
     href: "/hul",
