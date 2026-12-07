@@ -14,14 +14,14 @@ export function Hero(): ReactNode {
         <div className="grid grid-cols-1 items-center gap-8 md:grid-cols-2 md:gap-8">
           <FadeIn className="flex flex-col gap-4">
             <p className="text-[20px] leading-tight tracking-tight font-medium text-foreground">
-              Hey
+              Hi
               <span aria-hidden="true" className="mx-0.5">
                 👋
               </span>
-              , I&rsquo;m Veer
+              , I&rsquo;m Sidhhveer
             </p>
 
-            <h1 className="text-[2.75rem] font-medium leading-[1.05] tracking-tight text-foreground md:text-[2.5rem] lg:text-[3.65rem]">
+            <h1 className="text-[3.25rem] font-medium leading-[1.05] tracking-tight text-foreground md:text-[3rem] lg:text-[4.35rem]">
               <span className="block whitespace-nowrap">
                 Brand strategist &
               </span>
