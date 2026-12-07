@@ -15,18 +15,20 @@ export type RoleHighlight = {
 export type RoleImage = {
   src: string;
   alt: string;
+  width: number;
+  height: number;
 };
 
 function RoleImageBlock({ image }: { image: RoleImage }): ReactNode {
   return (
-    <FadeIn className="my-10">
-      <div className="border-foreground/8 bg-foreground/2 dark:bg-foreground/5 relative w-full overflow-hidden rounded-3xl border">
+    <FadeIn className="my-10 flex justify-center">
+      <div className="border-foreground/8 bg-foreground/2 dark:bg-foreground/5 inline-flex max-h-100 overflow-hidden rounded-3xl border p-2">
         <Image
           src={image.src}
           alt={image.alt}
-          width={1600}
-          height={1200}
-          className="h-auto w-full object-contain"
+          width={image.width}
+          height={image.height}
+          className="max-h-96 w-auto rounded-2xl object-contain"
         />
       </div>
     </FadeIn>

@@ -22,10 +22,14 @@ export default function HulPage(): ReactNode {
       imageBefore={{
         src: "/hul/hul-1.webp",
         alt: "Presenting consumer research at Hindustan Unilever Limited",
+        width: 1600,
+        height: 900,
       }}
       imageAfter={{
         src: "/hul/hul-2.webp",
         alt: "HUL's product category wall at the Mumbai office",
+        width: 900,
+        height: 1600,
       }}
       highlights={[
         {
