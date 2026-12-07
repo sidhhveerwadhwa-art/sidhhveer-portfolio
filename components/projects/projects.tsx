@@ -34,19 +34,6 @@ type Project = {
 
 const PROJECTS: Project[] = [
   {
-    id: "hul",
-    icon: Briefcase,
-    iconLabel: "HUL",
-    title: "Hindustan Unilever Limited \u2014 Marketing Intern",
-    description:
-      "Marketing internship across the Minimalist and Nexxus brands.",
-    meta: "Marketing Intern, HUL",
-    imageRatio: 1024 / 768,
-    image: "/projects/project-1.webp",
-    imageAlt: "Hindustan Unilever Limited internship preview",
-    noExternalLink: true,
-  },
-  {
     id: "salon",
     icon: Briefcase,
     iconLabel: "Salon Soirée",
