@@ -1,4 +1,4 @@
-import { Linkedin, Mail, Phone } from "lucide-react";
+import { FileDown, Linkedin, Mail, Phone } from "lucide-react";
 import Link from "next/link";
 import type { ReactNode } from "react";
 
@@ -8,6 +8,9 @@ import { ShaderFlow } from "../shaders/shader-flow";
 
 const CARD_FADE_MASK =
   "radial-gradient(ellipse 90% 110% at 50% 50%, rgba(0,0,0,1) 0%, rgba(0,0,0,0.92) 40%, rgba(0,0,0,0.7) 70%, rgba(0,0,0,0.4) 90%, rgba(0,0,0,0.15) 100%)";
+
+export const RESUME_HREF = "/resume/Sidhhveer_Wadhwa_Resume.pdf";
+export const RESUME_FILENAME = "Sidhhveer Wadhwa Resume.pdf";
 
 const CONTACT_LINKS = [
   {
@@ -24,6 +27,12 @@ const CONTACT_LINKS = [
     label: "LinkedIn",
     href: "https://www.linkedin.com/in/sidhhveer-wadhwa",
     icon: Linkedin,
+  },
+  {
+    label: "Download Resume",
+    href: RESUME_HREF,
+    icon: FileDown,
+    download: RESUME_FILENAME,
   },
 ];
 
@@ -57,16 +66,18 @@ export function ContactCard(): ReactNode {
               </div>
 
               <div className="border-foreground/8 flex flex-col justify-center gap-3 rounded-[1.1rem] border bg-background p-6 sm:p-8">
-                {CONTACT_LINKS.map(({ label, href, icon: Icon }) => {
+                {CONTACT_LINKS.map(({ label, href, icon: Icon, download }) => {
                   const isExternal = href.startsWith("http");
                   return (
                     <Link
                       key={label}
                       href={href}
                       className="focus-ring group border-foreground/6 hover:border-foreground/15 hover:bg-foreground/2 flex items-center gap-3 rounded-xl border bg-background px-4 py-3 transition-colors"
-                      {...(isExternal
-                        ? { target: "_blank", rel: "noopener noreferrer" }
-                        : {})}
+                      {...(download
+                        ? { download }
+                        : isExternal
+                          ? { target: "_blank", rel: "noopener noreferrer" }
+                          : {})}
                     >
                       <span className="border-foreground/8 text-foreground/70 group-hover:text-foreground inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border bg-background transition-colors">
                         <Icon className="h-4 w-4" strokeWidth={2.25} aria-hidden="true" />

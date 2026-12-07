@@ -14,10 +14,9 @@ type Chip = {
 const CHIPS: Chip[] = [
   {
     label: "Figma",
-    slug: "figma",
     bg: "#1f1f1f",
     fg: "#ffffff",
-    iconUrl: "https://svgl.app/library/figma.svg",
+    iconUrl: "/logos/tools/figma.svg",
   },
   {
     label: "Canva",
@@ -25,12 +24,42 @@ const CHIPS: Chip[] = [
     fg: "#ffffff",
     iconUrl: "/logos/canva.webp",
   },
-  { label: "Google Ads", slug: "googleads", bg: "#4285F4", fg: "#ffffff" },
-  { label: "Google Sheets", slug: "googlesheets", bg: "#0F9D58", fg: "#ffffff" },
-  { label: "Google AI", slug: "googlegemini", bg: "#1a73e8", fg: "#ffffff" },
-  { label: "Claude", slug: "claude", bg: "#D97757", fg: "#ffffff" },
-  { label: "NotebookLM", slug: "notebooklm", bg: "#6A4FBD", fg: "#ffffff" },
-  { label: "Google Workspace", slug: "google", bg: "#1a73e8", fg: "#ffffff" },
+  {
+    label: "Google Ads",
+    bg: "#4285F4",
+    fg: "#ffffff",
+    iconUrl: "/logos/tools/google-ads.svg",
+  },
+  {
+    label: "Google Sheets",
+    bg: "#0F9D58",
+    fg: "#ffffff",
+    iconUrl: "/logos/tools/google-sheets.svg",
+  },
+  {
+    label: "Google AI",
+    bg: "#1a73e8",
+    fg: "#ffffff",
+    iconUrl: "/logos/tools/google-ai.svg",
+  },
+  {
+    label: "Claude",
+    bg: "#D97757",
+    fg: "#ffffff",
+    iconUrl: "/logos/tools/claude.svg",
+  },
+  {
+    label: "NotebookLM",
+    bg: "#6A4FBD",
+    fg: "#ffffff",
+    iconUrl: "/logos/tools/notebooklm.svg",
+  },
+  {
+    label: "Google Workspace",
+    bg: "#1a73e8",
+    fg: "#ffffff",
+    iconUrl: "/logos/tools/google-workspace.svg",
+  },
   {
     label: "Antigravity",
     bg: "#202124",
