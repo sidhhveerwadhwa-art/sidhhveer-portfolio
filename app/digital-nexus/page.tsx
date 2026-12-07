@@ -19,6 +19,18 @@ export default function DigitalNexusPage(): ReactNode {
       period="Dec 2024 – Jun 2025"
       accent="#1f1f1f"
       summary="Served as the inaugural Head of Marketing for the first edition of Jai Hind Digital Nexus, a flagship event celebrating the Bachelor of Digital Strategy programme — leading marketing initiatives, sponsorship acquisition and brand partnerships for a multi-format event featuring digital-focused competitions, industry panels and sessions with business leaders."
+      imageBefore={{
+        src: "/digital-nexus/digital-nexus-2.webp",
+        alt: "Jai Hind Digital Nexus core team",
+        width: 1600,
+        height: 1200,
+      }}
+      imageAfter={{
+        src: "/digital-nexus/digital-nexus-1.webp",
+        alt: "Head of Marketing, Jai Hind Digital Nexus",
+        width: 1200,
+        height: 1600,
+      }}
       highlights={[
         {
           title: "Brand partnerships",
