@@ -25,12 +25,15 @@ const ENTRIES: ExperienceEntry[] = [
     period: "Dec 2025 – Mar 2026",
     brand: "#0F9D8C",
     href: "/fmbh",
+    logoSrc: "/logos/fmbh.webp",
   },
   {
     company: "Jai Hind College Admission Committee",
     role: "Committee Member",
     period: "Apr 2025 – Jul 2025",
     brand: "#1F36C7",
+    href: "/admission-committee",
+    logoSrc: "/logos/jai-hind-college.webp",
   },
 ];
 

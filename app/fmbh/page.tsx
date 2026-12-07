@@ -18,8 +18,29 @@ export default function FmbhPage(): ReactNode {
       role="Hospitality Member"
       period="Dec 2025 – Mar 2026"
       accent="#0F9D8C"
-      summary="Served on the hospitality organising committee for FMBH, making sure everything was ready on the day and looking after senior and VIP guests throughout the event."
-      highlights={[]}
+      summary="Served as a Hospitality Committee Member for FMBH at Jai Hind College, managing guest hospitality and on-ground coordination for college events to ensure a seamless experience for distinguished guests, business professionals and attendees."
+      highlights={[
+        {
+          title: "Crowd management",
+          description:
+            "Facilitated crowd management for 300+ attendees within the auditorium, alongside 50–80 guests participating in external high-tea and networking gatherings.",
+        },
+        {
+          title: "Guest reception & coordination",
+          description:
+            "Assisted in guest reception, attendee guidance and hospitality operations, maintaining smooth movement between event venues and networking spaces.",
+        },
+        {
+          title: "Professional engagement",
+          description:
+            "Interacted with senior professionals, business leaders and distinguished guests, supporting relationship-building and professional engagement.",
+        },
+        {
+          title: "Event-day coordination",
+          description:
+            "Coordinated with the hospitality team to manage event-day requirements, guest assistance and overall attendee experience.",
+        },
+      ]}
     />
   );
 }
