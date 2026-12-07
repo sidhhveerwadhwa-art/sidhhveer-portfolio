@@ -132,18 +132,6 @@ const PROJECTS: Project[] = [
     imageAlt: "Hakim Aalim presentation preview",
     href: "https://www.canva.com/design/DAGrVvvrIgI/3VPsuN8w4YSxkj63AX8LRw/edit",
   },
-  {
-    id: "tide",
-    icon: Compass,
-    iconLabel: "Tide",
-    title: "A habit tracker with an ocean-line interface and no lists.",
-    description:
-      "Tide turns daily habits into a calm, visual rhythm. Built in Lovable.",
-    meta: "Product builder, 2026",
-    imageRatio: 1024 / 768,
-    image: "/projects/project-10.webp",
-    imageAlt: "Tide habit tracker mockup",
-  },
 ];
 
 export type ProjectsProps = {
