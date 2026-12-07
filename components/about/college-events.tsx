@@ -8,12 +8,14 @@ const ENTRIES: ExperienceEntry[] = [
     role: "VP Marketing",
     period: "2024 – Jun 2026",
     brand: "#FFD600",
+    href: "/jbc",
   },
   {
     company: "Jai Hind Digital Nexus",
     role: "Head of Marketing",
     period: "Add dates",
     brand: "#1f1f1f",
+    href: "/digital-nexus",
   },
 ];
 
