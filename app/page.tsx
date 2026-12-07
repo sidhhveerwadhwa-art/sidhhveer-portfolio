@@ -43,7 +43,10 @@ export default function HomePage(): ReactNode {
         </FadeIn>
       </section>
 
-      <section className="mx-auto w-full max-w-160 px-6 sm:px-10">
+      <section
+        id="professional-experience"
+        className="mx-auto w-full max-w-160 scroll-mt-28 px-6 sm:px-10"
+      >
         <FadeIn className="flex flex-col gap-10">
           <Skills />
           <Education />

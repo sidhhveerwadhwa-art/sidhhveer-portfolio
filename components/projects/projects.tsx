@@ -23,6 +23,7 @@ type Project = {
   id: string;
   icon: ComponentType<{ className?: string }>;
   iconLabel: string;
+  logoSlug?: string;
   title: string;
   description: string;
   meta: string;
@@ -77,6 +78,7 @@ const PROJECTS: Project[] = [
     id: "paypal2",
     icon: LineChart,
     iconLabel: "PayPal",
+    logoSlug: "paypal",
     title: "PayPal presentation",
     description: "A PayPal presentation from my marketing coursework.",
     meta: "Presentation",
@@ -89,6 +91,7 @@ const PROJECTS: Project[] = [
     id: "coke",
     icon: Layers,
     iconLabel: "Coca-Cola Font Evolution",
+    logoSlug: "cocacola",
     title: "Coca-Cola font evolution and brand identity",
     description:
       "A look at how Coca-Cola's typography and brand identity evolved over time.",
@@ -114,6 +117,7 @@ const PROJECTS: Project[] = [
     id: "wattpad",
     icon: Compass,
     iconLabel: "Wattpad",
+    logoSlug: "wattpad",
     title: "Wattpad Rebranding",
     description: "A rebranding concept for Wattpad.",
     meta: "Brand Identity",
@@ -199,8 +203,19 @@ function ProjectCard({
   const card = (
     <article className="project-card border-foreground/8 bg-background flex cursor-pointer flex-col gap-4 rounded-3xl border p-3 sm:p-3.5">
       <header className="flex items-center gap-2.5 px-1 pt-2">
-        <span className="border-foreground/10 bg-background inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-lg border">
-          <Icon className="text-foreground h-3.5 w-3.5" aria-hidden="true" />
+        <span className="border-foreground/10 bg-background inline-flex h-8 w-8 shrink-0 items-center justify-center overflow-hidden rounded-lg border">
+          {project.logoSlug ? (
+            <img
+              src={`https://cdn.simpleicons.org/${project.logoSlug}`}
+              alt=""
+              width={16}
+              height={16}
+              className="h-4 w-4"
+              draggable={false}
+            />
+          ) : (
+            <Icon className="text-foreground h-3.5 w-3.5" aria-hidden="true" />
+          )}
         </span>
         <span className="text-foreground text-sm font-medium tracking-tight">
           {project.iconLabel}
