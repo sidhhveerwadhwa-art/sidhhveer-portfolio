@@ -5,6 +5,7 @@ type Entry = {
   degree: string;
   period: string;
   slug?: string;
+  logoSrc?: string;
 };
 
 const ENTRIES: Entry[] = [
@@ -12,11 +13,13 @@ const ENTRIES: Entry[] = [
     school: "Jai Hind College, Mumbai",
     degree: "Bachelor of Digital Strategy",
     period: "2024 – 2027",
+    logoSrc: "/logos/jai-hind-college.webp",
   },
   {
     school: "St. John's Universal School, Mumbai",
     degree: "ICSE & ISC",
     period: "2018 – 2022",
+    logoSrc: "/logos/st-johns-universal.webp",
   },
 ];
 
@@ -59,11 +62,20 @@ function SchoolLogo({ entry }: { entry: Entry }): ReactNode {
   const initials = entry.school.charAt(0);
   return (
     <span
-      className="border-foreground/15 inline-flex h-12 w-12 shrink-0 items-center justify-center border"
+      className="border-foreground/15 inline-flex h-12 w-12 shrink-0 items-center justify-center overflow-hidden border bg-white"
       aria-hidden="true"
       style={{ borderRadius: 14 }}
     >
-      {entry.slug ? (
+      {entry.logoSrc ? (
+        <img
+          src={entry.logoSrc}
+          alt=""
+          width={48}
+          height={48}
+          className="h-full w-full object-cover"
+          draggable={false}
+        />
+      ) : entry.slug ? (
         <img
           src={`https://cdn.simpleicons.org/${entry.slug}`}
           alt=""

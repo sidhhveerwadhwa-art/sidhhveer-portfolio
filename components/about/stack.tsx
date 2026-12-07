@@ -19,13 +19,18 @@ const CHIPS: Chip[] = [
     fg: "#ffffff",
     iconUrl: "https://svgl.app/library/figma.svg",
   },
-  { label: "Canva", slug: "canva", bg: "#00C4CC", fg: "#ffffff" },
+  {
+    label: "Canva",
+    bg: "#00C4CC",
+    fg: "#ffffff",
+    iconUrl: "/logos/canva.webp",
+  },
   { label: "Google Ads", slug: "googleads", bg: "#4285F4", fg: "#ffffff" },
-  { label: "Google Analytics", slug: "googleanalytics", bg: "#E37400", fg: "#ffffff" },
-  { label: "Notion", slug: "notion", bg: "#111111", fg: "#ffffff" },
   { label: "Google Sheets", slug: "googlesheets", bg: "#0F9D58", fg: "#ffffff" },
   { label: "Google AI", slug: "googlegemini", bg: "#1a73e8", fg: "#ffffff" },
   { label: "Claude", slug: "claude", bg: "#D97757", fg: "#ffffff" },
+  { label: "NotebookLM", slug: "notebooklm", bg: "#6A4FBD", fg: "#ffffff" },
+  { label: "Google Workspace", slug: "google", bg: "#1a73e8", fg: "#ffffff" },
   {
     label: "Antigravity",
     bg: "#202124",
@@ -223,7 +228,7 @@ export function Stack(): ReactNode {
         </h3>
       </div>
 
-      <div className="border-foreground/5 bg-foreground/2 dark:bg-foreground/5 relative h-40 overflow-hidden rounded-4xl border sm:h-64">
+      <div className="border-foreground/5 bg-foreground/2 dark:bg-foreground/5 relative h-52 overflow-hidden rounded-4xl border sm:h-80">
         <button
           type="button"
           onClick={() => setResetKey((k) => k + 1)}
