@@ -1,5 +1,4 @@
-import { Mail } from "lucide-react";
-import Image from "next/image";
+import { Linkedin, Mail, Phone } from "lucide-react";
 import Link from "next/link";
 import type { ReactNode } from "react";
 
@@ -9,6 +8,24 @@ import { ShaderFlow } from "../shaders/shader-flow";
 
 const CARD_FADE_MASK =
   "radial-gradient(ellipse 90% 110% at 50% 50%, rgba(0,0,0,1) 0%, rgba(0,0,0,0.92) 40%, rgba(0,0,0,0.7) 70%, rgba(0,0,0,0.4) 90%, rgba(0,0,0,0.15) 100%)";
+
+const CONTACT_LINKS = [
+  {
+    label: "sidhhveerwadhwa@gmail.com",
+    href: "mailto:sidhhveerwadhwa@gmail.com",
+    icon: Mail,
+  },
+  {
+    label: "+91 99200 65646",
+    href: "tel:+919920065646",
+    icon: Phone,
+  },
+  {
+    label: "LinkedIn",
+    href: "https://www.linkedin.com/in/sidhhveer-wadhwa",
+    icon: Linkedin,
+  },
+];
 
 export function ContactCard(): ReactNode {
   return (
@@ -39,62 +56,32 @@ export function ContactCard(): ReactNode {
                 <ContactCardCtas />
               </div>
 
-              <div className="border-foreground/8 flex flex-col items-center justify-center gap-6 rounded-[1.1rem] border bg-background p-6 sm:p-8">
-                <div className="flex items-center gap-3 opacity-75">
-                  <SocialIcon
-                    href="mailto:your.email@example.com"
-                    label="Email"
-                    lucideIcon={Mail}
-                  />
-                  <SocialIcon
-                    href="https://www.linkedin.com/in/your-profile"
-                    label="LinkedIn"
-                    imageSrc="/linkedin.svg"
-                  />
-                </div>
+              <div className="border-foreground/8 flex flex-col justify-center gap-3 rounded-[1.1rem] border bg-background p-6 sm:p-8">
+                {CONTACT_LINKS.map(({ label, href, icon: Icon }) => {
+                  const isExternal = href.startsWith("http");
+                  return (
+                    <Link
+                      key={label}
+                      href={href}
+                      className="focus-ring group border-foreground/6 hover:border-foreground/15 hover:bg-foreground/2 flex items-center gap-3 rounded-xl border bg-background px-4 py-3 transition-colors"
+                      {...(isExternal
+                        ? { target: "_blank", rel: "noopener noreferrer" }
+                        : {})}
+                    >
+                      <span className="border-foreground/8 text-foreground/70 group-hover:text-foreground inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border bg-background transition-colors">
+                        <Icon className="h-4 w-4" strokeWidth={2.25} aria-hidden="true" />
+                      </span>
+                      <span className="text-foreground/80 group-hover:text-foreground truncate text-[14px] font-medium tracking-tight transition-colors sm:text-[15px]">
+                        {label}
+                      </span>
+                    </Link>
+                  );
+                })}
               </div>
             </div>
           </div>
         </div>
       </FadeIn>
     </section>
-  );
-}
-
-function SocialIcon({
-  href,
-  label,
-  lucideIcon: LucideIcon,
-  imageSrc,
-}: {
-  href: string;
-  label: string;
-  lucideIcon?: React.ComponentType<{ className?: string; strokeWidth?: number }>;
-  imageSrc?: string;
-}): ReactNode {
-  const isExternal = href.startsWith("http");
-  const props = isExternal
-    ? { target: "_blank", rel: "noopener noreferrer" }
-    : {};
-  return (
-    <Link
-      href={href}
-      aria-label={label}
-      className="border-foreground/8 hover:border-foreground/15 focus-ring inline-flex h-11 w-11 items-center justify-center rounded-xl border bg-background text-foreground/70 transition-colors hover:text-foreground"
-      {...props}
-    >
-      {LucideIcon ? (
-        <LucideIcon className="h-4 w-4" strokeWidth={2.5} aria-hidden="true" />
-      ) : imageSrc ? (
-        <Image
-          src={imageSrc}
-          alt=""
-          width={14}
-          height={14}
-          aria-hidden="true"
-          className="max-h-[14px] max-w-[14px] object-contain dark:invert"
-        />
-      ) : null}
-    </Link>
   );
 }
