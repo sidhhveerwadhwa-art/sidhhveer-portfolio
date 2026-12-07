@@ -20,11 +20,8 @@ export function Hero(): ReactNode {
               , I&rsquo;m Sidhhveer
             </p>
 
-            <h1 className="text-[3.25rem] font-medium leading-[1.05] tracking-tight text-foreground md:text-[3rem] lg:text-[4.35rem]">
-              <span className="block whitespace-nowrap">
-                Aspiring brand strategist &
-              </span>
-              <span className="block whitespace-nowrap">digital marketer</span>
+            <h1 className="text-[3.25rem] font-medium leading-[1.05] tracking-tight text-foreground md:text-[2.5rem] lg:text-[3.4rem]">
+              Aspiring brand strategist &amp; digital marketer
             </h1>
 
             <p className="max-w-[34ch] text-[22px] leading-[1.4] tracking-tight text-foreground/65">

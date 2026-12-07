@@ -1,7 +1,6 @@
 import { CollegeEvents } from "@/components/about/college-events";
 import { Education } from "@/components/about/education";
 import { ProfessionalExperience } from "@/components/about/professional-experience";
-import { QuickStats } from "@/components/about/quick-stats";
 import { Skills } from "@/components/about/skills";
 import { Stack } from "@/components/about/stack";
 import { ContactCard } from "@/components/contact/contact-card";
@@ -22,12 +21,6 @@ export default function HomePage(): ReactNode {
   return (
     <main id="main-content" className="flex flex-1 flex-col gap-20 sm:gap-28">
       <Hero />
-
-      <section className="mx-auto w-full max-w-160 px-6 sm:px-10">
-        <FadeIn>
-          <QuickStats />
-        </FadeIn>
-      </section>
 
       <section className="mx-auto w-full max-w-160 px-6 sm:px-10">
         <FadeIn className="rounded-4xl border border-foreground/5 bg-foreground/1.5 p-8 sm:p-12 dark:bg-foreground/3">
