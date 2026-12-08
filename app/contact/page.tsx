@@ -65,7 +65,7 @@ export default function ContactPage(): ReactNode {
           </p>
 
           <h1 className="font-serif text-[3.4rem] leading-[0.95] font-medium tracking-tight text-foreground sm:text-[4.2rem] md:text-[4.75rem]">
-            Get in touch.
+            Gracias.
           </h1>
 
           <p className="max-w-[36ch] text-[20px] leading-[1.4] tracking-tight text-foreground/65 sm:text-[22px]">
