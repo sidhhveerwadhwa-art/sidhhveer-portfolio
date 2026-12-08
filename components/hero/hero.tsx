@@ -57,17 +57,15 @@ export function Hero(): ReactNode {
           <ScaleUnblur className="flex justify-center md:justify-start">
             <div className="relative">
               <div className="relative w-64 -rotate-3 border-2 border-foreground/85 bg-background p-3 shadow-[9px_9px_0_0_var(--foreground)] sm:w-72 dark:shadow-[9px_9px_0_0_rgba(255,255,255,0.14)]">
-                <div className="relative aspect-square w-full overflow-hidden rounded-full">
-                  <div className="absolute top-1/2 left-1/2 h-[145%] w-[145%] -translate-x-1/2 -translate-y-1/2 animate-[spin_10s_linear_infinite]">
-                    <Image
-                      src={PORTRAIT_SRC}
-                      alt="Sidhhveer portrait"
-                      fill
-                      sizes="(min-width: 640px) 288px, 256px"
-                      className="object-cover"
-                      priority
-                    />
-                  </div>
+                <div className="relative aspect-square w-full overflow-hidden">
+                  <Image
+                    src={PORTRAIT_SRC}
+                    alt="Sidhhveer portrait"
+                    fill
+                    sizes="(min-width: 640px) 288px, 256px"
+                    className="object-cover"
+                    priority
+                  />
                 </div>
                 <CropMarks />
                 <span
