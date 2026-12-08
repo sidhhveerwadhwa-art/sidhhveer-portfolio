@@ -1,3 +1,4 @@
+import { Scissors } from "lucide-react";
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
 
@@ -14,7 +15,25 @@ export const metadata: Metadata = createMetadata({
 export default function ContactPage(): ReactNode {
   return (
     <main id="main-content" className="flex flex-1 flex-col">
+      <div
+        aria-hidden="true"
+        className="h-2 w-full"
+        style={{
+          background:
+            "repeating-linear-gradient(-45deg, var(--foreground) 0 10px, transparent 10px 20px, #FFD600 20px 30px, transparent 30px 40px)",
+          opacity: 0.6,
+        }}
+      />
       <section className="relative mx-auto w-full max-w-275 overflow-hidden px-6 pt-36 pb-16 sm:px-10 sm:pt-44 sm:pb-20">
+        <div
+          aria-hidden="true"
+          className="absolute top-24 right-6 hidden h-24 w-24 -rotate-[10deg] items-center justify-center rounded-full border-2 border-dashed border-foreground/25 text-center font-mono text-[9px] leading-tight tracking-[0.2em] text-foreground/40 uppercase sm:flex md:right-16"
+        >
+          Posted
+          <br />
+          Mumbai
+        </div>
+
         <div className="absolute top-20 left-1/2 hidden h-28 w-28 -translate-x-56 animate-[spin_18s_linear_infinite] sm:block">
           <svg viewBox="0 0 100 100" className="h-full w-full">
             <defs>
@@ -62,6 +81,17 @@ export default function ContactPage(): ReactNode {
           </p>
         </FadeIn>
       </section>
+
+      <div className="relative mx-auto flex w-full max-w-275 items-center justify-center px-6 py-2 sm:px-10">
+        <div
+          aria-hidden="true"
+          className="absolute inset-x-6 border-t border-dashed border-foreground/20 sm:inset-x-10"
+        />
+        <span className="bg-background text-foreground/35 relative px-3">
+          <Scissors className="h-4 w-4 -rotate-90" aria-hidden="true" />
+        </span>
+      </div>
+
       <ContactCard />
       <div className="h-12 sm:h-16" />
     </main>
