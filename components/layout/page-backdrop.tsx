@@ -34,16 +34,16 @@ export function PageBackdrop(): ReactNode {
       aria-hidden="true"
       className="pointer-events-none fixed inset-0 -z-10 overflow-hidden"
     >
-      <div className="absolute inset-0 opacity-40">
+      <div className="absolute inset-0 opacity-55">
         <ShaderFlow
           brightness={3}
           iterations={16}
           scale={5}
-          flowSpeed={[0.1, 0.18]}
+          flowSpeed={[0.14, 0.24]}
           fadeRx={2.2}
           fadeRy={1.4}
-          colorLowA={[0.12, 0.16, 0.24]}
-          colorHighA={[0.7, 0.5, 0.26]}
+          colorLowA={[0.13, 0.13, 0.14]}
+          colorHighA={[0.46, 0.46, 0.48]}
         />
       </div>
     </div>
