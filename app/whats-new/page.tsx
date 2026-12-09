@@ -35,34 +35,70 @@ function Tag({ children }: { children: ReactNode }): ReactNode {
 }
 
 function SpanishCard(): ReactNode {
+  const stats = [
+    { value: "Top 9%", label: "Spanish learners" },
+    { value: "298", label: "day longest streak" },
+    { value: "13,440", label: "total XP" },
+  ];
   return (
-    <div className={`${CARD} md:col-span-4`}>
-      <div className="flex items-start justify-between gap-4">
-        <div className="flex flex-col gap-3">
-          <Tag>Learning</Tag>
-          <h2 className="font-serif text-[2.2rem] leading-[1] font-medium tracking-tight text-foreground sm:text-[2.8rem]">
+    <div className={`${CARD} md:col-span-6`}>
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute -top-24 -right-24 h-72 w-72 rounded-full bg-[#58CC02]/25 blur-3xl"
+      />
+      <div className="relative grid grid-cols-1 items-center gap-8 sm:grid-cols-[1fr_auto]">
+        <div className="flex min-w-0 flex-col gap-3">
+          <div className="flex items-center gap-3">
+            <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-white p-1.5">
+              <Image
+                src="/logos/now/duolingo.svg"
+                alt="Duolingo"
+                width={32}
+                height={32}
+                className="h-full w-full object-contain"
+              />
+            </span>
+            <Tag>Learning</Tag>
+          </div>
+          <h2 className="font-serif text-[2.4rem] leading-[1] font-medium tracking-tight text-foreground sm:text-[3rem]">
             Spanish
           </h2>
-          <p className="text-foreground/60 max-w-[34ch] text-[15px] leading-relaxed">
-            On a daily Duolingo streak, picking it up one lesson at a time.
+          <p className="text-foreground/65 max-w-[38ch] text-[15px] leading-relaxed">
+            A daily Duolingo habit &mdash; and 2026 wrapped with me in the top
+            9% of Spanish learners.
           </p>
+          <div className="mt-2 grid grid-cols-3 gap-2 sm:gap-3">
+            {stats.map((st) => (
+              <div
+                key={st.label}
+                className="rounded-2xl border border-[#58CC02]/30 bg-[#58CC02]/10 p-3"
+              >
+                <p className="font-serif text-[1.4rem] leading-none font-medium text-foreground sm:text-[1.7rem]">
+                  {st.value}
+                </p>
+                <p className="text-foreground/55 mt-1.5 text-[11.5px] leading-snug">
+                  {st.label}
+                </p>
+              </div>
+            ))}
+          </div>
         </div>
-        <span className="relative flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl bg-white p-2.5 transition-transform duration-500 group-hover:rotate-[-8deg] group-hover:scale-110 sm:h-20 sm:w-20">
-          <Image
-            src="/logos/now/duolingo.svg"
-            alt="Duolingo"
-            width={56}
-            height={56}
-            className="h-full w-full object-contain"
-          />
-          <span className="absolute -top-2 -right-2 text-[22px]" aria-hidden="true">
-            🔥
-          </span>
-        </span>
+
+        <div className="flex justify-center">
+          <div className="relative w-44 rotate-[4deg] overflow-hidden rounded-2xl border-4 border-white/90 shadow-[0_25px_50px_-15px_rgb(0_0_0/0.8)] transition-transform duration-500 group-hover:rotate-0 group-hover:scale-[1.04] sm:w-52">
+            <Image
+              src="/logos/now/duolingo-2026.webp"
+              alt="Duolingo 2026 Year in Review: top 9% Spanish learner, 298-day longest streak, 13,440 total XP"
+              width={567}
+              height={720}
+              className="h-auto w-full"
+            />
+          </div>
+        </div>
       </div>
 
       {/* word ticker */}
-      <div className="mt-8 -mx-6 overflow-hidden border-y border-foreground/10 py-3 [mask-image:linear-gradient(90deg,transparent,black_10%,black_90%,transparent)] sm:-mx-7">
+      <div className="relative mt-8 -mx-6 overflow-hidden border-y border-foreground/10 py-3 [mask-image:linear-gradient(90deg,transparent,black_10%,black_90%,transparent)] sm:-mx-7">
         <div className="animate-marquee flex w-max gap-6">
           {[0, 1].map((dup) => (
             <div key={dup} className="flex shrink-0 gap-6" aria-hidden={dup === 1}>
@@ -73,7 +109,7 @@ function SpanishCard(): ReactNode {
                   className="font-serif text-[1.35rem] whitespace-nowrap text-foreground/80 italic"
                 >
                   {w}
-                  <span className="text-foreground/25 ml-6 not-italic">/</span>
+                  <span className="ml-6 text-[#58CC02] not-italic">/</span>
                 </span>
               ))}
             </div>
@@ -148,19 +184,19 @@ function BookCard(): ReactNode {
 
 function FitnessCard(): ReactNode {
   return (
-    <div className={`${CARD} md:col-span-4`}>
+    <div className={`${CARD} md:col-span-2`}>
       <div className="flex items-start justify-between gap-4">
         <div className="flex flex-col gap-3">
           <Tag>In progress</Tag>
-          <h2 className="font-serif text-[2.2rem] leading-[1] font-medium tracking-tight text-foreground sm:text-[2.8rem]">
+          <h2 className="font-serif text-[1.7rem] leading-[1.05] font-medium tracking-tight text-foreground">
             Fitness journey
           </h2>
           <p className="text-foreground/60 max-w-[38ch] text-[15px] leading-relaxed">
             Training consistently — still early days, still showing up.
           </p>
         </div>
-        <span className="flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl border border-foreground/15 bg-background transition-transform duration-500 group-hover:rotate-12 sm:h-20 sm:w-20">
-          <Dumbbell className="h-8 w-8 text-foreground" aria-hidden="true" />
+        <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-[#FF5E5B]/40 bg-[#FF5E5B]/15 transition-transform duration-500 group-hover:rotate-12">
+          <Dumbbell className="h-5 w-5 text-[#FF8A80]" aria-hidden="true" />
         </span>
       </div>
       <svg
@@ -176,7 +212,7 @@ function FitnessCard(): ReactNode {
           strokeWidth="2.5"
           strokeLinejoin="round"
           strokeLinecap="round"
-          className="animate-heartbeat text-foreground/80"
+          className="animate-heartbeat text-[#FF5E5B]"
           pathLength={1}
         />
       </svg>
@@ -210,7 +246,7 @@ export default function WhatsNewPage(): ReactNode {
             <span className="relative inline-block font-semibold text-foreground">
               <span
                 aria-hidden="true"
-                className="absolute inset-x-0 bottom-0.5 -z-10 h-[0.5em] bg-foreground/15"
+                className="absolute inset-x-0 bottom-0.5 -z-10 h-[0.5em] bg-gradient-to-r from-[#FFB547]/80 via-[#FF5E5B]/70 to-[#8B5CF6]/70"
               />
               learning, reading and building
             </span>{" "}

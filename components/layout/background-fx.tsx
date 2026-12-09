@@ -48,6 +48,13 @@ export function BackgroundFX(): ReactNode {
 
   return (
     <>
+      {/* drifting colour blobs (pulled from the photos: marigold, coral, violet, teal) */}
+      <div aria-hidden="true" className="pointer-events-none fixed inset-0 -z-10 overflow-hidden">
+        <span className="blob blob-a" />
+        <span className="blob blob-b" />
+        <span className="blob blob-c" />
+      </div>
+
       {/* dot grid */}
       <div aria-hidden="true" className="bg-dot-grid pointer-events-none fixed inset-0 -z-10" />
 
@@ -58,7 +65,7 @@ export function BackgroundFX(): ReactNode {
         className="pointer-events-none fixed inset-0 z-0 opacity-0 transition-opacity duration-700"
         style={{
           background:
-            "radial-gradient(520px circle at var(--spot-x, 50%) var(--spot-y, 30%), rgb(255 255 255 / 0.055), transparent 60%)",
+            "radial-gradient(520px circle at var(--spot-x, 50%) var(--spot-y, 30%), rgb(255 181 71 / 0.08), transparent 60%)",
         }}
       />
 
@@ -68,7 +75,7 @@ export function BackgroundFX(): ReactNode {
       {/* scroll progress */}
       <motion.div
         aria-hidden="true"
-        className="bg-foreground/70 pointer-events-none fixed top-0 right-0 left-0 z-[10000] h-[2px] origin-left"
+        className="pointer-events-none fixed top-0 right-0 left-0 z-[10000] h-[3px] origin-left bg-gradient-to-r from-[#8B5CF6] via-[#FF5E5B] to-[#FFB547]"
         style={{ scaleX: progress }}
       />
     </>

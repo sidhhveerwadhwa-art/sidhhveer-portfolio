@@ -256,7 +256,7 @@ html[data-theme-anim="1"]::view-transition-new(root) {
 }
 
 .text-outline {
-  -webkit-text-stroke: 1px color-mix(in srgb, var(--foreground) 45%, transparent);
+  -webkit-text-stroke: 1px color-mix(in srgb, #ffb547 55%, transparent);
 }
 
 @keyframes marquee {
@@ -290,3 +290,32 @@ html[data-theme-anim="1"]::view-transition-new(root) {
   stroke-dashoffset: 1;
   animation: heartbeat-draw 3.2s ease-in-out infinite;
 }
+
+/* ---------- colour blobs ---------- */
+.blob {
+  position: absolute;
+  border-radius: 9999px;
+  filter: blur(90px);
+  opacity: 0.22;
+  will-change: transform;
+}
+.blob-a {
+  width: 46vmax; height: 46vmax; left: -14vmax; top: -10vmax;
+  background: #8b5cf6;
+  animation: blob-drift-a 26s ease-in-out infinite alternate;
+}
+.blob-b {
+  width: 40vmax; height: 40vmax; right: -12vmax; top: 30vh;
+  background: #ff5e5b;
+  opacity: 0.16;
+  animation: blob-drift-b 32s ease-in-out infinite alternate;
+}
+.blob-c {
+  width: 38vmax; height: 38vmax; left: 20vw; bottom: -18vmax;
+  background: #2ec4b6;
+  opacity: 0.14;
+  animation: blob-drift-c 30s ease-in-out infinite alternate;
+}
+@keyframes blob-drift-a { to { transform: translate(18vw, 14vh) scale(1.15); } }
+@keyframes blob-drift-b { to { transform: translate(-22vw, -10vh) scale(0.9); } }
+@keyframes blob-drift-c { to { transform: translate(-14vw, -16vh) scale(1.1); } }

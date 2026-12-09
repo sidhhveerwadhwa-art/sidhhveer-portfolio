@@ -1,5 +1,7 @@
 import type { ReactNode } from "react";
 
+const STAR_COLORS = ["#FFB547", "#FF5E5B", "#8B5CF6", "#2EC4B6"];
+
 const WORDS = [
   "Brand Strategy",
   "FMCG",
@@ -43,7 +45,7 @@ function Row({
                 >
                   {w}
                 </span>
-                <span className="text-foreground/30 text-[1.4rem]">✦</span>
+                <span className="text-[1.4rem]" style={{ color: STAR_COLORS[i % STAR_COLORS.length] }}>✦</span>
               </span>
             ))}
           </div>
