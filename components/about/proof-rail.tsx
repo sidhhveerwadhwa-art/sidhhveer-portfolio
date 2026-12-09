@@ -78,14 +78,6 @@ export const RIGHT_PHOTOS: ProofPhoto[] = [
     orientation: "portrait",
     rotate: 2,
   },
-  {
-    src: "/proof/jai-hind-crest.webp",
-    alt: "Jai Hind College crest",
-    caption: "Jai Hind College",
-    href: "/jbc",
-    orientation: "portrait",
-    rotate: -3,
-  },
 ];
 
 function ProofCard({ photo }: { photo: ProofPhoto }): ReactNode {
