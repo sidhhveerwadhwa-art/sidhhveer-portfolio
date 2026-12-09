@@ -4,7 +4,7 @@ import { motion, useScroll, useSpring } from "motion/react";
 import { useEffect, useRef, type ReactNode } from "react";
 
 /**
- * Quiet site-wide background: cursor spotlight, faint dot grid, light film grain,
+ * Quiet site-wide background: cursor spotlight, light film grain,
  * and a thin scroll-progress bar at the very top.
  */
 export function BackgroundFX(): ReactNode {
@@ -54,9 +54,6 @@ export function BackgroundFX(): ReactNode {
             "radial-gradient(520px circle at var(--spot-x, 50%) var(--spot-y, 30%), rgb(255 255 255 / 0.07), transparent 60%)",
         }}
       />
-
-      {/* dot grid */}
-      <div aria-hidden="true" className="bg-dot-grid pointer-events-none fixed inset-0 -z-10" />
 
       {/* film grain */}
       <div aria-hidden="true" className="bg-grain pointer-events-none fixed -inset-[50%] z-[60]" />
