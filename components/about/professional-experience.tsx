@@ -3,6 +3,25 @@ import Image from "next/image";
 import Link from "next/link";
 import type { ReactNode } from "react";
 
+import { ExperienceList, type ExperienceEntry } from "./experience-list";
+
+const MORE_ENTRIES: ExperienceEntry[] = [
+  {
+    company: "Hobby and Me",
+    role: "Creative Content & Blog Writer",
+    period: "Freelance project",
+    brand: "#3a3a3e",
+    href: "/hobby-and-me",
+  },
+  {
+    company: "Lakmé Fashion Week",
+    role: "Volunteer — Backstage & Accreditation",
+    period: "Volunteer",
+    brand: "#3a3a3e",
+    href: "/lakme-fashion-week",
+  },
+];
+
 const HIGHLIGHTS = [
   { stat: "8+", label: "competitors mapped across SKUs, actives & price" },
   { stat: "2", label: "brands managed — Minimalist & Nexxus" },
@@ -90,6 +109,7 @@ export function ProfessionalExperience(): ReactNode {
           </span>
         </div>
       </Link>
+      <ExperienceList entries={MORE_ENTRIES} collapsedCount={MORE_ENTRIES.length} />
     </div>
   );
 }

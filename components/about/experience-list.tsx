@@ -23,7 +23,7 @@ export function ExperienceList({
   entries,
   collapsedCount = 2.5,
 }: {
-  title: string;
+  title?: string;
   entries: ExperienceEntry[];
   collapsedCount?: number;
 }): ReactNode {
@@ -39,9 +39,11 @@ export function ExperienceList({
 
   return (
     <div className="flex flex-col gap-3">
-      <h3 className="text-foreground text-[15px] font-semibold tracking-tight">
-        {title}
-      </h3>
+      {title ? (
+        <h3 className="text-foreground text-[15px] font-semibold tracking-tight">
+          {title}
+        </h3>
+      ) : null}
       <div
         className={`border-foreground/5 bg-foreground/2 dark:bg-foreground/5 relative overflow-hidden rounded-4xl border px-2 pt-2 sm:px-4 sm:pt-4 ${
           open || !needsCollapse ? "pb-2 sm:pb-4" : "pb-0"
