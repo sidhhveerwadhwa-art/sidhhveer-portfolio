@@ -11,6 +11,7 @@ import {
 import { Skills } from "@/components/about/skills";
 import { Stack } from "@/components/about/stack";
 import { Hero } from "@/components/hero/hero";
+import { MarqueeBand } from "@/components/layout/marquee-band";
 import { FadeIn } from "@/components/ui/motion-primitives";
 import { createMetadata, siteConfig } from "@/lib/metadata";
 import type { Metadata } from "next";
@@ -26,6 +27,8 @@ export default function HomePage(): ReactNode {
   return (
     <main id="main-content" className="flex flex-1 flex-col gap-20 sm:gap-28">
       <Hero />
+
+      <MarqueeBand />
 
       <section
         id="professional-experience"

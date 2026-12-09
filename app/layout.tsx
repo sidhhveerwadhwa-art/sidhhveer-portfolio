@@ -1,3 +1,4 @@
+import { BackgroundFX } from "@/components/layout/background-fx";
 import { Nav } from "@/components/layout/nav";
 import { PageBackdrop } from "@/components/layout/page-backdrop";
 import { Providers } from "@/components/layout/providers";
@@ -44,6 +45,7 @@ export default function RootLayout({
           </svg>
           <SkipToContent />
           <PageBackdrop />
+          <BackgroundFX />
           <Nav />
           {children}
         </Providers>
