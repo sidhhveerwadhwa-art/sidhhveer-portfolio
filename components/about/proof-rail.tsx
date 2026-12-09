@@ -54,8 +54,8 @@ export const RIGHT_PHOTOS: ProofPhoto[] = [
     rotate: 3,
   },
   {
-    src: "/digital-nexus/nexus-hod.webp",
-    alt: "Sidhhveer announced as Head of Department at Nexus",
+    src: "/digital-nexus/digital-nexus-1.webp",
+    alt: "Sidhhveer in his Head of Department Marketing jacket",
     caption: "Nexus — Head of Dept.",
     href: "/digital-nexus",
     orientation: "portrait",

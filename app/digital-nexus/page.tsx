@@ -26,10 +26,10 @@ export default function DigitalNexusPage(): ReactNode {
         height: 1200,
       }}
       imageAfter={{
-        src: "/digital-nexus/digital-nexus-1.webp",
-        alt: "Head of Marketing, Jai Hind Digital Nexus",
-        width: 1200,
-        height: 1600,
+        src: "/digital-nexus/nexus-hod.webp",
+        alt: "Sidhhveer announced as Head of Department, Jai Hind Digital Nexus",
+        width: 819,
+        height: 1100,
       }}
       highlights={[
         {
