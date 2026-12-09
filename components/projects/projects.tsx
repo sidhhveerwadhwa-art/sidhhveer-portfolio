@@ -1,8 +1,14 @@
 import {
   ArrowRight,
+  Bot,
+  Briefcase,
+  Compass,
   ArrowUpRight,
   Layers,
+  LineChart,
   PenLine,
+  Sparkles,
+  Wand2,
 } from "lucide-react";
 import type { ComponentType, ReactNode } from "react";
 import Image from "next/image";
@@ -37,6 +43,90 @@ const PROJECTS: Project[] = [
     description:
       "Wrote educational, topic-driven content across formats and coordinated a team on production shoots for reels and social.",
     meta: "Content Writer Intern · Sep – Nov 2025",
+  },
+  {
+    id: "salon",
+    icon: Briefcase,
+    iconLabel: "Salon Soirée",
+    title: "Salon Soirée marketing documents",
+    description:
+      "Marketing documents for Salon Soirée, a dine-in salon concept at Jai Hind College.",
+    meta: "Marketing Manager, Jai Hind College",
+    image: "/projects/project-1.webp",
+    imageAlt: "Salon Soirée marketing documents preview",
+    href: "https://docs.google.com/presentation/d/11-a47ZYe6t1jcKb2kofHnTipiSmVSMY4DiNB8aft948/edit?slide=id.p#slide=id.p",
+  },
+  {
+    id: "jarvis",
+    icon: Bot,
+    iconLabel: "Project Jarvis",
+    title: "Project Jarvis presentation",
+    description:
+      "Presentation for Project Jarvis, a custom AI assistant built for one workflow.",
+    meta: "IIDE assignment, 2026",
+    image: "/projects/project-2.webp",
+    imageAlt: "Project Jarvis presentation preview",
+    href: "https://www.canva.com/design/DAHTBJwJbx0/fxbOy-wN9PdX6S3Uc906BA/edit",
+  },
+  {
+    id: "lbm",
+    icon: Sparkles,
+    iconLabel: "Luxury Brand Management",
+    title: "Luxury brand management presentation",
+    description:
+      "Luxury brand management deck, a Swarovski case study with a pet product line proposal.",
+    meta: "Luxury Brand Management, College",
+    image: "/projects/project-3.webp",
+    imageAlt: "Luxury brand management presentation preview",
+    href: "https://www.canva.com/design/DAHU3EcXX8g/VMWpjM5pRKtvJzsRZXtn4Q/edit",
+  },
+  {
+    id: "paypal2",
+    icon: LineChart,
+    iconLabel: "PayPal",
+    logoSlug: "paypal",
+    title: "PayPal presentation",
+    description: "A PayPal presentation from my marketing coursework.",
+    meta: "Presentation",
+    image: "/projects/project-4.webp",
+    imageAlt: "PayPal presentation preview",
+    href: "https://www.canva.com/design/DAHSnk7cTLE/gpU7QIYHXCidaEtsTvxgug/edit",
+  },
+  {
+    id: "coke",
+    icon: Layers,
+    iconLabel: "Coca-Cola Font Evolution",
+    logoSlug: "cocacola",
+    title: "Coca-Cola font evolution and brand identity",
+    description:
+      "A look at how Coca-Cola's typography and brand identity evolved over time.",
+    meta: "Brand identity study",
+    image: "/projects/project-5.webp",
+    imageAlt: "Coca-Cola font evolution and brand identity preview",
+    href: "https://www.canva.com/design/DAHRaEcTcts/XnavhrGmXcodcQkJ8icWVQ/edit",
+  },
+  {
+    id: "vastrado",
+    icon: Wand2,
+    iconLabel: "Vastrado",
+    title: "Vastrado Google Paid Ads",
+    description: "Google Ads structure and creative for Vastrado, a paid search campaign.",
+    meta: "Paid Media",
+    image: "/projects/project-6.webp",
+    imageAlt: "Vastrado Google Paid Ads preview",
+    href: "https://www.canva.com/design/DAHDcSHcs9Y/y3yy9SeIP0qn42sHaOKZeQ/edit",
+  },
+  {
+    id: "wattpad",
+    icon: Compass,
+    iconLabel: "Wattpad",
+    logoSlug: "wattpad",
+    title: "Wattpad Rebranding",
+    description: "A rebranding concept for Wattpad.",
+    meta: "Brand Identity",
+    image: "/projects/project-7.webp",
+    imageAlt: "Wattpad rebranding preview",
+    href: "https://www.canva.com/design/DAG1H4XrKz8/StX8DhgkOPhOJIYxhA3GTg/edit",
   },
   {
     id: "hakim",
@@ -77,7 +167,7 @@ export function Projects({
           </FadeIn>
         ) : null}
 
-        <div className="mx-auto grid max-w-190 grid-cols-1 gap-x-6 gap-y-10 pt-4 sm:grid-cols-2">
+        <div className="grid grid-cols-1 gap-x-5 gap-y-10 pt-4 sm:grid-cols-2 lg:grid-cols-3">
           {items.map((project, index) => (
             <ProjectCard key={project.id} project={project} index={index} />
           ))}
