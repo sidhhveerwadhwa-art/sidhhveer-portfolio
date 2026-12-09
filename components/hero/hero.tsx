@@ -108,10 +108,11 @@ export function Hero(): ReactNode {
             </p>
 
             <p className="max-w-[42ch] text-[18px] leading-[1.65] text-foreground/60 sm:text-[19px]">
-              A marketing student at Jai Hind College, Mumbai, studying
-              Digital Strategy — I care about brand thinking and honest
-              campaigns, and the work where strategy actually meets the
-              craft.
+              I can&rsquo;t walk past a billboard without rewriting it in my
+              head. Off the clock: Ferrari loyalist (Leclerc, always), One
+              Piece till the last chapter, a stack of Pok&eacute;mon cards, and
+              a dog called Hazel who runs my evenings. I think in five
+              languages and I&rsquo;m learning a sixth.
             </p>
 
             <HeroCtas />
