@@ -3,6 +3,7 @@ import Image from "next/image";
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
 
+import { LiveStreak } from "@/components/now/live-streak";
 import { FadeIn } from "@/components/ui/motion-primitives";
 import { createMetadata } from "@/lib/metadata";
 
@@ -36,8 +37,8 @@ function Tag({ children }: { children: ReactNode }): ReactNode {
 
 function SpanishCard(): ReactNode {
   const stats = [
-    { value: "Top 9%", label: "Spanish learners" },
-    { value: "298", label: "day longest streak" },
+    { value: "Top 9%" as ReactNode, label: "Spanish learners" },
+    { value: <LiveStreak />, label: "day streak & counting" },
     { value: "13,440", label: "total XP" },
   ];
   return (
@@ -88,7 +89,7 @@ function SpanishCard(): ReactNode {
           <div className="relative w-44 rotate-[4deg] overflow-hidden rounded-2xl border-4 border-white/90 shadow-[0_25px_50px_-15px_rgb(0_0_0/0.8)] transition-transform duration-500 group-hover:rotate-0 group-hover:scale-[1.04] sm:w-52">
             <Image
               src="/logos/now/duolingo-2026.webp"
-              alt="Duolingo 2026 Year in Review: top 9% Spanish learner, 298-day longest streak, 13,440 total XP"
+              alt="Duolingo 2026 Year in Review: top 9% Spanish learner, 13,440 total XP"
               width={567}
               height={720}
               className="h-auto w-full"

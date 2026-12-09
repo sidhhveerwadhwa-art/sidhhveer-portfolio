@@ -33,7 +33,7 @@ export default function ContactPage(): ReactNode {
           aria-hidden="true"
           className="text-outline pointer-events-none absolute top-28 left-1/2 -z-10 -translate-x-1/2 font-serif text-[8rem] leading-none whitespace-nowrap text-transparent opacity-50 select-none sm:text-[13rem]"
         >
-          Say hi
+          Let&rsquo;s connect
         </span>
         <FadeIn className="flex flex-col items-center gap-5 text-center">
           <p className="font-mono text-[11px] font-medium tracking-[0.28em] text-foreground/45 uppercase">
