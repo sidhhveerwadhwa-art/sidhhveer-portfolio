@@ -39,8 +39,8 @@ export function StatsBand(): ReactNode {
           >
             <span
               aria-hidden="true"
-              className="pointer-events-none absolute inset-0 opacity-35 transition-opacity duration-500 group-hover:opacity-80"
-              style={{ background: `radial-gradient(circle at 50% 38%, ${b.color}55, transparent 62%)` }}
+              className="pointer-events-none absolute inset-0 opacity-70 transition-opacity duration-500 group-hover:opacity-100"
+              style={{ background: `radial-gradient(circle at 50% 40%, ${b.color}99, transparent 68%)` }}
             />
             <span className="relative flex h-16 w-16 items-center justify-center overflow-hidden rounded-2xl bg-white shadow-[0_10px_30px_-12px_var(--brand)] ring-2 ring-[var(--brand)]/0 transition-all duration-500 group-hover:-translate-y-1 group-hover:scale-105 sm:h-20 sm:w-20">
               {b.logo ? (
