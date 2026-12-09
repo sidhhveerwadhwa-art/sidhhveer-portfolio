@@ -109,10 +109,10 @@ export function Hero(): ReactNode {
 
             <p className="max-w-[42ch] text-[18px] leading-[1.65] text-foreground/60 sm:text-[19px]">
               I can&rsquo;t walk past a billboard without rewriting it in my
-              head. I&rsquo;m always learning &mdash; right now it&rsquo;s
-              Google Analytics and Spanish, one streak at a time &mdash; and I
-              collect brand case studies the way some people collect sneakers.
-              Curious first, strategist second.
+              head. I&rsquo;m always learning &mdash; every brief, campaign and
+              conversation teaches me something new &mdash; and I collect brand
+              case studies the way some people collect sneakers. Curious first,
+              strategist second.
             </p>
 
             <HeroCtas />
