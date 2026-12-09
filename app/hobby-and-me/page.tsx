@@ -19,6 +19,12 @@ export default function HobbyAndMePage(): ReactNode {
       period="Freelance project"
       accent="#a1a1a6"
       summary="Worked on a freelance project for Hobby and Me as a creative content and blog writer — writing blogs and designing creatives for the brand."
+      imageBefore={{
+        src: "/hobby-and-me/crochet-creative.webp",
+        alt: "Crochet creative designed for Hobby and Me",
+        width: 991,
+        height: 1400,
+      }}
       highlights={[
         {
           title: "Blog writing",
