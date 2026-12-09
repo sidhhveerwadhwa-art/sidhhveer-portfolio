@@ -1,5 +1,6 @@
 import { CollegeEvents } from "@/components/about/college-events";
 import { Education } from "@/components/about/education";
+import { Languages } from "@/components/about/languages";
 import { ProfessionalExperience } from "@/components/about/professional-experience";
 import {
   LEFT_PHOTOS,
@@ -42,6 +43,7 @@ export default function HomePage(): ReactNode {
             <Education />
             <Skills />
             <Stack />
+            <Languages />
           </FadeIn>
           <ProofRail photos={RIGHT_PHOTOS} className="hidden lg:flex" />
         </div>

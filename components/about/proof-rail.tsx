@@ -20,7 +20,6 @@ export type ProofPhoto = {
 
 export const LEFT_PHOTOS: ProofPhoto[] = [
   {
-    src: "/hul/hul-1.webp",
     alt: "Work at Hindustan Unilever",
     caption: "HUL — Minimalist & Nexxus",
     href: "/hul",
@@ -28,7 +27,6 @@ export const LEFT_PHOTOS: ProofPhoto[] = [
     rotate: -3,
   },
   {
-    src: "/jbc/jbc-2.webp",
     alt: "JBC core team at the flagship conclave",
     caption: "JBC — Taj President",
     href: "/jbc",
@@ -46,7 +44,6 @@ export const LEFT_PHOTOS: ProofPhoto[] = [
 
 export const RIGHT_PHOTOS: ProofPhoto[] = [
   {
-    src: "/hul/hul-2.webp",
     alt: "Work at Hindustan Unilever",
     caption: "HUL — field research",
     href: "/hul",
@@ -54,7 +51,6 @@ export const RIGHT_PHOTOS: ProofPhoto[] = [
     rotate: 3,
   },
   {
-    src: "/digital-nexus/digital-nexus-2.webp",
     alt: "Jai Hind Digital Nexus event",
     caption: "Digital Nexus",
     href: "/digital-nexus",

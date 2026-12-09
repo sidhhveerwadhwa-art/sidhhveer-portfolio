@@ -26,7 +26,7 @@ export default function RootLayout({
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,SOFT,wght@9..144,0..100,400..700&family=Geist:wght@100..900&family=Geist+Mono:wght@100..900&display=swap" rel="stylesheet" />
+        <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,SOFT,wght@9..144,0..100,400..700&family=Geist:wght@100..900&family=Geist+Mono:wght@100..900&family=Noto+Sans+Devanagari:wght@400..600&family=Noto+Sans+Gurmukhi:wght@400..600&display=swap" rel="stylesheet" />
         <style>{`:root{--font-geist-sans:"Geist",ui-sans-serif,system-ui,sans-serif;--font-geist-mono:"Geist Mono",ui-monospace,monospace;--font-fraunces:"Fraunces",Georgia,serif;}`}</style>
       </head>
       <body

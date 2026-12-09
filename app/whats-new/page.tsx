@@ -25,13 +25,13 @@ const NOW_ITEMS: NowItem[] = [
     title: "Learning Spanish",
     note: "On a daily Duolingo streak, picking up Spanish bit by bit.",
     logoSrc: "/logos/now/duolingo.svg",
-    accent: "#d4d4d8",
+    accent: "#58CC02",
   },
   {
     title: "Learning Google Analytics",
     note: "Going deeper into GA4 — data, attribution, and campaign tracking.",
     logoSrc: "/logos/now/google-analytics.svg",
-    accent: "#d4d4d8",
+    accent: "#E37400",
   },
   {
     title: "Reading Atomic Habits",
@@ -62,7 +62,7 @@ function NowCard({ item }: { item: NowItem }): ReactNode {
             alt={item.title}
             width={28}
             height={28}
-            className="h-full w-full object-contain brightness-150 grayscale"
+            className="h-full w-full object-contain"
           />
         ) : Icon ? (
           <Icon className="h-6 w-6" strokeWidth={2} aria-hidden="true" />
