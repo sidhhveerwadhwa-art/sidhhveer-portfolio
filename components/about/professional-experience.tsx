@@ -23,13 +23,13 @@ export function ProfessionalExperience(): ReactNode {
         href="/hul"
         className="focus-ring group border-foreground/10 bg-foreground/[0.04] hover:border-foreground/25 block overflow-hidden rounded-4xl border p-2.5 transition-all duration-300 hover:-translate-y-0.5 sm:p-3"
       >
-        <div className="bg-foreground/5 relative aspect-[4/3] w-full overflow-hidden rounded-3xl sm:aspect-[16/10]">
+        <div className="bg-foreground/5 relative aspect-[4/3] w-full overflow-hidden rounded-3xl">
           <Image
-            src="/hul/hul-office.webp"
-            alt="House of Lakmé at the Hindustan Unilever campus"
+            src="/hul/hul-unilever.webp"
+            alt="Unilever logo at the Hindustan Unilever office"
             fill
             sizes="(min-width: 1024px) 620px, 100vw"
-            className="object-cover object-[50%_64%] transition-transform duration-700 group-hover:scale-[1.03]"
+            className="object-cover object-[50%_46%] transition-transform duration-700 group-hover:scale-[1.03]"
             priority
           />
           <div
