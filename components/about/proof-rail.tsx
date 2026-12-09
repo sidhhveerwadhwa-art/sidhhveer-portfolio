@@ -55,6 +55,14 @@ export const LEFT_PHOTOS: ProofPhoto[] = [
 
 export const RIGHT_PHOTOS: ProofPhoto[] = [
   {
+    src: "/lakme-fashion-week/lakme-sign.webp",
+    alt: "Lakmé sign at Lakmé Fashion Week",
+    caption: "Lakmé Fashion Week",
+    href: "/lakme-fashion-week",
+    orientation: "portrait",
+    rotate: -2,
+  },
+  {
     src: "/digital-nexus/nexus-gate.webp",
     alt: "Jai Hind Digital Nexus entrance arch at Jai Hind College",
     caption: "Digital Nexus — fest day",

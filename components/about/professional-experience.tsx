@@ -7,14 +7,6 @@ import { ExperienceList, type ExperienceEntry } from "./experience-list";
 
 const MORE_ENTRIES: ExperienceEntry[] = [
   {
-    company: "Hobby and Me",
-    role: "Creative Content & Blog Writer",
-    period: "Freelance project",
-    brand: "#3a3a3e",
-    href: "/hobby-and-me",
-    logoSrc: "/logos/hobby-and-me.webp",
-  },
-  {
     company: "Lakmé Fashion Week",
     role: "Volunteer — Backstage & Accreditation",
     period: "Volunteer",

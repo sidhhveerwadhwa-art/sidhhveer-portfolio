@@ -36,13 +36,16 @@ type Project = {
 
 const PROJECTS: Project[] = [
   {
-    id: "gyansthan",
+    id: "hobby-and-me",
     icon: PenLine,
-    iconLabel: "Gyansthan",
-    title: "Gyansthan content & shoots",
+    iconLabel: "Hobby and Me",
+    title: "Hobby and Me — blogs & creatives",
     description:
-      "Wrote educational, topic-driven content across formats and coordinated a team on production shoots for reels and social.",
-    meta: "Content Writer Intern · Sep – Nov 2025",
+      "Freelance project as a creative content and blog writer — wrote blogs and designed creatives for the brand.",
+    meta: "Creative Content & Blog Writer · Freelance",
+    image: "/hobby-and-me/crochet-creative.webp",
+    imageAlt: "Crochet creative designed for Hobby and Me",
+    href: "/hobby-and-me",
   },
   {
     id: "salon",
@@ -276,7 +279,11 @@ function ProjectCard({
       delay={Math.min((index % 3) * 0.06, 0.2)}
       className="scroll-mt-28"
     >
-      {project.href ? (
+      {project.href?.startsWith("/") ? (
+        <Link href={project.href} className="focus-ring block h-full rounded-2xl">
+          {card}
+        </Link>
+      ) : project.href ? (
         <a
           href={project.href}
           target="_blank"
