@@ -12,6 +12,7 @@ const MORE_ENTRIES: ExperienceEntry[] = [
     period: "Freelance project",
     brand: "#3a3a3e",
     href: "/hobby-and-me",
+    logoSrc: "/logos/hobby-and-me.webp",
   },
   {
     company: "Lakmé Fashion Week",
@@ -19,6 +20,7 @@ const MORE_ENTRIES: ExperienceEntry[] = [
     period: "Volunteer",
     brand: "#3a3a3e",
     href: "/lakme-fashion-week",
+    logoSrc: "/logos/lakme-fashion-week.webp",
   },
 ];
 
