@@ -5,8 +5,8 @@ import type { Metadata } from "next";
 import type { ReactNode } from "react";
 
 export const metadata: Metadata = createMetadata({
-  title: "College Projects",
-  description: "College projects and case studies.",
+  title: "Projects",
+  description: "Projects and case studies.",
   path: "/projects",
 });
 
@@ -29,7 +29,7 @@ export default function ProjectsPage(): ReactNode {
             Selected projects
           </p>
           <h1 className="font-serif text-[2.75rem] font-medium leading-[1.05] tracking-tight text-foreground md:text-[3.25rem] lg:text-[3.75rem]">
-            College projects
+            Projects
           </h1>
           <p className="max-w-[33ch] text-[20px] leading-[1.4] tracking-tight text-foreground/65 sm:text-[22px]">
             Experiments, collaborations, and projects I&rsquo;m especially proud to have shipped.
