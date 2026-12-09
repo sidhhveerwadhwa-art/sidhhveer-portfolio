@@ -161,17 +161,15 @@ function BookCard(): ReactNode {
     <div className={`${CARD} md:col-span-2 [perspective:900px]`}>
       <Tag>Reading</Tag>
       <div className="mt-6 flex justify-center">
-        <div className="relative h-44 w-32 transition-transform duration-700 [transform-style:preserve-3d] [transform:rotateY(-24deg)] group-hover:[transform:rotateY(-6deg)]">
-          <div className="absolute inset-0 flex flex-col justify-between rounded-r-md rounded-l-sm border border-foreground/15 bg-[#ececec] p-3 text-[#18181a] shadow-[12px_12px_30px_-10px_rgb(0_0_0/0.7)]">
-            <span className="font-mono text-[8px] tracking-[0.2em] uppercase opacity-60">
-              James Clear
-            </span>
-            <span className="font-serif text-[1.35rem] leading-[1] font-semibold">
-              Atomic
-              <br />
-              Habits
-            </span>
-            <span className="h-px w-8 bg-[#18181a]/40" />
+        <div className="relative h-[13.5rem] w-[7.6rem] transition-transform duration-700 [transform-style:preserve-3d] [transform:rotateY(-24deg)] group-hover:[transform:rotateY(-6deg)]">
+          <div className="absolute inset-0 overflow-hidden rounded-r-md rounded-l-sm shadow-[12px_12px_30px_-10px_rgb(0_0_0/0.7)]">
+            <Image
+              src="/logos/now/atomic-habits.webp"
+              alt="Atomic Habits by James Clear"
+              fill
+              sizes="128px"
+              className="object-cover"
+            />
           </div>
           <div className="absolute top-0 left-0 h-full w-3 -translate-x-3 origin-right rounded-l-sm bg-[#bdbdc0] [transform:rotateY(90deg)]" />
         </div>
