@@ -26,10 +26,10 @@ export default function JbcPage(): ReactNode {
         height: 696,
       }}
       imageAfter={{
-        src: "/jbc/jbc-1.webp",
-        alt: "JBC flagship conclave billboard outside Taj President, Mumbai",
-        width: 900,
-        height: 1600,
+        src: "/jbc/jbc-poster.webp",
+        alt: "Sidhhveer Wadhwa announced as Student Joint Secretary, Marketing, JBC",
+        width: 987,
+        height: 1200,
       }}
       highlights={[
         {

@@ -28,12 +28,20 @@ export const LEFT_PHOTOS: ProofPhoto[] = [
     rotate: -3,
   },
   {
-    src: "/proof/jai-hind-crest.webp",
-    alt: "Jai Hind College crest",
-    caption: "Jai Hind College",
+    src: "/jbc/jbc-stage.webp",
+    alt: "Jai Hind Business Conclave 2026 stage backdrop with partner brands",
+    caption: "JBC 2026 — partners wall",
+    href: "/jbc",
+    orientation: "landscape",
+    rotate: 2.5,
+  },
+  {
+    src: "/jbc/jbc-1.webp",
+    alt: "JBC billboard outside Taj President, Mumbai",
+    caption: "JBC — Taj President",
     href: "/jbc",
     orientation: "portrait",
-    rotate: 2.5,
+    rotate: -2,
   },
   {
     src: "/proof/admissions-team.webp",
@@ -41,18 +49,26 @@ export const LEFT_PHOTOS: ProofPhoto[] = [
     caption: "Admission Committee",
     href: "/admission-committee",
     orientation: "square",
-    rotate: -2,
+    rotate: 2,
   },
 ];
 
 export const RIGHT_PHOTOS: ProofPhoto[] = [
+  {
+    src: "/digital-nexus/nexus-gate.webp",
+    alt: "Jai Hind Digital Nexus entrance arch at Jai Hind College",
+    caption: "Digital Nexus — fest day",
+    href: "/digital-nexus",
+    orientation: "portrait",
+    rotate: 3,
+  },
   {
     src: "/digital-nexus/nexus-backdrop.webp",
     alt: "Nexus fest backdrop at Jai Hind College",
     caption: "Nexus — fest night",
     href: "/digital-nexus",
     orientation: "portrait",
-    rotate: 3,
+    rotate: -2.5,
   },
   {
     src: "/digital-nexus/digital-nexus-1.webp",
@@ -60,7 +76,15 @@ export const RIGHT_PHOTOS: ProofPhoto[] = [
     caption: "Nexus — Head of Dept.",
     href: "/digital-nexus",
     orientation: "portrait",
-    rotate: -2.5,
+    rotate: 2,
+  },
+  {
+    src: "/proof/jai-hind-crest.webp",
+    alt: "Jai Hind College crest",
+    caption: "Jai Hind College",
+    href: "/jbc",
+    orientation: "portrait",
+    rotate: -3,
   },
 ];
 
