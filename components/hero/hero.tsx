@@ -6,7 +6,6 @@ import { FadeIn, ScaleUnblur } from "@/components/ui/motion-primitives";
 
 const PORTRAIT_SRC = "/veer.webp";
 const BADGE_PATH_ID = "hero-badge-path";
-const BADGE_TEXT = "MARKETING • BRAND STRATEGY • MUMBAI • ".repeat(2);
 
 function CropMarks(): ReactNode {
   const base = "absolute h-4 w-4 border-foreground/70";
@@ -17,35 +16,6 @@ function CropMarks(): ReactNode {
       <span className={`${base} -bottom-2 -left-2 border-b-2 border-l-2`} />
       <span className={`${base} -bottom-2 -right-2 border-b-2 border-r-2`} />
     </>
-  );
-}
-
-function RotatingBadge(): ReactNode {
-  return (
-    <div className="absolute -top-6 right-0 hidden h-28 w-28 animate-[spin_18s_linear_infinite] sm:block">
-      <svg viewBox="0 0 100 100" className="h-full w-full">
-        <defs>
-          <path
-            id={BADGE_PATH_ID}
-            d="M 50,50 m -38,0 a 38,38 0 1,1 76,0 a 38,38 0 1,1 -76,0"
-            fill="none"
-          />
-        </defs>
-        <text
-          className="fill-foreground/55 font-mono uppercase"
-          fontSize="7.3"
-          letterSpacing="1.4"
-        >
-          <textPath href={`#${BADGE_PATH_ID}`} startOffset="0%">
-            {BADGE_TEXT}
-          </textPath>
-        </text>
-      </svg>
-      <span
-        aria-hidden="true"
-        className="absolute inset-0 m-auto h-2.5 w-2.5 rounded-full bg-[#FFB547] shadow-[0_0_12px_#FFB547]"
-      />
-    </div>
   );
 }
 
@@ -81,11 +51,10 @@ export function Hero(): ReactNode {
           </ScaleUnblur>
 
           <FadeIn className="relative flex flex-col gap-5">
-            <RotatingBadge />
 
             <span
               aria-hidden="true"
-              className="text-outline pointer-events-none absolute -top-16 -left-4 -z-10 font-serif text-[7rem] leading-none whitespace-nowrap text-transparent opacity-70 select-none sm:-top-20 sm:text-[11rem]"
+              className="text-outline pointer-events-none absolute -top-16 -left-4 -z-10 font-serif text-[7rem] leading-none whitespace-nowrap text-transparent opacity-45 select-none sm:-top-20 sm:text-[11rem]"
             >
               Hello
             </span>

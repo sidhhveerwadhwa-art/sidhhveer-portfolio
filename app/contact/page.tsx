@@ -35,40 +35,6 @@ export default function ContactPage(): ReactNode {
         >
           Say hi
         </span>
-        <div
-          aria-hidden="true"
-          className="absolute top-24 right-6 hidden h-24 w-24 -rotate-[10deg] items-center justify-center rounded-full border-2 border-dashed border-foreground/25 text-center font-mono text-[9px] leading-tight tracking-[0.2em] text-foreground/40 uppercase sm:flex md:right-16"
-        >
-          Posted
-          <br />
-          Mumbai
-        </div>
-
-        <div className="absolute top-20 left-1/2 hidden h-28 w-28 -translate-x-56 animate-[spin_18s_linear_infinite] sm:block">
-          <svg viewBox="0 0 100 100" className="h-full w-full">
-            <defs>
-              <path
-                id="contact-badge-path"
-                d="M 50,50 m -38,0 a 38,38 0 1,1 76,0 a 38,38 0 1,1 -76,0"
-                fill="none"
-              />
-            </defs>
-            <text
-              className="fill-foreground/45 font-mono uppercase"
-              fontSize="7.3"
-              letterSpacing="1.4"
-            >
-              <textPath href="#contact-badge-path" startOffset="0%">
-                {"LET'S TALK • BRANDS & CAMPAIGNS • ".repeat(2)}
-              </textPath>
-            </text>
-          </svg>
-          <span
-            aria-hidden="true"
-            className="absolute inset-0 m-auto h-2.5 w-2.5 rounded-full bg-[#FFB547] shadow-[0_0_12px_#FFB547]"
-          />
-        </div>
-
         <FadeIn className="flex flex-col items-center gap-5 text-center">
           <p className="font-mono text-[11px] font-medium tracking-[0.28em] text-foreground/45 uppercase">
             Open to work — Mumbai
