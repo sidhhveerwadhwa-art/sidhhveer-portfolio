@@ -6,7 +6,7 @@ import { createMetadata } from "@/lib/metadata";
 
 export const metadata: Metadata = createMetadata({
   title: "Hindustan Unilever Limited",
-  description: "Branding & Marketing Internship at HUL — Minimalist.",
+  description: "Branding & Marketing Internship at HUL — Minimalist & Nexxus.",
   path: "/hul",
 });
 
@@ -15,10 +15,10 @@ export default function HulPage(): ReactNode {
     <RoleDetail
       eyebrow="Professional Experience"
       org="Hindustan Unilever Limited"
-      role="Branding & Marketing Intern — Minimalist"
+      role="Branding & Marketing Intern — Minimalist & Nexxus"
       period="Apr 2026 – Jun 2026"
       accent="#a1a1a6"
-      summary="A branding and marketing internship at Hindustan Unilever Limited in Mumbai, working on the Minimalist brand — spanning competitive analysis, market research, consumer field work, and category expansion research."
+      summary="A branding and marketing internship at Hindustan Unilever Limited in Mumbai, managing work across two brands — Minimalist and Nexxus. It spanned competitive analysis, market research, consumer field work, category expansion research and influencer data for Nexxus."
       imageBefore={{
         src: "/hul/hul-1.webp",
         alt: "Presenting consumer research at Hindustan Unilever Limited",
@@ -45,12 +45,17 @@ export default function HulPage(): ReactNode {
         {
           title: "Consumer connect",
           description:
-            "Conducted an 8-hour offline field research session in Thane, engaging with 16+ consumers to understand product perceptions, usage behaviour and category awareness.",
+            "Conducted a 10-hour offline field research session in Thane, engaging with 16+ consumers to understand product perceptions, usage behaviour and category awareness.",
         },
         {
           title: "Consumer insights",
           description:
             "Participated in online consumer-connect sessions and translated field observations into structured internal reports for the face moisturiser and face cleanser categories.",
+        },
+        {
+          title: "Nexxus influencer data",
+          description:
+            "Structured and completed missing influencer datasets for Nexxus, applying CPR and CPV calculations across entries.",
         },
         {
           title: "Category expansion research",

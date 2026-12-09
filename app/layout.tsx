@@ -1,3 +1,4 @@
+import { Analytics } from "@vercel/analytics/next";
 import { BackgroundFX } from "@/components/layout/background-fx";
 import { Nav } from "@/components/layout/nav";
 import { PageBackdrop } from "@/components/layout/page-backdrop";
@@ -49,6 +50,7 @@ export default function RootLayout({
           <Nav />
           {children}
         </Providers>
+        <Analytics />
       </body>
     </html>
   );
