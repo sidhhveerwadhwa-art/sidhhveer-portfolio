@@ -5,7 +5,6 @@ import { HeroCtas } from "./hero-ctas";
 import { FadeIn, ScaleUnblur } from "@/components/ui/motion-primitives";
 
 const PORTRAIT_SRC = "/veer.webp";
-const BADGE_PATH_ID = "hero-badge-path";
 
 function CropMarks(): ReactNode {
   const base = "absolute h-4 w-4 border-foreground/70";
