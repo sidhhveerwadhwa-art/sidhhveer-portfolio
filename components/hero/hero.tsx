@@ -2,6 +2,7 @@ import Image from "next/image";
 import type { ReactNode } from "react";
 
 import { HeroCtas } from "./hero-ctas";
+import { RevealHeadline } from "./reveal-headline";
 import { FadeIn, ScaleUnblur } from "@/components/ui/motion-primitives";
 
 const PORTRAIT_SRC = "/veer.webp";
@@ -39,7 +40,7 @@ export function Hero(): ReactNode {
                 <CropMarks />
                 <span
                   aria-hidden="true"
-                  className="absolute -top-3 left-6 h-6 w-16 -rotate-6 bg-[#FFB547]/70 shadow-sm"
+                  className="absolute -top-3 left-6 h-6 w-16 -rotate-6 bg-[#F5A524]/70 shadow-sm"
                 />
               </div>
 
@@ -59,15 +60,13 @@ export function Hero(): ReactNode {
             </span>
             <p className="flex items-center gap-2 font-mono text-[11px] font-medium tracking-[0.28em] text-foreground/55 uppercase">
               <span className="relative flex h-2 w-2">
-                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#FFB547]/70" />
-                <span className="relative inline-flex h-2 w-2 rounded-full bg-[#FFB547]" />
+                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#F5A524]/70" />
+                <span className="relative inline-flex h-2 w-2 rounded-full bg-[#F5A524]" />
               </span>
               Marketing student — Mumbai
             </p>
 
-            <h1 className="font-serif text-[3.6rem] leading-[0.95] font-medium tracking-tight text-foreground sm:text-[4.6rem] md:text-[5.1rem]">
-              Meet Sidhhveer<span className="text-[#FFB547]">.</span>
-            </h1>
+            <RevealHeadline />
 
             <p className="max-w-[32ch] text-[21px] leading-[1.35] tracking-tight text-foreground/70 sm:text-[23px]">
               I traded{" "}
@@ -78,7 +77,7 @@ export function Hero(): ReactNode {
               <span className="relative inline-block font-semibold text-foreground">
                 <span
                   aria-hidden="true"
-                  className="absolute inset-x-0 bottom-0.5 -z-10 h-[0.55em] bg-gradient-to-r from-[#FFB547]/80 via-[#FF5E5B]/70 to-[#8B5CF6]/70"
+                  className="absolute inset-x-0 bottom-0.5 -z-10 h-[0.55em] bg-[#F5A524]/45"
                 />
                 timeless brand work
               </span>

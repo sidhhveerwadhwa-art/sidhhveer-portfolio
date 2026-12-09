@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 
-const STAR_COLORS = ["#FFB547", "#FF5E5B", "#8B5CF6", "#2EC4B6"];
+const STAR_COLORS = ["#F5A524", "#7C8591"];
 
 const WORDS = [
   "Brand Strategy",

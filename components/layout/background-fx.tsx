@@ -65,7 +65,7 @@ export function BackgroundFX(): ReactNode {
         className="pointer-events-none fixed inset-0 z-0 opacity-0 transition-opacity duration-700"
         style={{
           background:
-            "radial-gradient(520px circle at var(--spot-x, 50%) var(--spot-y, 30%), rgb(255 181 71 / 0.08), transparent 60%)",
+            "radial-gradient(520px circle at var(--spot-x, 50%) var(--spot-y, 30%), rgb(245 165 36 / 0.06), transparent 60%)",
         }}
       />
 
@@ -75,7 +75,7 @@ export function BackgroundFX(): ReactNode {
       {/* scroll progress */}
       <motion.div
         aria-hidden="true"
-        className="pointer-events-none fixed top-0 right-0 left-0 z-[10000] h-[3px] origin-left bg-gradient-to-r from-[#8B5CF6] via-[#FF5E5B] to-[#FFB547]"
+        className="pointer-events-none fixed top-0 right-0 left-0 z-[10000] h-[3px] origin-left bg-[#F5A524]"
         style={{ scaleX: progress }}
       />
     </>

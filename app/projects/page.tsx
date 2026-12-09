@@ -23,8 +23,8 @@ export default function ProjectsPage(): ReactNode {
         <FadeIn className="flex flex-col items-center gap-5 text-center">
           <p className="flex items-center gap-2 font-mono text-[11px] font-medium tracking-[0.28em] text-foreground/55 uppercase">
             <span className="relative flex h-2 w-2">
-              <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#FFB547]/70" />
-              <span className="relative inline-flex h-2 w-2 rounded-full bg-[#FFB547]" />
+              <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#F5A524]/70" />
+              <span className="relative inline-flex h-2 w-2 rounded-full bg-[#F5A524]" />
             </span>
             Selected projects
           </p>

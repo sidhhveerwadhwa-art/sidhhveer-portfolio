@@ -1,6 +1,7 @@
 import { CollegeEvents } from "@/components/about/college-events";
 import { Education } from "@/components/about/education";
 import { Languages } from "@/components/about/languages";
+import { StatsBand } from "@/components/about/stats-band";
 import { ProfessionalExperience } from "@/components/about/professional-experience";
 import {
   LEFT_PHOTOS,
@@ -30,13 +31,15 @@ export default function HomePage(): ReactNode {
 
       <MarqueeBand />
 
+      <StatsBand />
+
       <section
         id="professional-experience"
         className="mx-auto w-full max-w-300 scroll-mt-28 px-6 sm:px-10"
       >
         <div className="grid grid-cols-1 gap-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,40rem)_minmax(0,1fr)] lg:gap-10">
           <ProofRail photos={LEFT_PHOTOS} className="hidden lg:flex" />
-          <FadeIn className="flex min-w-0 flex-col gap-10">
+          <FadeIn className="home-sections flex min-w-0 flex-col gap-14">
             <ProfessionalExperience />
             <ProofStrip
               photos={[...LEFT_PHOTOS, ...RIGHT_PHOTOS]}

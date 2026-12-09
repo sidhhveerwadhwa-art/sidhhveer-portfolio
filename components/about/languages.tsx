@@ -125,7 +125,7 @@ export function Languages(): ReactNode {
                 aria-pressed={isActive}
                 className={`focus-ring inline-flex cursor-pointer items-center gap-2 rounded-full border py-1.5 pr-4 pl-1.5 text-[14px] tracking-tight transition-all duration-200 sm:text-[15px] ${
                   isActive
-                    ? "border-transparent bg-gradient-to-r from-[#FFB547] via-[#FF5E5B] to-[#8B5CF6] text-[#18181a] -translate-y-0.5 shadow-[0_8px_24px_-8px_#FF5E5B]"
+                    ? "border-transparent bg-[#F5A524] text-[#141416] -translate-y-0.5 shadow-[0_8px_24px_-10px_#F5A524]"
                     : "border-foreground/10 bg-background text-foreground/80 hover:border-foreground/25 hover:text-foreground"
                 }`}
               >

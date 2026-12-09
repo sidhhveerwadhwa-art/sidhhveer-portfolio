@@ -42,8 +42,8 @@ export function PageBackdrop(): ReactNode {
           flowSpeed={[0.1, 0.18]}
           fadeRx={2.2}
           fadeRy={1.4}
-          colorLowA={[0.3, 0.2, 0.55]}
-          colorHighA={[0.95, 0.5, 0.32]}
+          colorLowA={[0.12, 0.16, 0.24]}
+          colorHighA={[0.7, 0.5, 0.26]}
         />
       </div>
     </div>

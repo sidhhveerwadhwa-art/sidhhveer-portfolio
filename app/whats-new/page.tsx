@@ -194,8 +194,8 @@ function FitnessCard(): ReactNode {
             Training consistently — still early days, still showing up.
           </p>
         </div>
-        <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-[#FF5E5B]/40 bg-[#FF5E5B]/15 transition-transform duration-500 group-hover:rotate-12">
-          <Dumbbell className="h-5 w-5 text-[#FF8A80]" aria-hidden="true" />
+        <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-[#E5484D]/40 bg-[#E5484D]/15 transition-transform duration-500 group-hover:rotate-12">
+          <Dumbbell className="h-5 w-5 text-[#F07D80]" aria-hidden="true" />
         </span>
       </div>
       <svg
@@ -211,7 +211,7 @@ function FitnessCard(): ReactNode {
           strokeWidth="2.5"
           strokeLinejoin="round"
           strokeLinecap="round"
-          className="animate-heartbeat text-[#FF5E5B]"
+          className="animate-heartbeat text-[#E5484D]"
           pathLength={1}
         />
       </svg>
@@ -245,7 +245,7 @@ export default function WhatsNewPage(): ReactNode {
             <span className="relative inline-block font-semibold text-foreground">
               <span
                 aria-hidden="true"
-                className="absolute inset-x-0 bottom-0.5 -z-10 h-[0.5em] bg-gradient-to-r from-[#FFB547]/80 via-[#FF5E5B]/70 to-[#8B5CF6]/70"
+                className="absolute inset-x-0 bottom-0.5 -z-10 h-[0.5em] bg-[#F5A524]/45"
               />
               learning, reading and building
             </span>{" "}

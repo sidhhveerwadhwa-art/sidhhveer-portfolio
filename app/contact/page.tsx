@@ -47,7 +47,7 @@ export default function ContactPage(): ReactNode {
             <span className="relative inline-block font-semibold text-foreground">
               <span
                 aria-hidden="true"
-                className="absolute inset-x-0 bottom-0.5 -z-10 h-[0.5em] bg-gradient-to-r from-[#FFB547]/80 via-[#FF5E5B]/70 to-[#8B5CF6]/70"
+                className="absolute inset-x-0 bottom-0.5 -z-10 h-[0.5em] bg-[#F5A524]/45"
               />
               brand, marketing and strategy conversations
             </span>{" "}
