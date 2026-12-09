@@ -271,3 +271,22 @@ html[data-theme-anim="1"]::view-transition-new(root) {
 .animate-marquee-reverse {
   animation: marquee 56s linear infinite reverse;
 }
+
+@keyframes bar-grow {
+  0%, 100% { transform: scaleY(0.55); }
+  50% { transform: scaleY(1); }
+}
+.animate-bar-grow {
+  animation: bar-grow 2.6s cubic-bezier(0.45, 0, 0.55, 1) infinite;
+}
+
+@keyframes heartbeat-draw {
+  0% { stroke-dashoffset: 1; }
+  60% { stroke-dashoffset: 0; }
+  100% { stroke-dashoffset: -1; }
+}
+.animate-heartbeat {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation: heartbeat-draw 3.2s ease-in-out infinite;
+}

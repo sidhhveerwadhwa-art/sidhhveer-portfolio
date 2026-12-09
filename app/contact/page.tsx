@@ -1,8 +1,12 @@
-import { Scissors } from "lucide-react";
+import { Clock, MapPin, Scissors, Sparkles } from "lucide-react";
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
 
 import { ContactCard } from "@/components/contact/contact-card";
+import {
+  CyclingThanks,
+  MumbaiClock,
+} from "@/components/contact/contact-hero-bits";
 import { FadeIn } from "@/components/ui/motion-primitives";
 import { createMetadata } from "@/lib/metadata";
 
@@ -25,6 +29,12 @@ export default function ContactPage(): ReactNode {
         }}
       />
       <section className="relative mx-auto w-full max-w-275 overflow-hidden px-6 pt-36 pb-16 sm:px-10 sm:pt-44 sm:pb-20">
+        <span
+          aria-hidden="true"
+          className="text-outline pointer-events-none absolute top-28 left-1/2 -z-10 -translate-x-1/2 font-serif text-[8rem] leading-none whitespace-nowrap text-transparent opacity-50 select-none sm:text-[13rem]"
+        >
+          Say hi
+        </span>
         <div
           aria-hidden="true"
           className="absolute top-24 right-6 hidden h-24 w-24 -rotate-[10deg] items-center justify-center rounded-full border-2 border-dashed border-foreground/25 text-center font-mono text-[9px] leading-tight tracking-[0.2em] text-foreground/40 uppercase sm:flex md:right-16"
@@ -64,9 +74,7 @@ export default function ContactPage(): ReactNode {
             Open to work — Mumbai
           </p>
 
-          <h1 className="font-serif text-[3.4rem] leading-[0.95] font-medium tracking-tight text-foreground sm:text-[4.2rem] md:text-[4.75rem]">
-            Gracias.
-          </h1>
+          <CyclingThanks />
 
           <p className="max-w-[36ch] text-[20px] leading-[1.4] tracking-tight text-foreground/65 sm:text-[22px]">
             Open to{" "}
@@ -79,6 +87,29 @@ export default function ContactPage(): ReactNode {
             </span>{" "}
             — reach out any time.
           </p>
+
+          <div className="mt-4 flex flex-wrap items-center justify-center gap-2.5">
+            {[
+              { icon: MapPin, label: "Mumbai, India" },
+              { icon: Clock, label: "local", clock: true },
+              { icon: Sparkles, label: "Internships & freelance" },
+            ].map((chip, idx) => (
+              <span
+                key={chip.label}
+                className="border-foreground/15 bg-foreground/[0.04] text-foreground/70 inline-flex items-center gap-2 rounded-full border border-dashed px-4 py-2 font-mono text-[11px] tracking-[0.12em] uppercase transition-transform duration-300 hover:-translate-y-0.5"
+                style={{ transform: `rotate(${[-2, 1.5, -1][idx]}deg)` }}
+              >
+                <chip.icon className="h-3.5 w-3.5" aria-hidden="true" />
+                {chip.clock ? (
+                  <>
+                    <MumbaiClock /> {chip.label}
+                  </>
+                ) : (
+                  chip.label
+                )}
+              </span>
+            ))}
+          </div>
         </FadeIn>
       </section>
 
