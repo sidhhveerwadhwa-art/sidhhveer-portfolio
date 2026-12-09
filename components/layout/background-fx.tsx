@@ -4,12 +4,8 @@ import { motion, useScroll, useSpring } from "motion/react";
 import type { ReactNode } from "react";
 
 /**
- * Site-wide background effects layered over the ambient shader:
- * - a dot grid that fades out toward the edges
- * - a soft spotlight that follows the cursor (pointer devices only)
- * - animated film grain
- * - a thin scroll-progress bar at the very top
- * All monochrome so the grey-black theme stays one colour.
+ * Quiet site-wide background: a faint dot grid, light film grain,
+ * and a thin scroll-progress bar at the very top.
  */
 export function BackgroundFX(): ReactNode {
   const { scrollYProgress } = useScroll();
@@ -18,12 +14,6 @@ export function BackgroundFX(): ReactNode {
     damping: 30,
     mass: 0.4,
   });
-
-  return () => {
-      window.removeEventListener("pointermove", onMove);
-      if (raf) cancelAnimationFrame(raf);
-    };
-  }, []);
 
   return (
     <>
