@@ -20,17 +20,19 @@ export type ProofPhoto = {
 
 export const LEFT_PHOTOS: ProofPhoto[] = [
   {
-    alt: "Work at Hindustan Unilever",
-    caption: "HUL — Minimalist & Nexxus",
-    href: "/hul",
-    orientation: "landscape",
+    src: "/jbc/jbc-website.webp",
+    alt: "Jai Hind Business Conclave website on display",
+    caption: "JBC — Where ideas meet impact",
+    href: "/jbc",
+    orientation: "portrait",
     rotate: -3,
   },
   {
-    alt: "JBC core team at the flagship conclave",
-    caption: "JBC — Taj President",
-    href: "/jbc",
-    orientation: "landscape",
+    src: "/proof/jai-hind-crest.webp",
+    alt: "Jai Hind College crest",
+    caption: "Jai Hind College",
+    href: "/admission-committee",
+    orientation: "portrait",
     rotate: 2.5,
   },
   {
@@ -44,25 +46,20 @@ export const LEFT_PHOTOS: ProofPhoto[] = [
 
 export const RIGHT_PHOTOS: ProofPhoto[] = [
   {
-    alt: "Work at Hindustan Unilever",
-    caption: "HUL — field research",
-    href: "/hul",
+    src: "/digital-nexus/nexus-backdrop.webp",
+    alt: "Nexus fest backdrop at Jai Hind College",
+    caption: "Nexus — fest night",
+    href: "/digital-nexus",
     orientation: "portrait",
     rotate: 3,
   },
   {
-    alt: "Jai Hind Digital Nexus event",
-    caption: "Digital Nexus",
+    src: "/digital-nexus/nexus-hod.webp",
+    alt: "Sidhhveer announced as Head of Department at Nexus",
+    caption: "Nexus — Head of Dept.",
     href: "/digital-nexus",
-    orientation: "landscape",
+    orientation: "portrait",
     rotate: -2.5,
-  },
-  {
-    alt: "Admission Committee photo slot",
-    caption: "Admission Committee",
-    href: "/admission-committee",
-    orientation: "landscape",
-    rotate: 2,
   },
 ];
 
@@ -139,8 +136,8 @@ export function ProofStrip({
       style={{ scrollbarWidth: "none" }}
     >
       {photos.map((photo) => (
-        <div key={photo.caption} className="w-[58vw] max-w-60 shrink-0 snap-center">
-          <ProofCard photo={{ ...photo, orientation: "landscape" }} />
+        <div key={photo.caption} className="w-[46vw] max-w-52 shrink-0 snap-center">
+          <ProofCard photo={photo} />
         </div>
       ))}
     </div>

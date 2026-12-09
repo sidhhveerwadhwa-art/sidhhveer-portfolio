@@ -6,7 +6,7 @@ import type { ReactNode } from "react";
 const HIGHLIGHTS = [
   { stat: "8+", label: "competitors mapped across SKUs, actives & price" },
   { stat: "2", label: "brands managed — Minimalist & Nexxus" },
-  { stat: "8 hr", label: "consumer connect field session in Thane" },
+  { stat: "10 hr", label: "consumer connect field session in Thane" },
 ];
 
 /**
@@ -23,13 +23,13 @@ export function ProfessionalExperience(): ReactNode {
         href="/hul"
         className="focus-ring group border-foreground/10 bg-foreground/[0.04] hover:border-foreground/25 block overflow-hidden rounded-4xl border p-2.5 transition-all duration-300 hover:-translate-y-0.5 sm:p-3"
       >
-        <div className="bg-foreground/5 relative aspect-[16/9] w-full overflow-hidden rounded-3xl">
+        <div className="bg-foreground/5 relative aspect-[4/3] w-full overflow-hidden rounded-3xl sm:aspect-[16/10]">
           <Image
-            src="/hul/hul-1.webp"
-            alt="Sidhhveer at Hindustan Unilever"
+            src="/hul/hul-office.webp"
+            alt="House of Lakmé at the Hindustan Unilever campus"
             fill
             sizes="(min-width: 1024px) 620px, 100vw"
-            className="object-cover transition-transform duration-700 group-hover:scale-[1.03]"
+            className="object-cover object-[50%_64%] transition-transform duration-700 group-hover:scale-[1.03]"
             priority
           />
           <div
