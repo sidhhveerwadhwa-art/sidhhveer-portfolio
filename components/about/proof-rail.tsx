@@ -14,7 +14,7 @@ export type ProofPhoto = {
   alt: string;
   caption: string;
   href: string;
-  orientation: "landscape" | "portrait";
+  orientation: "landscape" | "portrait" | "square";
   rotate: number;
 };
 
@@ -31,15 +31,16 @@ export const LEFT_PHOTOS: ProofPhoto[] = [
     src: "/proof/jai-hind-crest.webp",
     alt: "Jai Hind College crest",
     caption: "Jai Hind College",
-    href: "/admission-committee",
+    href: "/jbc",
     orientation: "portrait",
     rotate: 2.5,
   },
   {
-    alt: "FMBH photo slot",
-    caption: "FMBH",
-    href: "/fmbh",
-    orientation: "landscape",
+    src: "/proof/admissions-team.webp",
+    alt: "Admissions Team slide at Jai Hind College",
+    caption: "Admission Committee",
+    href: "/admission-committee",
+    orientation: "square",
     rotate: -2,
   },
 ];
@@ -65,7 +66,11 @@ export const RIGHT_PHOTOS: ProofPhoto[] = [
 
 function ProofCard({ photo }: { photo: ProofPhoto }): ReactNode {
   const aspect =
-    photo.orientation === "portrait" ? "aspect-[3/4]" : "aspect-[4/3]";
+    photo.orientation === "portrait"
+      ? "aspect-[3/4]"
+      : photo.orientation === "square"
+        ? "aspect-square"
+        : "aspect-[4/3]";
   return (
     <Link
       href={photo.href}
@@ -101,7 +106,7 @@ function ProofCard({ photo }: { photo: ProofPhoto }): ReactNode {
   );
 }
 
-/** Vertical rail for desktop — sticks while the lists scroll past. */
+/** Vertical rail for desktop — spread down the full height and scrolls with the page. */
 export function ProofRail({
   photos,
   className = "",
@@ -112,7 +117,7 @@ export function ProofRail({
   return (
     <aside
       aria-label="Photos from my work"
-      className={`flex-col gap-8 self-start pt-8 lg:sticky lg:top-28 ${className}`}
+      className={`flex-col justify-around gap-10 py-8 ${className}`}
     >
       {photos.map((photo) => (
         <ProofCard key={photo.caption} photo={photo} />
