@@ -20,9 +20,9 @@ export type ProofPhoto = {
 
 export const LEFT_PHOTOS: ProofPhoto[] = [
   {
-    src: "/hul/hul-office.webp",
-    alt: "House of Lakmé at the Hindustan Unilever campus",
-    caption: "HUL — House of Lakmé",
+    src: "/hul/hul-unilever.webp",
+    alt: "Unilever logo at the Hindustan Unilever office",
+    caption: "HUL — Unilever office",
     href: "/hul",
     orientation: "portrait",
     rotate: -3,

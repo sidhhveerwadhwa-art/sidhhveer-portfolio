@@ -25,11 +25,11 @@ export function ProfessionalExperience(): ReactNode {
       >
         <div className="bg-foreground/5 relative aspect-[4/3] w-full overflow-hidden rounded-3xl">
           <Image
-            src="/hul/hul-unilever.webp"
-            alt="Unilever logo at the Hindustan Unilever office"
+            src="/hul/hul-office.webp"
+            alt="House of Lakmé at the Hindustan Unilever campus"
             fill
             sizes="(min-width: 1024px) 620px, 100vw"
-            className="object-cover object-[50%_46%] transition-transform duration-700 group-hover:scale-[1.03]"
+            className="object-cover object-[50%_64%] transition-transform duration-700 group-hover:scale-[1.03]"
             priority
           />
           <div
