@@ -1,4 +1,4 @@
-import { Clock, MapPin, Scissors, Sparkles } from "lucide-react";
+import { Clock, MapPin, Sparkles } from "lucide-react";
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
 
@@ -112,16 +112,6 @@ export default function ContactPage(): ReactNode {
           </div>
         </FadeIn>
       </section>
-
-      <div className="relative mx-auto flex w-full max-w-275 items-center justify-center px-6 py-2 sm:px-10">
-        <div
-          aria-hidden="true"
-          className="absolute inset-x-6 border-t border-dashed border-foreground/20 sm:inset-x-10"
-        />
-        <span className="bg-background text-foreground/35 relative px-3">
-          <Scissors className="h-4 w-4 -rotate-90" aria-hidden="true" />
-        </span>
-      </div>
 
       <ContactCard />
       <div className="h-12 sm:h-16" />
