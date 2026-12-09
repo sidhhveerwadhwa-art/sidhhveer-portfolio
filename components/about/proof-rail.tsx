@@ -130,7 +130,7 @@ function ProofCard({ photo }: { photo: ProofPhoto }): ReactNode {
   );
 }
 
-/** Vertical rail for desktop — spread down the full height and scrolls with the page. */
+/** Vertical rail for desktop — compact stack beside the lists, scrolls with the page. */
 export function ProofRail({
   photos,
   className = "",
@@ -141,7 +141,7 @@ export function ProofRail({
   return (
     <aside
       aria-label="Photos from my work"
-      className={`flex-col justify-around gap-10 py-8 ${className}`}
+      className={`flex-col gap-7 self-start pt-8 ${className}`}
     >
       {photos.map((photo) => (
         <ProofCard key={photo.caption} photo={photo} />
