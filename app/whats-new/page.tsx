@@ -225,7 +225,7 @@ export default function WhatsNewPage(): ReactNode {
       <section className="relative mx-auto w-full max-w-275 px-6 pt-36 pb-12 sm:px-10 sm:pt-44 sm:pb-16">
         <span
           aria-hidden="true"
-          className="text-outline pointer-events-none absolute top-24 left-1/2 -z-10 -translate-x-1/2 font-serif text-[9rem] leading-none whitespace-nowrap text-transparent opacity-60 select-none sm:text-[14rem]"
+          className="text-outline pointer-events-none mb-2 block text-center font-serif text-[3.6rem] leading-none whitespace-nowrap text-transparent select-none sm:text-[5.5rem] md:text-[6.5rem]"
         >
           Now
         </span>

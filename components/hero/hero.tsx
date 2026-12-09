@@ -54,7 +54,7 @@ export function Hero(): ReactNode {
 
             <span
               aria-hidden="true"
-              className="text-outline pointer-events-none absolute -top-16 -left-4 -z-10 font-serif text-[7rem] leading-none whitespace-nowrap text-transparent opacity-45 select-none sm:-top-20 sm:text-[11rem]"
+              className="text-outline pointer-events-none -mb-1 block font-serif text-[4rem] leading-none whitespace-nowrap text-transparent select-none sm:text-[5.5rem]"
             >
               Hello
             </span>

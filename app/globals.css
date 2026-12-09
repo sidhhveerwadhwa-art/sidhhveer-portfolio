@@ -256,7 +256,7 @@ html[data-theme-anim="1"]::view-transition-new(root) {
 }
 
 .text-outline {
-  -webkit-text-stroke: 1px color-mix(in srgb, #f5a524 55%, transparent);
+  -webkit-text-stroke: 1.5px #f5a524;
 }
 
 @keyframes marquee {

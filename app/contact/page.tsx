@@ -31,7 +31,7 @@ export default function ContactPage(): ReactNode {
       <section className="relative mx-auto w-full max-w-275 overflow-hidden px-6 pt-36 pb-16 sm:px-10 sm:pt-44 sm:pb-20">
         <span
           aria-hidden="true"
-          className="text-outline pointer-events-none absolute top-28 left-1/2 -z-10 -translate-x-1/2 font-serif text-[8rem] leading-none whitespace-nowrap text-transparent opacity-50 select-none sm:text-[13rem]"
+          className="text-outline pointer-events-none mb-2 block text-center font-serif text-[3.6rem] leading-none whitespace-nowrap text-transparent select-none sm:text-[5.5rem] md:text-[6.5rem]"
         >
           Let&rsquo;s connect
         </span>
