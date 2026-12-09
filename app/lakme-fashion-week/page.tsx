@@ -19,6 +19,18 @@ export default function LakmeFashionWeekPage(): ReactNode {
       period="Volunteer"
       accent="#a1a1a6"
       summary="Volunteered at Lakmé Fashion Week, working on backstage logistics and on the accreditation desk — checking printing and assigning accreditations and ID cards to attendees."
+      imageBefore={{
+        src: "/lakme-fashion-week/backstage.webp",
+        alt: "Backstage clothing racks at Lakmé Fashion Week",
+        width: 1050,
+        height: 1400,
+      }}
+      imageAfter={{
+        src: "/lakme-fashion-week/accreditation-desk.webp",
+        alt: "Accreditation desk with printed ID cards at Lakmé Fashion Week",
+        width: 1050,
+        height: 1400,
+      }}
       highlights={[
         {
           title: "Backstage logistics",
