@@ -3,8 +3,10 @@ import {
   Bot,
   Briefcase,
   Compass,
+  ArrowUpRight,
   Layers,
   LineChart,
+  PenLine,
   Sparkles,
   Wand2,
 } from "lucide-react";
@@ -12,7 +14,6 @@ import type { ComponentType, ReactNode } from "react";
 import Image from "next/image";
 import Link from "next/link";
 
-import { ContactButton } from "@/components/contact/contact-button";
 import { FadeIn } from "@/components/ui/motion-primitives";
 
 /**
@@ -27,14 +28,22 @@ type Project = {
   title: string;
   description: string;
   meta: string;
-  imageRatio: number;
-  image: string;
-  imageAlt: string;
+  image?: string;
+  imageAlt?: string;
   href?: string;
   noExternalLink?: boolean;
 };
 
 const PROJECTS: Project[] = [
+  {
+    id: "gyansthan",
+    icon: PenLine,
+    iconLabel: "Gyansthan",
+    title: "Gyansthan content & shoots",
+    description:
+      "Wrote educational, topic-driven content across formats and coordinated a team on production shoots for reels and social.",
+    meta: "Content Writer Intern · Sep – Nov 2025",
+  },
   {
     id: "salon",
     icon: Briefcase,
@@ -43,7 +52,6 @@ const PROJECTS: Project[] = [
     description:
       "Marketing documents for Salon Soirée, a dine-in salon concept at Jai Hind College.",
     meta: "Marketing Manager, Jai Hind College",
-    imageRatio: 1024 / 768,
     image: "/projects/project-1.webp",
     imageAlt: "Salon Soirée marketing documents preview",
     href: "https://docs.google.com/presentation/d/11-a47ZYe6t1jcKb2kofHnTipiSmVSMY4DiNB8aft948/edit?slide=id.p#slide=id.p",
@@ -56,7 +64,6 @@ const PROJECTS: Project[] = [
     description:
       "Presentation for Project Jarvis, a custom AI assistant built for one workflow.",
     meta: "IIDE assignment, 2026",
-    imageRatio: 1024 / 768,
     image: "/projects/project-2.webp",
     imageAlt: "Project Jarvis presentation preview",
     href: "https://www.canva.com/design/DAHTBJwJbx0/fxbOy-wN9PdX6S3Uc906BA/edit",
@@ -69,7 +76,6 @@ const PROJECTS: Project[] = [
     description:
       "Luxury brand management deck, a Swarovski case study with a pet product line proposal.",
     meta: "Luxury Brand Management, College",
-    imageRatio: 1024 / 768,
     image: "/projects/project-3.webp",
     imageAlt: "Luxury brand management presentation preview",
     href: "https://www.canva.com/design/DAHU3EcXX8g/VMWpjM5pRKtvJzsRZXtn4Q/edit",
@@ -82,7 +88,6 @@ const PROJECTS: Project[] = [
     title: "PayPal presentation",
     description: "A PayPal presentation from my marketing coursework.",
     meta: "Presentation",
-    imageRatio: 1024 / 768,
     image: "/projects/project-4.webp",
     imageAlt: "PayPal presentation preview",
     href: "https://www.canva.com/design/DAHSnk7cTLE/gpU7QIYHXCidaEtsTvxgug/edit",
@@ -96,7 +101,6 @@ const PROJECTS: Project[] = [
     description:
       "A look at how Coca-Cola's typography and brand identity evolved over time.",
     meta: "Brand identity study",
-    imageRatio: 1024 / 768,
     image: "/projects/project-5.webp",
     imageAlt: "Coca-Cola font evolution and brand identity preview",
     href: "https://www.canva.com/design/DAHRaEcTcts/XnavhrGmXcodcQkJ8icWVQ/edit",
@@ -108,7 +112,6 @@ const PROJECTS: Project[] = [
     title: "Vastrado Google Paid Ads",
     description: "Google Ads structure and creative for Vastrado, a paid search campaign.",
     meta: "Paid Media",
-    imageRatio: 1024 / 768,
     image: "/projects/project-6.webp",
     imageAlt: "Vastrado Google Paid Ads preview",
     href: "https://www.canva.com/design/DAHDcSHcs9Y/y3yy9SeIP0qn42sHaOKZeQ/edit",
@@ -121,7 +124,6 @@ const PROJECTS: Project[] = [
     title: "Wattpad Rebranding",
     description: "A rebranding concept for Wattpad.",
     meta: "Brand Identity",
-    imageRatio: 1024 / 768,
     image: "/projects/project-7.webp",
     imageAlt: "Wattpad rebranding preview",
     href: "https://www.canva.com/design/DAG1H4XrKz8/StX8DhgkOPhOJIYxhA3GTg/edit",
@@ -133,7 +135,6 @@ const PROJECTS: Project[] = [
     title: "Hakim Aalim presentation",
     description: "A presentation on Hakim Aalim.",
     meta: "Presentation",
-    imageRatio: 1024 / 768,
     image: "/projects/project-8.webp",
     imageAlt: "Hakim Aalim presentation preview",
     href: "https://www.canva.com/design/DAGrVvvrIgI/3VPsuN8w4YSxkj63AX8LRw/edit",
@@ -166,7 +167,7 @@ export function Projects({
           </FadeIn>
         ) : null}
 
-        <div className="columns-1 gap-6 md:columns-2 md:gap-7">
+        <div className="grid grid-cols-1 gap-x-5 gap-y-10 pt-4 sm:grid-cols-2 lg:grid-cols-3">
           {items.map((project, index) => (
             <ProjectCard key={project.id} project={project} index={index} />
           ))}
@@ -184,7 +185,6 @@ export function Projects({
                 aria-hidden="true"
               />
             </Link>
-            <ContactButton />
           </div>
         ) : null}
       </div>
@@ -200,70 +200,88 @@ function ProjectCard({
   index: number;
 }): ReactNode {
   const Icon = project.icon;
+  const number = String(index + 1).padStart(2, "0");
   const card = (
-    <article className="project-card border-foreground/5 bg-foreground/2 dark:bg-foreground/5 flex cursor-pointer flex-col gap-4 rounded-3xl border p-3 sm:p-3.5">
-      <header className="flex items-center gap-2.5 px-1 pt-2">
-        <span className="border-foreground/10 bg-background inline-flex h-8 w-8 shrink-0 items-center justify-center overflow-hidden rounded-lg border">
-          {project.logoSlug ? (
-            <img
-              src={`https://cdn.simpleicons.org/${project.logoSlug}`}
-              alt=""
-              width={16}
-              height={16}
-              className="h-4 w-4"
-              draggable={false}
+    <article className="group relative h-full">
+      {/* folder tab */}
+      <span className="border-foreground/10 bg-foreground/[0.04] text-foreground/55 absolute -top-6 left-0 inline-flex h-6 items-center gap-1.5 rounded-t-lg border border-b-0 px-3 font-mono text-[10px] tracking-[0.2em] uppercase">
+        No. {number}
+      </span>
+      <div className="border-foreground/10 bg-foreground/[0.04] group-hover:border-foreground/25 flex h-full flex-col gap-3 rounded-2xl rounded-tl-none border p-2.5 transition-all duration-300 group-hover:-translate-y-1 group-hover:-rotate-[0.6deg]">
+        <div className="bg-foreground/5 ring-foreground/5 relative aspect-[4/3] w-full overflow-hidden rounded-xl ring-1">
+          {project.image ? (
+            <Image
+              src={project.image}
+              alt={project.imageAlt ?? project.title}
+              fill
+              sizes="(min-width: 1024px) 340px, (min-width: 640px) 45vw, 100vw"
+              className="object-cover grayscale-[35%] transition-all duration-500 group-hover:scale-[1.04] group-hover:grayscale-0"
+              priority={index < 3}
             />
           ) : (
-            <Icon className="text-foreground h-3.5 w-3.5" aria-hidden="true" />
+            <div
+              className="flex h-full w-full flex-col items-center justify-center gap-3"
+              style={{
+                backgroundImage:
+                  "repeating-linear-gradient(0deg, color-mix(in srgb, var(--foreground) 7%, transparent) 0 1px, transparent 1px 22px)",
+              }}
+            >
+              <Icon className="text-foreground/50 h-6 w-6" aria-hidden="true" />
+              <span className="text-foreground font-serif text-[1.9rem] leading-none tracking-tight">
+                {project.iconLabel}
+              </span>
+            </div>
           )}
-        </span>
-        <span className="text-foreground text-sm font-medium tracking-tight">
-          {project.iconLabel}
-        </span>
-      </header>
+          <span className="bg-background/85 border-foreground/10 absolute top-2.5 left-2.5 inline-flex h-7 w-7 items-center justify-center rounded-lg border backdrop-blur">
+            {project.logoSlug ? (
+              <img
+                src={`https://cdn.simpleicons.org/${project.logoSlug}/ececec`}
+                alt=""
+                width={14}
+                height={14}
+                className="h-3.5 w-3.5"
+                draggable={false}
+              />
+            ) : (
+              <Icon className="text-foreground h-3.5 w-3.5" aria-hidden="true" />
+            )}
+          </span>
+        </div>
 
-      <div
-        className="project-card__image ring-foreground/5 bg-foreground/5 relative w-full overflow-hidden rounded-2xl p-7 ring-1 sm:p-10"
-        style={{ aspectRatio: project.imageRatio }}
-      >
-        <div className="project-card__image-inner">
-          <Image
-            src={project.image}
-            alt={project.imageAlt}
-            fill
-            sizes="(min-width: 1024px) 540px, (min-width: 768px) 45vw, 100vw"
-            className="rounded-lg object-contain"
-            priority={index < 2}
-          />
+        <div className="flex flex-1 flex-col gap-1.5 px-1.5 pb-1.5">
+          <div className="flex items-start justify-between gap-3">
+            <h3 className="text-foreground text-[16px] leading-[1.25] font-medium tracking-tight sm:text-[17px]">
+              {project.title}
+            </h3>
+            {project.href ? (
+              <ArrowUpRight
+                className="text-foreground/40 group-hover:text-foreground mt-0.5 h-4 w-4 shrink-0 transition-all duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                aria-hidden="true"
+              />
+            ) : null}
+          </div>
+          <p className="text-foreground/60 line-clamp-2 text-[13.5px] leading-normal tracking-tight">
+            {project.description}
+          </p>
+          <p className="text-foreground/40 mt-auto pt-2 font-mono text-[10px] tracking-[0.18em] uppercase">
+            {project.meta}
+          </p>
         </div>
       </div>
-
-      <div className="flex flex-col gap-2.5 px-1 pb-1">
-        <h3 className="text-foreground text-[20px] leading-[1.2] font-medium tracking-tight sm:text-[22px]">
-          {project.title}
-        </h3>
-        <p className="text-foreground/65 text-[14px] leading-normal tracking-tight sm:text-[15px]">
-          {project.description}
-        </p>
-      </div>
-
-      <p className="text-foreground/50 px-1 pb-2 text-[12px] tracking-tight">
-        {project.meta}
-      </p>
     </article>
   );
   return (
     <FadeIn
       id={project.id}
-      delay={Math.min(index * 0.06, 0.3)}
-      className="mb-6 scroll-mt-28 break-inside-avoid md:mb-7"
+      delay={Math.min((index % 3) * 0.06, 0.2)}
+      className="scroll-mt-28"
     >
       {project.href ? (
         <a
           href={project.href}
           target="_blank"
           rel="noopener noreferrer"
-          className="focus-ring block rounded-3xl"
+          className="focus-ring block h-full rounded-2xl"
           aria-label={`${project.title} (opens in a new tab)`}
         >
           {card}

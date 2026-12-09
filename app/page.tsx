@@ -1,9 +1,14 @@
 import { CollegeEvents } from "@/components/about/college-events";
 import { Education } from "@/components/about/education";
 import { ProfessionalExperience } from "@/components/about/professional-experience";
+import {
+  LEFT_PHOTOS,
+  ProofRail,
+  ProofStrip,
+  RIGHT_PHOTOS,
+} from "@/components/about/proof-rail";
 import { Skills } from "@/components/about/skills";
 import { Stack } from "@/components/about/stack";
-import { ContactCard } from "@/components/contact/contact-card";
 import { Hero } from "@/components/hero/hero";
 import { FadeIn } from "@/components/ui/motion-primitives";
 import { createMetadata, siteConfig } from "@/lib/metadata";
@@ -23,18 +28,25 @@ export default function HomePage(): ReactNode {
 
       <section
         id="professional-experience"
-        className="mx-auto w-full max-w-160 scroll-mt-28 px-6 sm:px-10"
+        className="mx-auto w-full max-w-300 scroll-mt-28 px-6 sm:px-10"
       >
-        <FadeIn className="flex flex-col gap-10">
-          <ProfessionalExperience />
-          <CollegeEvents />
-          <Education />
-          <Skills />
-          <Stack />
-        </FadeIn>
+        <div className="grid grid-cols-1 gap-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,40rem)_minmax(0,1fr)] lg:gap-10">
+          <ProofRail photos={LEFT_PHOTOS} className="hidden lg:flex" />
+          <FadeIn className="flex min-w-0 flex-col gap-10">
+            <ProfessionalExperience />
+            <ProofStrip
+              photos={[...LEFT_PHOTOS, ...RIGHT_PHOTOS]}
+              className="lg:hidden"
+            />
+            <CollegeEvents />
+            <Education />
+            <Skills />
+            <Stack />
+          </FadeIn>
+          <ProofRail photos={RIGHT_PHOTOS} className="hidden lg:flex" />
+        </div>
       </section>
 
-      <ContactCard />
       <div className="h-12 sm:h-16" />
     </main>
   );

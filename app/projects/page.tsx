@@ -1,5 +1,3 @@
-import { ContactButton } from "@/components/contact/contact-button";
-import { ContactCard } from "@/components/contact/contact-card";
 import { Projects } from "@/components/projects/projects";
 import { FadeIn } from "@/components/ui/motion-primitives";
 import { createMetadata } from "@/lib/metadata";
@@ -23,11 +21,9 @@ export default function ProjectsPage(): ReactNode {
           <p className="max-w-[33ch] text-[20px] leading-[1.4] tracking-tight text-foreground/65 sm:text-[22px]">
             Experiments, collaborations, and projects I&rsquo;m especially proud to have shipped.
           </p>
-          <ContactButton />
         </FadeIn>
       </section>
       <Projects />
-      <ContactCard />
       <div className="h-12 sm:h-16" />
     </main>
   );

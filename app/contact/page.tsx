@@ -20,7 +20,7 @@ export default function ContactPage(): ReactNode {
         className="h-2 w-full"
         style={{
           background:
-            "repeating-linear-gradient(-45deg, var(--foreground) 0 10px, transparent 10px 20px, #FFD600 20px 30px, transparent 30px 40px)",
+            "repeating-linear-gradient(-45deg, var(--foreground) 0 10px, transparent 10px 20px)",
           opacity: 0.6,
         }}
       />
@@ -55,7 +55,7 @@ export default function ContactPage(): ReactNode {
           </svg>
           <span
             aria-hidden="true"
-            className="absolute inset-0 m-auto h-2.5 w-2.5 rounded-full bg-[#FFD600]"
+            className="absolute inset-0 m-auto h-2.5 w-2.5 rounded-full bg-foreground"
           />
         </div>
 
@@ -73,7 +73,7 @@ export default function ContactPage(): ReactNode {
             <span className="relative inline-block font-semibold text-foreground">
               <span
                 aria-hidden="true"
-                className="absolute inset-x-0 bottom-0.5 -z-10 h-[0.5em] bg-[#FFD600]/75"
+                className="absolute inset-x-0 bottom-0.5 -z-10 h-[0.5em] bg-foreground/15"
               />
               brand, marketing and strategy conversations
             </span>{" "}

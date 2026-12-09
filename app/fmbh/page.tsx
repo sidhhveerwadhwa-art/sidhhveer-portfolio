@@ -17,7 +17,7 @@ export default function FmbhPage(): ReactNode {
       org="Family Managed Business Hub (FMBH)"
       role="Hospitality Member"
       period="Dec 2025 – Mar 2026"
-      accent="#0F9D8C"
+      accent="#a1a1a6"
       summary="Served as a Hospitality Committee Member for FMBH at Jai Hind College, managing guest hospitality and on-ground coordination for college events to ensure a seamless experience for distinguished guests, business professionals and attendees."
       highlights={[
         {

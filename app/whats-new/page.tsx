@@ -3,7 +3,6 @@ import Image from "next/image";
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
 
-import { ContactCard } from "@/components/contact/contact-card";
 import { FadeIn } from "@/components/ui/motion-primitives";
 import { createMetadata } from "@/lib/metadata";
 
@@ -26,25 +25,25 @@ const NOW_ITEMS: NowItem[] = [
     title: "Learning Spanish",
     note: "On a daily Duolingo streak, picking up Spanish bit by bit.",
     logoSrc: "/logos/now/duolingo.svg",
-    accent: "#58CC02",
+    accent: "#d4d4d8",
   },
   {
     title: "Learning Google Analytics",
     note: "Going deeper into GA4 — data, attribution, and campaign tracking.",
     logoSrc: "/logos/now/google-analytics.svg",
-    accent: "#E37400",
+    accent: "#d4d4d8",
   },
   {
     title: "Reading Atomic Habits",
     note: "James Clear, on building systems instead of chasing goals.",
     icon: BookOpen,
-    accent: "#1f1f1f",
+    accent: "#d4d4d8",
   },
   {
     title: "On a fitness journey",
     note: "Training consistently — still early days, still showing up.",
     icon: Dumbbell,
-    accent: "#E23744",
+    accent: "#d4d4d8",
   },
 ];
 
@@ -63,7 +62,7 @@ function NowCard({ item }: { item: NowItem }): ReactNode {
             alt={item.title}
             width={28}
             height={28}
-            className="h-full w-full object-contain"
+            className="h-full w-full object-contain brightness-150 grayscale"
           />
         ) : Icon ? (
           <Icon className="h-6 w-6" strokeWidth={2} aria-hidden="true" />
@@ -99,7 +98,7 @@ export default function WhatsNewPage(): ReactNode {
             <span className="relative inline-block font-semibold text-foreground">
               <span
                 aria-hidden="true"
-                className="absolute inset-x-0 bottom-0.5 -z-10 h-[0.5em] bg-[#FFD600]/75"
+                className="absolute inset-x-0 bottom-0.5 -z-10 h-[0.5em] bg-foreground/15"
               />
               learning, reading and building
             </span>{" "}
@@ -116,7 +115,6 @@ export default function WhatsNewPage(): ReactNode {
         </FadeIn>
       </section>
 
-      <ContactCard />
       <div className="h-12 sm:h-16" />
     </main>
   );

@@ -3,7 +3,6 @@ import Image from "next/image";
 import Link from "next/link";
 import type { ReactNode } from "react";
 
-import { ContactCard } from "@/components/contact/contact-card";
 import { FadeIn, ScaleUnblur } from "@/components/ui/motion-primitives";
 import { TiltCard } from "./tilt-card";
 
@@ -135,7 +134,6 @@ export function RoleDetail({
         {imageAfter ? <RoleImageBlock image={imageAfter} /> : null}
       </section>
 
-      <ContactCard />
       <div className="h-12 sm:h-16" />
     </main>
   );

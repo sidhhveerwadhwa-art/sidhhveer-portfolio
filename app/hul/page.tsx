@@ -17,7 +17,7 @@ export default function HulPage(): ReactNode {
       org="Hindustan Unilever Limited"
       role="Branding & Marketing Intern — Minimalist"
       period="Apr 2026 – Jun 2026"
-      accent="#1F36C7"
+      accent="#a1a1a6"
       summary="A branding and marketing internship at Hindustan Unilever Limited in Mumbai, working on the Minimalist brand — spanning competitive analysis, market research, consumer field work, and category expansion research."
       imageBefore={{
         src: "/hul/hul-1.webp",

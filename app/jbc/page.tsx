@@ -17,7 +17,7 @@ export default function JbcPage(): ReactNode {
       org="Jai Hind Business Conclave"
       role="Marketing Vice President"
       period="Jun 2025 – Jun 2026"
-      accent="#FFD600"
+      accent="#a1a1a6"
       summary="Led marketing, sponsorship acquisition and brand partnership initiatives across multiple college events, including the flagship conclave at Taj President, Mumbai. Earlier, served on the PR Organising Committee (2024), managing college outreach and institutional participation."
       imageBefore={{
         src: "/jbc/jbc-2.webp",

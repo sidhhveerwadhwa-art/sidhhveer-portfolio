@@ -43,7 +43,7 @@ function RotatingBadge(): ReactNode {
       </svg>
       <span
         aria-hidden="true"
-        className="absolute inset-0 m-auto h-2.5 w-2.5 rounded-full bg-[#FFD600]"
+        className="absolute inset-0 m-auto h-2.5 w-2.5 rounded-full bg-foreground"
       />
     </div>
   );
@@ -70,7 +70,7 @@ export function Hero(): ReactNode {
                 <CropMarks />
                 <span
                   aria-hidden="true"
-                  className="absolute -top-3 left-6 h-6 w-16 -rotate-6 bg-[#FFD600]/55 shadow-sm"
+                  className="absolute -top-3 left-6 h-6 w-16 -rotate-6 bg-foreground/20 shadow-sm"
                 />
               </div>
 
@@ -100,7 +100,7 @@ export function Hero(): ReactNode {
               <span className="relative inline-block font-semibold text-foreground">
                 <span
                   aria-hidden="true"
-                  className="absolute inset-x-0 bottom-0.5 -z-10 h-[0.55em] bg-[#FFD600]/75"
+                  className="absolute inset-x-0 bottom-0.5 -z-10 h-[0.55em] bg-foreground/15"
                 />
                 timeless brand work
               </span>
