@@ -1,9 +1,8 @@
-import { ArrowLeft } from "lucide-react";
 import Image from "next/image";
-import Link from "next/link";
 import type { ReactNode } from "react";
 
 import { FadeIn, ScaleUnblur } from "@/components/ui/motion-primitives";
+import { BackLink } from "./back-link";
 import { TiltCard } from "./tilt-card";
 
 export type RoleHighlight = {
@@ -62,13 +61,7 @@ export function RoleDetail({
     <main id="main-content" className="flex flex-1 flex-col">
       <section className="mx-auto w-full max-w-160 px-6 pt-40 pb-16 sm:px-10 sm:pt-56 sm:pb-24">
         <FadeIn className="flex flex-col gap-6">
-          <Link
-            href="/"
-            className="focus-ring text-foreground/60 hover:text-foreground inline-flex w-fit items-center gap-2 text-sm font-medium tracking-tight transition-colors"
-          >
-            <ArrowLeft className="h-4 w-4" aria-hidden="true" />
-            Back to Home
-          </Link>
+          <BackLink />
 
           <ScaleUnblur duration={0.8}>
             <TiltCard className="w-full">
