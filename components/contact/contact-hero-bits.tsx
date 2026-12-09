@@ -5,12 +5,8 @@ import { useEffect, useState, type ReactNode } from "react";
 
 const THANKS = [
   { text: "Gracias.", lang: "es", label: "Spanish" },
-  { text: "Thank you.", lang: "en", label: "English" },
-  { text: "धन्यवाद।", lang: "hi", label: "Hindi" },
-  { text: "आभारी आहे.", lang: "mr", label: "Marathi" },
-  { text: "ਧੰਨਵਾਦ।", lang: "pa", label: "Punjabi" },
-  { text: "मेहरबानी।", lang: "sd-Deva", label: "Sindhi" },
-];
+  { text: "Thanks.", lang: "en", label: "English" },
+]
 
 const EASE = [0.22, 1, 0.36, 1] as const;
 
@@ -21,7 +17,7 @@ export function CyclingThanks(): ReactNode {
   useEffect(() => {
     const id = window.setInterval(
       () => setI((v) => (v + 1) % THANKS.length),
-      i === 0 ? 3200 : 2000
+      2600
     );
     return () => window.clearInterval(id);
   }, [i]);

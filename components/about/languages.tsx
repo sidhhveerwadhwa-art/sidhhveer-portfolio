@@ -9,12 +9,14 @@ type Language = {
   glyph: string;
   greeting: string;
   lang: string;
+  ability: string;
   learning?: boolean;
 };
 
 const LANGUAGES: Language[] = [
   {
     id: "en",
+    ability: "Speak · Write",
     name: "English",
     glyph: "Aa",
     greeting: "Hi, my name is Sidhhveer Wadhwa.",
@@ -22,6 +24,7 @@ const LANGUAGES: Language[] = [
   },
   {
     id: "hi",
+    ability: "Speak · Write",
     name: "Hindi",
     glyph: "अ",
     greeting: "मेरा नाम सिद्धवीर वाधवा है।",
@@ -29,6 +32,7 @@ const LANGUAGES: Language[] = [
   },
   {
     id: "mr",
+    ability: "Speak · Write",
     name: "Marathi",
     glyph: "म",
     greeting: "माझं नाव सिद्धवीर वाधवा आहे.",
@@ -36,6 +40,7 @@ const LANGUAGES: Language[] = [
   },
   {
     id: "pa",
+    ability: "Speak",
     name: "Punjabi",
     glyph: "ਪ",
     greeting: "ਮੇਰਾ ਨਾਮ ਸਿੱਧਵੀਰ ਵਾਧਵਾ ਹੈ।",
@@ -43,6 +48,7 @@ const LANGUAGES: Language[] = [
   },
   {
     id: "sd",
+    ability: "Speak",
     name: "Sindhi",
     glyph: "सि",
     greeting: "मुंहिंजो नालो सिद्धवीर वाधवा आहे।",
@@ -50,6 +56,7 @@ const LANGUAGES: Language[] = [
   },
   {
     id: "es",
+    ability: "Learning · Speak · Write",
     name: "Spanish",
     glyph: "Ñ",
     greeting: "Hola, me llamo Sidhhveer Wadhwa.",
@@ -77,8 +84,7 @@ export function Languages(): ReactNode {
           aria-live="polite"
         >
           <span className="text-foreground/35 absolute top-3 left-4 font-mono text-[10px] tracking-[0.22em] uppercase">
-            {active.name}
-            {active.learning ? " · learning" : ""}
+            {active.name} · {active.ability}
           </span>
           <span
             aria-hidden="true"
@@ -132,15 +138,13 @@ export function Languages(): ReactNode {
                   {l.glyph}
                 </span>
                 {l.name}
-                {l.learning ? (
-                  <span
-                    className={`font-mono text-[9px] tracking-[0.18em] uppercase ${
-                      isActive ? "text-background/60" : "text-foreground/40"
-                    }`}
-                  >
-                    learning
-                  </span>
-                ) : null}
+                <span
+                  className={`font-mono text-[9px] tracking-[0.16em] uppercase ${
+                    isActive ? "text-background/60" : "text-foreground/40"
+                  }`}
+                >
+                  {l.learning ? "learning" : l.ability === "Speak" ? "speak" : "speak · write"}
+                </span>
               </button>
             );
           })}
