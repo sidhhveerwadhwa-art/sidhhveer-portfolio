@@ -38,39 +38,36 @@ export function ProfessionalExperience(): ReactNode {
       >
         <div className="bg-foreground/5 relative aspect-[4/3] w-full overflow-hidden rounded-3xl">
           <Image
-            src="/hul/hul-office.webp"
-            alt="House of Lakmé at the Hindustan Unilever campus"
+            src="/hul/hul-worlds-finest.webp"
+            alt="'World's Finest Collection from Unilever' sign at Hindustan Unilever"
             fill
             sizes="(min-width: 1024px) 620px, 100vw"
-            className="object-cover object-[50%_64%] transition-transform duration-700 group-hover:scale-[1.03]"
+            className="object-cover transition-transform duration-700 group-hover:scale-[1.03]"
             priority
-          />
-          <div
-            aria-hidden="true"
-            className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-transparent"
           />
           <span className="bg-background/80 border-foreground/15 absolute top-3 left-3 rounded-full border px-3 py-1 font-mono text-[10px] tracking-[0.2em] text-foreground/80 uppercase backdrop-blur">
             Featured role
           </span>
-          <div className="absolute right-4 bottom-4 left-4 flex items-end gap-3 sm:right-5 sm:bottom-5 sm:left-5">
-            <span className="inline-flex h-12 w-12 shrink-0 items-center justify-center overflow-hidden rounded-[14px] bg-white ring-1 ring-white/20 sm:h-14 sm:w-14">
-              <img
-                src="/logos/hul.webp"
-                alt=""
-                width={56}
-                height={56}
-                className="h-full w-full object-cover"
-                draggable={false}
-              />
-            </span>
-            <div className="min-w-0">
-              <p className="font-serif text-[1.55rem] leading-[1.05] font-medium tracking-tight text-white sm:text-[2rem]">
-                Hindustan Unilever Limited
-              </p>
-              <p className="mt-1 text-[13px] tracking-tight text-white/75 sm:text-[14px]">
-                Branding & Marketing Intern — Minimalist & Nexxus
-              </p>
-            </div>
+        </div>
+
+        <div className="flex items-center gap-3 px-2 pt-4 pb-1">
+          <span className="inline-flex h-12 w-12 shrink-0 items-center justify-center overflow-hidden rounded-[14px] bg-white ring-1 ring-foreground/10 sm:h-14 sm:w-14">
+            <img
+              src="/logos/hul.webp"
+              alt=""
+              width={56}
+              height={56}
+              className="h-full w-full object-cover"
+              draggable={false}
+            />
+          </span>
+          <div className="min-w-0">
+            <p className="font-serif text-[1.55rem] leading-[1.05] font-medium tracking-tight text-foreground sm:text-[2rem]">
+              Hindustan Unilever Limited
+            </p>
+            <p className="mt-1 text-[13px] tracking-tight text-foreground/60 sm:text-[14px]">
+              Branding & Marketing Intern — Minimalist & Nexxus
+            </p>
           </div>
         </div>
 
