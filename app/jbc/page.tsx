@@ -20,10 +20,10 @@ export default function JbcPage(): ReactNode {
       accent="#a1a1a6"
       summary="Led marketing, sponsorship acquisition and brand partnership initiatives across multiple college events, including the flagship conclave at Taj President, Mumbai. Earlier, served on the PR Organising Committee (2024), managing college outreach and institutional participation."
       imageBefore={{
-        src: "/jbc/jbc-2.webp",
-        alt: "JBC core team at the flagship conclave",
-        width: 1206,
-        height: 696,
+        src: "/jbc/jbc-team-celebration.webp",
+        alt: "JBC core team celebrating on stage at the Jai Hind Business Conclave",
+        width: 1280,
+        height: 853,
       }}
       imageAfter={{
         src: "/jbc/jbc-poster.webp",
