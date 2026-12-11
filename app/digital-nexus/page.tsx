@@ -19,6 +19,11 @@ export default function DigitalNexusPage(): ReactNode {
       period="Dec 2024 – Jun 2025"
       accent="#a1a1a6"
       summary="Served as the inaugural Head of Marketing for the first edition of Jai Hind Digital Nexus, a flagship event celebrating the Bachelor of Digital Strategy programme, leading marketing initiatives, sponsorship acquisition and brand partnerships for a multi-format event featuring digital-focused competitions, industry panels and sessions with business leaders."
+      stats={[
+        { value: "₹50K+", label: "sponsorship funding raised" },
+        { value: "1st", label: "edition, as inaugural Head of Marketing" },
+        { value: "2", label: "major brands onboarded: Lakmé & Imagicaa" },
+      ]}
       imageBefore={{
         src: "/digital-nexus/digital-nexus-2.webp",
         alt: "Jai Hind Digital Nexus core team",
@@ -33,11 +38,13 @@ export default function DigitalNexusPage(): ReactNode {
       }}
       highlights={[
         {
+          stat: "Lakmé · Imagicaa",
           title: "Brand partnerships",
           description:
             "Successfully onboarded prominent brands, including Lakmé and Imagicaa, as event partners.",
         },
         {
+          stat: "₹50K+",
           title: "Sponsorship funding",
           description:
             "Generated ₹50,000+ in sponsorship funding through brand partnerships and fundraising initiatives.",

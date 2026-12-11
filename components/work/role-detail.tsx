@@ -8,7 +8,26 @@ import { TiltCard } from "./tilt-card";
 export type RoleHighlight = {
   title: string;
   description: string;
+  /** optional big number shown on the card, e.g. "₹30K" */
+  stat?: string;
 };
+
+export type RoleStat = { value: string; label: string };
+
+/** Wraps money amounts and numbers in an amber highlight. */
+const NUM_RE = /(₹\s?[\d,.]+\s?(?:lakh|L|K|k)?\+?|\b\d[\d,.]*\+?(?:-member|-hour|th|st|nd|rd)?\b)/g;
+function emphasise(text: string): ReactNode {
+  const parts = text.split(NUM_RE);
+  return parts.map((part, i) =>
+    i % 2 === 1 && !/^(19|20)\d\d$/.test(part) ? (
+      <strong key={i} className="font-semibold text-[#F5A524]">
+        {part}
+      </strong>
+    ) : (
+      part
+    )
+  );
+}
 
 export type RoleImage = {
   src: string;
@@ -43,6 +62,7 @@ export function RoleDetail({
   highlights,
   imageBefore,
   imageAfter,
+  stats,
 }: {
   eyebrow: string;
   org: string;
@@ -56,6 +76,8 @@ export function RoleDetail({
   imageBefore?: RoleImage;
   /** optional image shown just after the "What I did" showcase */
   imageAfter?: RoleImage;
+  /** optional headline numbers shown under the summary */
+  stats?: RoleStat[];
 }): ReactNode {
   return (
     <main id="main-content" className="flex flex-1 flex-col">
@@ -95,8 +117,29 @@ export function RoleDetail({
           </ScaleUnblur>
 
           <p className="text-foreground/75 mt-4 text-[17px] leading-[1.7] tracking-tight sm:text-[18px]">
-            {summary}
+            {emphasise(summary)}
           </p>
+
+          {stats && stats.length > 0 ? (
+            <div
+              className="grid gap-3"
+              style={{ gridTemplateColumns: `repeat(${stats.length}, minmax(0, 1fr))` }}
+            >
+              {stats.map((st) => (
+                <div
+                  key={st.label}
+                  className="rounded-2xl border border-[#F5A524]/25 bg-[#F5A524]/[0.07] p-4"
+                >
+                  <p className="font-serif text-[1.7rem] leading-none font-medium tracking-tight text-[#F5A524] sm:text-[2.2rem]">
+                    {st.value}
+                  </p>
+                  <p className="text-foreground/60 mt-2 text-[12px] leading-snug tracking-tight sm:text-[13px]">
+                    {st.label}
+                  </p>
+                </div>
+              ))}
+            </div>
+          ) : null}
         </FadeIn>
 
         {imageBefore ? <RoleImageBlock image={imageBefore} /> : null}
@@ -112,11 +155,16 @@ export function RoleDetail({
                   key={h.title}
                   className="border-foreground/5 bg-foreground/2 hover:border-foreground/12 hover:bg-foreground/4 dark:bg-foreground/5 dark:hover:bg-foreground/8 rounded-3xl border p-6 transition-colors duration-200"
                 >
+                  {h.stat ? (
+                    <p className="mb-3 font-serif text-[2rem] leading-none font-medium tracking-tight text-[#F5A524]">
+                      {h.stat}
+                    </p>
+                  ) : null}
                   <h3 className="text-foreground text-[16px] font-semibold tracking-tight">
                     {h.title}
                   </h3>
                   <p className="text-foreground/65 mt-2 text-[14px] leading-[1.6] tracking-tight">
-                    {h.description}
+                    {emphasise(h.description)}
                   </p>
                 </div>
               ))}
