@@ -8,7 +8,7 @@ import { ExperienceList, type ExperienceEntry } from "./experience-list";
 const MORE_ENTRIES: ExperienceEntry[] = [
   {
     company: "Lakmé Fashion Week",
-    role: "Volunteer — Backstage & Accreditation",
+    role: "Volunteer · Backstage & Accreditation",
     period: "Volunteer",
     brand: "#3a3a3e",
     href: "/lakme-fashion-week",
@@ -18,7 +18,7 @@ const MORE_ENTRIES: ExperienceEntry[] = [
 
 const HIGHLIGHTS = [
   { stat: "8+", label: "competitors mapped across SKUs, actives & price" },
-  { stat: "2", label: "brands managed — Minimalist & Nexxus" },
+  { stat: "2", label: "brands managed: Minimalist & Nexxus" },
   { stat: "10 hr", label: "consumer connect field session in Thane" },
 ];
 
@@ -66,7 +66,7 @@ export function ProfessionalExperience(): ReactNode {
               Hindustan Unilever Limited
             </p>
             <p className="mt-1 text-[13px] tracking-tight text-foreground/60 sm:text-[14px]">
-              Branding & Marketing Intern — Minimalist & Nexxus
+              Branding & Marketing Intern · Minimalist & Nexxus
             </p>
           </div>
         </div>

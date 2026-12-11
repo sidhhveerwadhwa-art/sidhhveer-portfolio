@@ -18,7 +18,7 @@ export default function AdmissionCommitteePage(): ReactNode {
       role="Admission Committee Member"
       period="Apr 2025 – Jul 2025"
       accent="#a1a1a6"
-      summary="Served on a 5-member team facilitating admissions at Jai Hind College — document verification, applicant communication, and guiding prospective students through courses, subjects and college facilities."
+      summary="Served on a 5-member team facilitating admissions at Jai Hind College: document verification, applicant communication, and guiding prospective students through courses, subjects and college facilities."
       imageBefore={{
         src: "/proof/admission-team-photo.webp",
         alt: "Jai Hind College Admission Committee team",

@@ -37,7 +37,7 @@ export default function ContactPage(): ReactNode {
         </span>
         <FadeIn className="flex flex-col items-center gap-5 text-center">
           <p className="font-mono text-[11px] font-medium tracking-[0.28em] text-foreground/45 uppercase">
-            Open to work — Mumbai
+            Open to work · Mumbai
           </p>
 
           <CyclingThanks />
@@ -50,8 +50,8 @@ export default function ContactPage(): ReactNode {
                 className="absolute inset-x-0 bottom-0.5 -z-10 h-[0.5em] bg-[#F5A524]/45"
               />
               brand, marketing and strategy conversations
-            </span>{" "}
-            — reach out any time.
+            </span>
+            , so reach out any time.
           </p>
 
           <div className="mt-4 flex flex-wrap items-center justify-center gap-2.5">

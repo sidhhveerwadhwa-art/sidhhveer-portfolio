@@ -65,7 +65,7 @@ function SpanishCard(): ReactNode {
             Spanish
           </h2>
           <p className="text-foreground/65 max-w-[38ch] text-[15px] leading-relaxed">
-            A daily Duolingo habit &mdash; and 2026 wrapped with me in the top
+            A daily Duolingo habit, and 2026 wrapped with me in the top
             9% of Spanish learners.
           </p>
           <div className="mt-2 grid grid-cols-3 gap-2 sm:gap-3">
@@ -141,7 +141,7 @@ function AnalyticsCard(): ReactNode {
         Google Analytics
       </h2>
       <p className="text-foreground/60 mt-2 text-[14px] leading-relaxed">
-        GA4 — data, attribution and campaign tracking.
+        GA4: data, attribution and campaign tracking.
       </p>
       <div className="mt-6 flex h-24 items-end gap-2" aria-hidden="true">
         {bars.map((h, i) => (
@@ -175,7 +175,7 @@ function BookCard(): ReactNode {
         </div>
       </div>
       <p className="text-foreground/60 mt-6 text-center text-[14px] leading-relaxed">
-        Systems over goals — small habits, compounding.
+        Systems over goals. Small habits, compounding.
       </p>
     </div>
   );
@@ -191,7 +191,7 @@ function FitnessCard(): ReactNode {
             Fitness journey
           </h2>
           <p className="text-foreground/60 max-w-[38ch] text-[15px] leading-relaxed">
-            Training consistently — still early days, still showing up.
+            Training consistently. Still early days, still showing up.
           </p>
         </div>
         <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-[#E5484D]/40 bg-[#E5484D]/15 transition-transform duration-500 group-hover:rotate-12">
@@ -262,7 +262,7 @@ export default function WhatsNewPage(): ReactNode {
           <FitnessCard />
         </FadeIn>
         <p className="text-foreground/35 mt-10 text-center font-mono text-[10px] tracking-[0.24em] uppercase">
-          More coming soon — this page keeps changing
+          More coming soon · this page keeps changing
         </p>
       </section>
     </main>

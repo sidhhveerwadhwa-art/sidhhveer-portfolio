@@ -39,9 +39,9 @@ const PROJECTS: Project[] = [
     id: "hobby-and-me",
     icon: PenLine,
     iconLabel: "Hobby and Me",
-    title: "Hobby and Me — blogs & creatives",
+    title: "Hobby and Me · blogs & creatives",
     description:
-      "Freelance project as a creative content and blog writer — wrote blogs and designed creatives for the brand.",
+      "Freelance project as a creative content and blog writer. Wrote blogs and designed creatives for the brand.",
     meta: "Creative Content & Blog Writer · Freelance",
     image: "/hobby-and-me/crochet-creative.webp",
     imageAlt: "Crochet creative designed for Hobby and Me",

@@ -33,20 +33,20 @@ export default function JbcPage(): ReactNode {
       }}
       highlights={[
         {
-          title: "Character Day — July 2025",
+          title: "Character Day · July 2025",
           description: "Raised approximately ₹15,000 through sponsorships.",
         },
         {
-          title: "Case Study Competition — September 2025",
+          title: "Case Study Competition · September 2025",
           description: "Secured approximately ₹30,000 in sponsorship funding.",
         },
         {
-          title: "Jingle Ball Carnival — December 2025",
+          title: "Jingle Ball Carnival · December 2025",
           description:
             "Generated approximately ₹30,000 through sponsorships and partnerships.",
         },
         {
-          title: "JBC Flagship Conclave — 5 June 2026",
+          title: "JBC Flagship Conclave · 5 June 2026",
           description:
             "Collaborated with the core team to secure approximately ₹7 lakh in sponsorship funding for the flagship event at Taj President, Mumbai.",
         },
@@ -56,7 +56,7 @@ export default function JbcPage(): ReactNode {
             "Independently negotiated billboard placement deals across Bandra and Worli to enhance event visibility.",
         },
         {
-          title: "PR Organising Committee — 2024",
+          title: "PR Organising Committee · 2024",
           description:
             "Managed college outreach and coordinated institutional participation for the conclave.",
         },

@@ -22,7 +22,7 @@ export const LEFT_PHOTOS: ProofPhoto[] = [
   {
     src: "/hul/hul-unilever.webp",
     alt: "Unilever logo at the Hindustan Unilever office",
-    caption: "HUL — Unilever office",
+    caption: "HUL · Unilever office",
     href: "/hul",
     orientation: "portrait",
     rotate: -3,
@@ -30,7 +30,7 @@ export const LEFT_PHOTOS: ProofPhoto[] = [
   {
     src: "/jbc/jbc-stage.webp",
     alt: "Jai Hind Business Conclave 2026 stage backdrop with partner brands",
-    caption: "JBC 2026 — partners wall",
+    caption: "JBC 2026 · partners wall",
     href: "/jbc",
     orientation: "landscape",
     rotate: 2.5,
@@ -38,7 +38,7 @@ export const LEFT_PHOTOS: ProofPhoto[] = [
   {
     src: "/jbc/jbc-1.webp",
     alt: "JBC billboard outside Taj President, Mumbai",
-    caption: "JBC — Taj President",
+    caption: "JBC · Taj President",
     href: "/jbc",
     orientation: "portrait",
     rotate: -2,
@@ -65,7 +65,7 @@ export const RIGHT_PHOTOS: ProofPhoto[] = [
   {
     src: "/digital-nexus/nexus-gate.webp",
     alt: "Jai Hind Digital Nexus entrance arch at Jai Hind College",
-    caption: "Digital Nexus — fest day",
+    caption: "Digital Nexus · fest day",
     href: "/digital-nexus",
     orientation: "portrait",
     rotate: 3,
@@ -73,7 +73,7 @@ export const RIGHT_PHOTOS: ProofPhoto[] = [
   {
     src: "/digital-nexus/nexus-backdrop.webp",
     alt: "Nexus fest backdrop at Jai Hind College",
-    caption: "Nexus — fest night",
+    caption: "Nexus · fest night",
     href: "/digital-nexus",
     orientation: "portrait",
     rotate: -2.5,
@@ -81,7 +81,7 @@ export const RIGHT_PHOTOS: ProofPhoto[] = [
   {
     src: "/digital-nexus/digital-nexus-1.webp",
     alt: "Sidhhveer in his Head of Department Marketing jacket",
-    caption: "Nexus — Head of Dept.",
+    caption: "Nexus · Head of Dept.",
     href: "/digital-nexus",
     orientation: "portrait",
     rotate: 2,

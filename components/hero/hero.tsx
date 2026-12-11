@@ -63,7 +63,7 @@ export function Hero(): ReactNode {
                 <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#F5A524]/70" />
                 <span className="relative inline-flex h-2 w-2 rounded-full bg-[#F5A524]" />
               </span>
-              Marketing student — Mumbai
+              Marketing student · Mumbai
             </p>
 
             <RevealHeadline />
@@ -86,11 +86,10 @@ export function Hero(): ReactNode {
 
             <p className="max-w-[42ch] text-[18px] leading-[1.65] text-foreground/60 sm:text-[19px]">
               Not being able to walk past a billboard without rewriting it in
-              my head &mdash; that&rsquo;s where it started. I&rsquo;m always
-              learning &mdash; every brief, campaign and
-              conversation teaches me something new &mdash; and I collect brand
-              case studies the way some people collect sneakers. Curious first,
-              strategist second.
+              my head is where it started. I&rsquo;m always learning, since
+              every brief, campaign and conversation teaches me something new,
+              and I collect brand case studies the way some people collect
+              sneakers. Curious first, strategist second.
             </p>
 
             <HeroCtas />

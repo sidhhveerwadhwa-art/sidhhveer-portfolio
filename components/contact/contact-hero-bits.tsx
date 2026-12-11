@@ -84,6 +84,6 @@ export function MumbaiClock(): ReactNode {
   }, []);
 
   return (
-    <span className="tabular-nums">{now ?? "—"}</span>
+    <span className="tabular-nums">{now ?? ""}</span>
   );
 }

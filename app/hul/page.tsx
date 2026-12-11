@@ -6,7 +6,7 @@ import { createMetadata } from "@/lib/metadata";
 
 export const metadata: Metadata = createMetadata({
   title: "Hindustan Unilever Limited",
-  description: "Branding & Marketing Internship at HUL — Minimalist & Nexxus.",
+  description: "Branding & Marketing Internship at HUL · Minimalist & Nexxus.",
   path: "/hul",
 });
 
@@ -15,10 +15,10 @@ export default function HulPage(): ReactNode {
     <RoleDetail
       eyebrow="Professional Experience"
       org="Hindustan Unilever Limited"
-      role="Branding & Marketing Intern — Minimalist & Nexxus"
+      role="Branding & Marketing Intern · Minimalist & Nexxus"
       period="Apr 2026 – Jun 2026"
       accent="#a1a1a6"
-      summary="A branding and marketing internship at Hindustan Unilever Limited in Mumbai, managing work across two brands — Minimalist and Nexxus. It spanned competitive analysis, market research, consumer field work, category expansion research and influencer data for Nexxus."
+      summary="A branding and marketing internship at Hindustan Unilever Limited in Mumbai, managing work across two brands, Minimalist and Nexxus. It spanned competitive analysis, market research, consumer field work, category expansion research and influencer data for Nexxus."
       imageBefore={{
         src: "/hul/hul-1.webp",
         alt: "Presenting consumer research at Hindustan Unilever Limited",
