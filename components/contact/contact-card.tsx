@@ -11,8 +11,8 @@ import { ShaderFlow } from "../shaders/shader-flow";
 const CARD_FADE_MASK =
   "radial-gradient(ellipse 90% 110% at 50% 50%, rgba(0,0,0,1) 0%, rgba(0,0,0,0.92) 40%, rgba(0,0,0,0.7) 70%, rgba(0,0,0,0.4) 90%, rgba(0,0,0,0.15) 100%)";
 
-export const RESUME_HREF = "/resume/Sidhhveer_Wadhwa_Resume.pdf";
-export const RESUME_FILENAME = "Sidhhveer Wadhwa Resume.pdf";
+export const RESUME_HREF = "/resume/Sidhhveer_Resume.pdf";
+export const RESUME_FILENAME = "Sidhhveer Resume.pdf";
 
 const EMAIL = "sidhhveerwadhwa@gmail.com";
 const GMAIL_COMPOSE_HREF = "https://mail.google.com/mail/?view=cm&fs=1&to=" + EMAIL;
